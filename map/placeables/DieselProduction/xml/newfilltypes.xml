@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../shared/xml/schema/fillTypes.xsd">
+	<fillTypes>
+		<fillType name="COMPOST" title="$l10n_newfillType1" showOnPriceTable="true">
+			<physics massPerLiter="0.85" maxPhysicalSurfaceAngle="40" />
+			<economy pricePerLiter="0.79">
+				<factors>
+					<factor period="1"  value="0.10" />
+					<factor period="2"  value="0.20" />
+					<factor period="3"  value="0.40" />
+					<factor period="4"  value="0.60" />
+					<factor period="5"  value="0.80" />
+					<factor period="6"  value="1.20" />
+					<factor period="7"  value="1.60" />
+					<factor period="8"  value="1.20" />
+					<factor period="9"  value="0.80" />
+					<factor period="10" value="0.60" />
+					<factor period="11" value="0.40" />
+					<factor period="12" value="0.20" />
+				</factors>
+			</economy>
+			<effects prioritizedEffectType="ParticleEffect"/>
+            <image      hud     ="hud/hud_fill_compost.png" />
+			<textures   diffuse ="fillPlanes/compost_diffuse.png"
+                        normal  ="fillPlanes/compost_normal.png"
+                        specular="fillPlanes/compost_specular.png"
+                        distance="$data/fillPlanes/distance/woodChipsDistance_diffuse.png" />
+		</fillType>
+		<fillType name="SOYBEAN_OIL" title="$l10n_newfillType2" showOnPriceTable="true">
+            <physics massPerLiter="0.9" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.88">
+                <factors>
+                    <factor period="1"  value="1.20" />
+                    <factor period="2"  value="1.17" />
+                    <factor period="3"  value="1.05" />
+                    <factor period="4"  value="0.87" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="1.10" />
+                    <factor period="8"  value="1.11" />
+                    <factor period="9"  value="1.06" />
+                    <factor period="10" value="0.65" />
+                    <factor period="11" value="0.74" />
+                    <factor period="12" value="1.12" />
+                </factors>
+            </economy>
+            <image      hud     ="hud/hud_fill_soybeanOil.png" />
+        </fillType>
+		<fillType name="METHANE" title="$l10n_fillType_methane" showOnPriceTable="true" unitShort="$l10n_unit_kg">
+            <physics massPerLiter="0.00" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.45" />
+            <image      hud     ="$dataS/menu/hud/fillTypes/hud_fill_methane.png" />
+        </fillType>
+	</fillTypes>
+    <fillTypeCategories>
+		<fillTypeCategory name="PRODUCT">SOYBEAN_OIL</fillTypeCategory>
+		<fillTypeCategory name="BULK">COMPOST</fillTypeCategory>
+		<fillTypeCategory name="LIQUID">SOYBEAN_OIL METHANE</fillTypeCategory>
+    </fillTypeCategories>
+</map>
