@@ -147,7 +147,7 @@
 
 	<l10n>
 		<text name="storeItem_DieselProduction"><ru>Производство биодизеля</ru><en>Biodiesel production</en><de>Biodieselproduktion</de></text>
-		<text name="function_DieselProduction"><ru>Строящееся производство дизеля из сои, канолы или подсолнечника. Бункер 10 000 л, дизель 25 000 л. Возврат сырья, заправка и выдача бочек по кнопке.</ru><en>Constructible diesel production from soybeans, canola or sunflowers. Grain: 10,000 L; diesel: 25,000 L. Grain return, refuelling and manual barrel dispensing.</en><de>Baubare Dieselproduktion aus Soja, Raps oder Sonnenblumen. Getreide: 10.000 l; Diesel: 25.000 l. Rohstoffrueckgabe, Betankung und manuelle Fassausgabe.</de></text>
+		<text name="function_DieselProduction"><ru>Строящееся производство дизеля из сои, канолы или подсолнечника. Силос 10 000 л, дизель 25 000 л. Возврат сырья, заправка и выдача бочек по кнопке.</ru><en>Constructible diesel production from soybeans, canola or sunflowers. Grain: 10,000 L; diesel: 25,000 L. Grain return, refuelling and manual barrel dispensing.</en><de>Baubare Dieselproduktion aus Soja, Raps oder Sonnenblumen. Getreide: 10.000 l; Diesel: 25.000 l. Rohstoffrueckgabe, Betankung und manuelle Fassausgabe.</de></text>
 		<text name="dieselProduction_soybean"><ru>Дизель из сои</ru><en>Diesel from soybeans</en><de>Diesel aus Soja</de></text>
 		<text name="dieselProduction_canola"><ru>Дизель из канолы</ru><en>Diesel from canola</en><de>Diesel aus Raps</de></text>
 		<text name="dieselProduction_sunflower"><ru>Дизель из подсолнечника</ru><en>Diesel from sunflowers</en><de>Diesel aus Sonnenblumen</de></text>

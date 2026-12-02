@@ -584,7 +584,7 @@ function CPM.loadState(state, xmlFile, key)
                 lightNodes = {},
                 detachedLightNodes = {},
                 permanentLightCount = 0,
-                isConstructionProps = string.match(nodeName, "^phase_%d+_props%d+$") ~= nil,
+                isConstructionProps = string.match(nodeName, "^phase_?%d+_props%d+$") ~= nil,
                 shapeCount = 0,
                 disabled = false
             }

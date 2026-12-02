@@ -40,6 +40,33 @@ for name in ('grainLoadTrigger','dieselRefuelTrigger','productionPlayerTrigger',
     assert maps[name].get('trigger')=='true', f'{name} must be a physics trigger'
 assert int(maps['grainExactFillRoot'].get('collisionFilterGroup'),16) & 0x40000000
 assert int(maps['dieselRefuelTrigger'].get('collisionFilterMask'),16) & 0x10000, 'Refuelling must detect vehicle bodies'
+assert int(maps['grainLoadTrigger'].get('collisionFilterGroup'),16) & 0x20000000, 'Silo outlet must use the trigger collision group'
+assert int(maps['grainLoadTrigger'].get('collisionFilterMask'),16) & 0x40000000, 'Silo outlet must detect fill roots'
+assert maps['grainLoadTrigger'].get('name')=='loadingTrigger', 'Use the final silo outlet, not the prototype trigger'
+assert maps['grainDischarge'].get('name')=='dischargeNode'
+assert cfg.find('productionPoint/storage/bunkerFillPlane') is None, 'Closed silo has no open fill plane'
+assert not any(n.get('name')=='grainLoading' for n in scene[0]), 'Obsolete helper trigger group must be removed'
+spawn_places=cfg.findall('dieselProduction/barrelSpawner/spawnPlaces/spawnPlace')
+assert len(spawn_places)==4, 'All four modelled barrel rows must be connected'
+for i,place in enumerate(spawn_places,1):
+    assert maps[place.get('startNode')].get('name')==f'barrelSpawnStart{i}'
+    assert maps[place.get('endNode')].get('name')==f'barrelSpawnEnd{i}'
+    assert float(place.get('maxLength'))<=1, 'Rows are one metre apart'
+
+visual=next(n for n in scene[0] if n.get('name')=='visual')
+steps=cfg.findall('constructible/stateMachine/states/state/toggleProgressMesh')
+covered=[maps[n.get('node')] for n in steps]
+assert len(covered)==len(set(covered))==len(visual)==24, 'All seven phases and seventeen props need exactly one owner'
+assert set(covered)==set(visual), 'Construction must not leave new phases or temporary props unmanaged'
+building_states=[n for n in cfg.findall('constructible/stateMachine/states/state') if n.get('class')=='ConstructibleStateBuilding']
+assert len(building_states)==7
+for state in building_states:
+    permanent=[n for n in state.findall('toggleProgressMesh') if n.get('progressStepByStep')=='true']
+    assert len(permanent)==1, state.get('name')
+    for prop in state.findall('toggleProgressMesh'):
+        if '_props' in prop.get('node'):
+            assert prop.get('progressStepByStep') is None, 'Props must be temporary ranges'
+            assert 0<=float(prop.get('progressStepMin'))<float(prop.get('progressStepMax'))<=100
 ids = [n.get('nodeId') for n in scene.iter() if n.get('nodeId') is not None]
 assert len(ids)==len(set(ids)), 'Duplicate I3D node IDs'
 for tag in ('sourceFile','storeItem'):
@@ -84,6 +111,20 @@ if args.game_dir:
         resolved=(args.game_dir/filename[1:]) if filename.startswith('$data/') else ROOT/filename
         assert resolved.is_file(), f'Missing marker {resolved}'
     print('Installed FS25: standard XML schema and marker resources passed')
+    files={n.get('fileId'):n.get('filename') for n in model.findall('Files/File')}
+    for filename in files.values():
+        candidate=(args.game_dir/filename[1:]) if filename.startswith('$data/') else DIR/filename
+        assert candidate.is_file() or (candidate.suffix.lower() in ('.png','.jpg') and candidate.with_suffix('.dds').is_file()), f'Missing I3D resource {candidate}'
+    material_ids={n.get('materialId') for n in model.findall('Materials/Material')}
+    for n in scene.iter():
+        for material_id in n.get('materialIds','').split(): assert material_id in material_ids,material_id
+        if n.get('referenceId') is not None: assert n.get('referenceId') in files
+    for n in model.find('Materials').iter():
+        for attribute in ('fileId','customShaderId'):
+            if n.get(attribute) is not None: assert n.get(attribute) in files
+    assert (DIR/model.find('Shapes').get('externalShapesFile')).is_file()
+    for n in model.findall('UserAttributes/UserAttribute'): assert n.get('nodeId') in ids
+    print('I3D: all texture/shader/reference dependencies, materials, user attributes and shapes file passed')
 if args.map_dir:
     barrel_name=cfg.find('dieselProduction/barrelSpawner/pallets/pallet').get('filename')
     barrel=ET.parse(args.map_dir/barrel_name).getroot()
@@ -141,3 +182,16 @@ BunkerFillPlanes:updatePlaceable(placeable)
 assert(not grain.node.visible and not legacy.node.visible,'Grain must be hidden during construction')
 ''')
 print('Lua: explicit bunker capacity, legacy behaviour and construction visibility passed')
+
+# Exercise the actual props-name matcher from ConstructibleProgressMeshes. Both
+# legacy phase_01_props01 and the final model's phase01_props01 must be recognised.
+import re
+cpm=(ROOT/'scripts/ConstructibleProgressMeshes.lua').read_text(encoding='utf-8')
+pattern=re.search(r'isConstructionProps = string.match\(nodeName, "([^"]+)"\)',cpm).group(1)
+matches=lua.eval('function(name,pattern) return string.match(name,pattern) ~= nil end')
+assert matches('phase_01_props01',pattern)
+assert matches('phase01_props01',pattern)
+assert not matches('phase01',pattern)
+for n in visual:
+    if '_props' in n.get('name'): assert matches(n.get('name'),pattern)
+print('Lua: legacy and final-model construction props naming passed')
