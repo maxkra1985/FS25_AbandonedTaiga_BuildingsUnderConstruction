@@ -22,6 +22,7 @@
 
 
 	<extraSourceFiles>
+		<sourceFile filename="scripts/WoodStorageFillPlane.lua"/>
 		<sourceFile filename="scripts/WoodElevatorStorageInfo.lua"/>
 		<sourceFile filename="scripts/ProductionVisualsLifecycle.lua"/>
 		<sourceFile filename="scripts/BunkerFillPlanes.lua"/>

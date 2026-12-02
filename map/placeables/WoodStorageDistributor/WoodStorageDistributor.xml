@@ -96,7 +96,7 @@
 		<storage isExtension="false" fillLevelSyncThreshold="50">
 			<capacity fillType="WOOD_INPUT" capacity="500000" />
 			<capacity fillType="WOOD" capacity="1000000" />
-			<fillPlane node="logs" fillType="WOOD" minY="-2.88" maxY="0"/>
+			<fillPlane node="logs" className="FS25_AbandonedTaiga_BuildingsUnderConstruction.WoodStorageFillPlane" fillType="WOOD" minY="-2.88" maxY="0"/>
 		</storage>
 
 		<sellingStation node="WoodStorage" supportsExtension="false" hideFromPricesMenu="true"  allowMissions="false" appearsOnStats="true">
