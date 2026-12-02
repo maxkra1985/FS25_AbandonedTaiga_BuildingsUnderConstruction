@@ -37,6 +37,8 @@
 		<sourceFile filename="scripts/FarmMeatIndustry/MeatAnimalCondition.lua"/>
 		<sourceFile filename="scripts/FarmMeatIndustry/effects/SequencedParticleEffect.lua"/>
 		<sourceFile filename="scripts/FarmMeatIndustry/events/MeatAnimalMoveEvent.lua"/>
+		<sourceFile filename="scripts/SeedBagDispenser/PlaceableSeedBagDispenser.lua"/>
+		<sourceFile filename="scripts/SeedBagDispenser/SeedBagEvent.lua"/>
 	</extraSourceFiles>
 
 	<brands>
@@ -136,10 +138,15 @@
 			<specialization name="constructible"/>
 			<specialization name="dieselProduction"/>
 		</type>
+		<type name="constructibleSeedCleaningElevator" parent="constructible" filename="$dataS/scripts/placeables/Placeable.lua">
+			<specialization name="productionPoint"/>
+			<specialization name="seedBagDispenser"/>
+		</type>
 	</placeableTypes>
 	<placeableSpecializations>
 		<specialization name="dieselProduction" className="PlaceableDieselProduction" filename="scripts/DieselProduction/PlaceableDieselProduction.lua"/>
 		<specialization name="meatAnimalInput" className="PlaceableMeatAnimalInput" filename="scripts/FarmMeatIndustry/PlaceableMeatAnimalInput.lua"/>
+		<specialization name="seedBagDispenser" className="PlaceableSeedBagDispenser" filename="scripts/SeedBagDispenser/PlaceableSeedBagDispenser.lua"/>
 	</placeableSpecializations>
 
 	<dependencies>
@@ -374,6 +381,14 @@
 			<en>Do you want to hand over %d animals (%s) to %s?</en>
 			<de>Möchten Sie %d Tiere (%s) bei %s abgeben?</de>
 		</text>
+		<text name="seedBagDispenser_spawnBag"><ru>Выдать бигбэг семян (1 000 л)</ru><en>Dispense seed big bag (1,000 L)</en><de>Saatgut-Bigbag ausgeben (1.000 l)</de></text>
+		<text name="seedBagDispenser_bagReady"><ru>Бигбэг готов: 1 000 л семян выдано из элеватора.</ru><en>Big bag ready: 1,000 L of seeds taken from the elevator.</en><de>Bigbag bereit: 1.000 l Saatgut aus dem Silo entnommen.</de></text>
+		<text name="seedBagDispenser_noAccess"><ru>Нет доступа к элеватору.</ru><en>No access to this elevator.</en><de>Kein Zugriff auf dieses Silo.</de></text>
+		<text name="seedBagDispenser_notReady"><ru>Элеватор ещё не готов к выдаче семян.</ru><en>The elevator is not ready to dispense seeds.</en><de>Das Silo ist noch nicht zur Saatgutausgabe bereit.</de></text>
+		<text name="seedBagDispenser_busy"><ru>Подождите завершения выдачи бигбэга.</ru><en>Please wait for the big-bag dispenser.</en><de>Bitte auf die Bigbag-Ausgabe warten.</de></text>
+		<text name="seedBagDispenser_notEnoughSeeds"><ru>Для выдачи бигбэга нужно не менее 1 000 л семян.</ru><en>At least 1,000 L of seeds is required.</en><de>Mindestens 1.000 l Saatgut erforderlich.</de></text>
+		<text name="seedBagDispenser_palletLimit"><ru>Достигнут лимит паллет. Семена не списаны.</ru><en>Pallet limit reached. No seeds were consumed.</en><de>Palettenlimit erreicht. Kein Saatgut entnommen.</de></text>
+		<text name="seedBagDispenser_spawnBlocked"><ru>Освободите площадку выдачи бигбэгов. Семена не списаны.</ru><en>Clear the big-bag spawn area. No seeds were consumed.</en><de>Bigbag-Ausgabebereich freimachen. Kein Saatgut entnommen.</de></text>
 	</l10n>
 
 </modDesc>

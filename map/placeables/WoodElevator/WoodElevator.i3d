@@ -11653,6 +11653,7 @@
             <TransformGroup name="unloadTriggerMarker" translation="0.31618 -0.006362 0" nodeId="9208"/>
             <TransformGroup name="unloadTriggerAINode" translation="-1.63617 0 -3.07402" nodeId="9209"/>
           </Shape>
+          <Shape name="chemistryPalletTrigger" translation="0 0.94 0" scale="0.7 0.750000045 0.875" shapeId="185" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="9239" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="66" />
         </TransformGroup>
         <TransformGroup name="loadingTriggers" translation="65.8602 7.69382 3.20682" scale="1.5 1.1 1.5" nodeId="9210">
           <Shape name="loadingTrigger" translation="0 -0.131386 0.264688" shapeId="235" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="9211" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="65"/>
@@ -11696,6 +11697,14 @@
           <TransformGroup name="fillPlane_09_CLEAN_GRAIN_ROOT" translation="54 4.2 -2.5" nodeId="9237">
             <Shape name="fillPlane" shapeId="239" clipDistance="300" nodeId="9238" castsShadows="false" receiveShadows="true" materialIds="28"/>
           </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="seedBagDispenser" nodeId="9240">
+          <Shape name="playerTrigger" translation="1.5 1 -13.1" scale="0.6 0.50000003 0.75" shapeId="185" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nonRenderable="true" materialIds="66" nodeId="9241" />
+          <TransformGroup name="buttonMarker" translation="1.5 0 -13.1" nodeId="9242" />
+          <TransformGroup name="spawnStart1" translation="4 0 -12.4" nodeId="9243" />
+          <TransformGroup name="spawnEnd1" translation="10 0 -12.4" nodeId="9244" />
+          <TransformGroup name="spawnStart2" translation="4 0 -14.1" nodeId="9245" />
+          <TransformGroup name="spawnEnd2" translation="10 0 -14.1" nodeId="9246" />
         </TransformGroup>
       </TransformGroup>
     </TransformGroup>

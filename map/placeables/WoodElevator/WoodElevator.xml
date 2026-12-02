@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<placeable type="constructibleProductionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+<placeable type="constructibleSeedCleaningElevator" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
 	<storeData>
 		<name>Деревянный элеватор</name>
 		<functions>
 			<function>Возводимый элеватор с зерноочистительным оборудованием, хранит зерновые и масличные культуры, убираемые зерноуборочным комбайном.</function>
 			<function>Очищает пшеницу, ячмень, овёс и сорго с выделением зерновых отходов.</function>
 			<function>Для строительства требуются инструменты, строительное железо, цемент, деревянные балки, доски, длинные доски, OSB плиты, листовое железо, отделка и гвозди.</function>
+			<function>С рейтинга 10 доступны отдельные рецепты очистки с отбором и протравливанием семян. Протравитель принимается на паллетах у зоны разгрузки зерна; семена выдаются через загрузочную трубу или бигбэгами по 1 000 л у наружной стены со стороны въезда.</function>
 		</functions>
 		<image>map/placeables/WoodElevator/storage_WoodElevator.dds</image>
 		<price>100</price>
@@ -79,6 +80,7 @@
 		<triggerMarker node="constructibleUnloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconPallet.i3d"/>
 		<triggerMarker node="productionUnloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d"/>
 		<triggerMarker node="productionPlayerTriggerMarker" adjustToGround="false" filename="$data/shared/assets/marker/markerIconWrench.i3d"/>
+		<triggerMarker node="seedBagButtonMarker" filename="$data/shared/assets/marker/markerIconPallet.i3d" adjustToGround="true"/>
 	</triggerMarkers>
 
 	<hotspots>
@@ -166,13 +168,59 @@
 					<output fillType="GRAINWASTE" amount="100"/>
 				</outputs>
 			</production>
+			<production id="clean_wheat_seeds" name="Очистка пшеницы с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+				<inputs>
+					<input fillType="WHEAT" amount="1000" />
+					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
+				</inputs>
+				<outputs>
+					<output fillType="WHEAT_CLEAN" amount="880" />
+					<output fillType="GRAINWASTE" amount="100" />
+					<output fillType="SEEDS" amount="20" />
+				</outputs>
+			</production>
+			<production id="clean_barley_seeds" name="Очистка ячменя с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+				<inputs>
+					<input fillType="BARLEY" amount="1000" />
+					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
+				</inputs>
+				<outputs>
+					<output fillType="BARLEY_CLEAN" amount="880" />
+					<output fillType="GRAINWASTE" amount="100" />
+					<output fillType="SEEDS" amount="20" />
+				</outputs>
+			</production>
+			<production id="clean_oat_seeds" name="Очистка овса с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+				<inputs>
+					<input fillType="OAT" amount="1000" />
+					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
+				</inputs>
+				<outputs>
+					<output fillType="OAT_CLEAN" amount="880" />
+					<output fillType="GRAINWASTE" amount="100" />
+					<output fillType="SEEDS" amount="20" />
+				</outputs>
+			</production>
+			<production id="clean_sorghum_seeds" name="Очистка сорго с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+				<inputs>
+					<input fillType="SORGHUM" amount="1000" />
+					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
+				</inputs>
+				<outputs>
+					<output fillType="SORGHUM_CLEAN" amount="880" />
+					<output fillType="GRAINWASTE" amount="100" />
+					<output fillType="SEEDS" amount="20" />
+				</outputs>
+			</production>
 		</productions>
 
 		<storage isExtension="false"
 				fillLevelSyncThreshold="50"
 				capacity="20000000"
 				supportsMultipleFillTypes="true"
-				fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE">
+				fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE SEEDS LIQUIDSEEDTREATMENT">
+			<capacity fillType="LIQUIDSEEDTREATMENT" capacity="1000"/>
+			<capacity fillType="SEEDS" capacity="50000"/>
 			<bunkerFillPlane node="fillPlane01" fillTypes="WHEAT" minY="0" maxY="4.2"/>
 			<bunkerFillPlane node="fillPlane02" fillTypes="BARLEY" minY="0" maxY="4.2"/>
 			<bunkerFillPlane node="fillPlane03" fillTypes="OAT" minY="0" maxY="4.2"/>
@@ -196,10 +244,11 @@
 				<fillType name="MAIZE"/>
 			</supportedFillTypes>
 			<unloadTrigger fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE" exactFillRootNode="productionExactFillNode" aiNode="productionUnloadTriggerAINode"/>
+			<palletTrigger triggerNode="productionChemistryPalletTrigger" aiNode="productionUnloadTriggerAINode" fillTypes="LIQUIDSEEDTREATMENT"/>
 		</sellingStation>
 
 		<loadingStation node="productionLoadingStation" supportsExtension="false">
-			<loadTrigger fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE" triggerNode="productionLoadingTrigger" dischargeNode="productionDischargeNode" aiNode="productionAiLoadingNode" fillLitersPerSecond="2000">
+			<loadTrigger fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE SEEDS" triggerNode="productionLoadingTrigger" dischargeNode="productionDischargeNode" aiNode="productionAiLoadingNode" fillLitersPerSecond="2000">
 				<effectNode effectClass="PipeEffect" effectNode="productionPipeEffect" materialType="pipe" materialTypeId="1" fadeTime="0.5" maxBending="0" controlPoint="3.25 0 0 0"/>
 				<effectNode effectNode="productionPipeEffectSmoke" materialType="smoke" materialTypeId="1" fadeTime="0.5"/>
 			</loadTrigger>
@@ -224,6 +273,18 @@
 		<playerTrigger node="productionPlayerTrigger"/>
 	</productionPoint>
 
+
+	<seedBagDispenser playerTrigger="seedBagPlayerTrigger">
+		<bagSpawner>
+			<spawnPlaces>
+				<spawnPlace startNode="seedBagSpawnStart1" endNode="seedBagSpawnEnd1" maxLength="1.5" maxWidth="1.5" maxHeight="2"/>
+				<spawnPlace startNode="seedBagSpawnStart2" endNode="seedBagSpawnEnd2" maxLength="1.5" maxWidth="1.5" maxHeight="2"/>
+			</spawnPlaces>
+			<pallets>
+				<pallet filename="$data/objects/bigBag/seeds/bigBag_seeds.xml"/>
+			</pallets>
+		</bagSpawner>
+	</seedBagDispenser>
 	<constructible>
 		<stateMachine>
 			<states>
@@ -850,5 +911,12 @@
 		<i3dMapping id="fillPlane07" node="0>4|3|6"/>
 		<i3dMapping id="fillPlane08" node="0>4|3|7"/>
 		<i3dMapping id="fillPlane09" node="0>4|3|8"/>
+		<i3dMapping id="productionChemistryPalletTrigger" node="0>4|0|1"/>
+		<i3dMapping id="seedBagPlayerTrigger" node="0>4|4|0"/>
+		<i3dMapping id="seedBagButtonMarker" node="0>4|4|1"/>
+		<i3dMapping id="seedBagSpawnStart1" node="0>4|4|2"/>
+		<i3dMapping id="seedBagSpawnEnd1" node="0>4|4|3"/>
+		<i3dMapping id="seedBagSpawnStart2" node="0>4|4|4"/>
+		<i3dMapping id="seedBagSpawnEnd2" node="0>4|4|5"/>
 	</i3dMappings>
 </placeable>

@@ -141,6 +141,7 @@
 					<output fillType="BEEF" amount="80"/>
 					<output fillType="KOSTI" amount="15"/>
 					<output fillType="KROW" amount="10"/>
+					<output fillType="MEATOBR" amount="2"/>
 				</outputs>
 				<activeVisuals>
 					<visual node="beefVisNodes_output1"/>
@@ -160,6 +161,7 @@
 					<output fillType="KOSTI" amount="15"/>
 					<output fillType="SALO" amount="15"/>
 					<output fillType="KROW" amount="10"/>
+					<output fillType="MEATOBR" amount="2"/>
 				</outputs>
 				<activeVisuals>
 					<visual node="porkVisNodes_output1"/>
@@ -181,6 +183,7 @@
 					<output fillType="KOSTI" amount="15"/>
 					<output fillType="WOOL" amount="15"/>
 					<output fillType="KROW" amount="10"/>
+					<output fillType="MEATOBR" amount="2"/>
 				</outputs>
 				<activeVisuals>
 					<visual node="sheepVisNodes_output1"/>
@@ -199,6 +202,7 @@
 					<output fillType="CHICKENMEAT" amount="140"/>
 					<output fillType="KOSTI" amount="40"/>
 					<output fillType="KROW" amount="3"/>
+					<output fillType="MEATOBR" amount="2"/>
 				</outputs>
 				<activeVisuals>
 					<visual node="poultryVisNodes_output1"/>
@@ -223,6 +227,7 @@
 			<capacity fillType="KROW" capacity="5000"/>
 			<capacity fillType="SALO" capacity="5000"/>
 			<capacity fillType="WOOL" capacity="5000"/>
+			<capacity fillType="MEATOBR" capacity="5000"/>
 		</storage>
 		<sellingStation node="sellingStation" appearsOnStats="true" allowMissions="false" supportsExtension="false" hideFromPricesMenu="true">
 			<supportedFillTypes>
@@ -254,7 +259,7 @@
 			<active file="$data/placeables/brandless/productionPointsGeneric/paperFactory/sounds/paperFactoryWork.wav" linkNode="productionPoint" loops="0" innerRadius="7" outerRadius="40" supportsReverb="false"/>
 		</sounds>
 	</productionPoint>
-	<objectStorage isExtension="true" supportsExtension="false" supportsBales="false" supportsPallets="true" capacity="350" maxUnloadAmount="25" maxLength="8.5" maxWidth="6" maxHeight="4.0" fillTypes="BEEF PORK MUTTON CHICKENMEAT KOSTI KROW WOOL SALO EUROPALLET CARTONROLL">
+	<objectStorage isExtension="true" supportsExtension="false" supportsBales="false" supportsPallets="true" capacity="350" maxUnloadAmount="25" maxLength="8.5" maxWidth="6" maxHeight="4.0" fillTypes="BEEF PORK MUTTON CHICKENMEAT KOSTI KROW WOOL SALO MEATOBR EUROPALLET CARTONROLL">
 		<playerTrigger node="storagePlayerTrigger"/>
 		<objectTrigger node="objectTrigger"/>
 		<spawnAreas>
