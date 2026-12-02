@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8'?>
+<placeable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="constructibleDieselProduction" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
+  <storeData>
+    <name>$l10n_storeItem_DieselProduction</name>
+    <functions>
+      <function>$l10n_function_DieselProduction</function>
+    </functions>
+    <image>map/placeables/DieselProduction/store/store_fuelRefinery.dds</image>
+    <price>100</price>
+    <canBeSold>true</canBeSold>
+    <showInStore>true</showInStore>
+    <dailyUpkeep>0</dailyUpkeep>
+    <lifetime>1000</lifetime>
+    <rotation>0</rotation>
+    <brand>ConstructibleBuildings</brand>
+    <species>PLACEABLE</species>
+    <category>productionPoints</category>
+    <brush>
+      <type>placeable</type>
+      <category>ConstructibleBuildings</category>
+      <tab>constructiblesProductionPoint</tab>
+    </brush>
+  </storeData>
+  <base>
+    <filename>map/placeables/DieselProduction/DieselProduction.i3d</filename>
+    <canBeRenamed>true</canBeRenamed>
+    <canBeDeleted>true</canBeDeleted>
+    <boughtWithFarmland>true</boughtWithFarmland>
+  </base>
+  <placement useRandomYRotation="false" useManualYRotation="true">
+    <testAreas>
+      <testArea startNode="testStart" endNode="testWidth"/>
+    </testAreas>
+    <sounds>
+      <place template="medImp"/>
+    </sounds>
+  </placement>
+  <clearAreas>
+    <clearArea startNode="clearStart" widthNode="clearWidth" heightNode="clearHeight"/>
+  </clearAreas>
+  <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+    <levelAreas>
+      <levelArea startNode="levelStart" widthNode="levelWidth" heightNode="levelHeight" groundType="gravel"/>
+    </levelAreas>
+  </leveling>
+  <indoorAreas>
+    <indoorArea startNode="indoorStart" widthNode="indoorWidth" heightNode="indoorHeight"/>
+  </indoorAreas>
+  <tipOcclusionUpdateAreas>
+    <tipOcclusionUpdateArea startNode="tipStart" endNode="tipWidth"/>
+  </tipOcclusionUpdateAreas>
+  <ai>
+    <updateAreas>
+      <updateArea startNode="tipStart" endNode="tipWidth"/>
+    </updateAreas>
+  </ai>
+  <infoTrigger triggerNode="infoTrigger"/>
+  <triggerMarkers>
+    <triggerMarker node="constructibleMarker" filename="markerIcons/markerIconStroyka.i3d" adjustToGround="true"/>
+    <triggerMarker node="grainUnloadMarker" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true"/>
+    <triggerMarker node="grainLoadMarker" filename="$data/shared/assets/marker/markerIconLoad.i3d" adjustToGround="true"/>
+    <triggerMarker node="dieselRefuelMarker" filename="$data/shared/assets/marker/markerIconLoad.i3d" adjustToGround="true"/>
+    <triggerMarker node="productionPlayerMarker" filename="$data/shared/assets/marker/markerIconWrench.i3d" adjustToGround="true"/>
+    <triggerMarker node="barrelButtonMarker" filename="$data/shared/assets/marker/markerIconPallet.i3d" adjustToGround="true"/>
+  </triggerMarkers>
+  <hotspots>
+    <hotspot type="UNLOADING_PALLET" linkNode="constructibleMarker" teleportNode="constructibleMarker"/>
+    <hotspot type="PRODUCTION_POINT" linkNode="productionPlayerMarker" teleportNode="teleportNode"/>
+  </hotspots>
+  <productionPoint isFinalized="false" name="$l10n_storeItem_DieselProduction">
+    <productions sharedThroughputCapacity="true">
+      <production id="soybean" name="$l10n_dieselProduction_soybean" cyclesPerHour="1" costsPerActiveHour="5">
+        <inputs>
+          <input fillType="SOYBEAN" amount="1000"/>
+        </inputs>
+        <outputs>
+          <output fillType="DIESEL" amount="125"/>
+        </outputs>
+      </production>
+      <production id="canola" name="$l10n_dieselProduction_canola" cyclesPerHour="1" costsPerActiveHour="5">
+        <inputs>
+          <input fillType="CANOLA" amount="1000"/>
+        </inputs>
+        <outputs>
+          <output fillType="DIESEL" amount="100"/>
+        </outputs>
+      </production>
+      <production id="sunflower" name="$l10n_dieselProduction_sunflower" cyclesPerHour="1" costsPerActiveHour="5">
+        <inputs>
+          <input fillType="SUNFLOWER" amount="1000"/>
+        </inputs>
+        <outputs>
+          <output fillType="DIESEL" amount="150"/>
+        </outputs>
+      </production>
+    </productions>
+    <storage isExtension="false" fillLevelSyncThreshold="50">
+      <capacity fillType="SOYBEAN" capacity="10000"/>
+      <capacity fillType="CANOLA" capacity="10000"/>
+      <capacity fillType="SUNFLOWER" capacity="10000"/>
+      <capacity fillType="DIESEL" capacity="25000"/>
+      <bunkerFillPlane node="grainFillPlane" fillTypes="SOYBEAN CANOLA SUNFLOWER" capacity="10000" minY="-0.25" maxY="0.155871"/>
+    </storage>
+    <sellingStation node="productionPoint" supportsExtension="false" hideFromPricesMenu="true" suppressWarnings="true" allowMissions="false" appearsOnStats="true">
+      <unloadTrigger exactFillRootNode="grainExactFillRoot" aiNode="grainUnloadAI" fillTypes="SOYBEAN CANOLA SUNFLOWER"/>
+    </sellingStation>
+    <loadingStation fillTypes="SOYBEAN CANOLA SUNFLOWER DIESEL" supportsExtension="false">
+      <loadTrigger triggerNode="grainLoadTrigger" dischargeNode="grainDischarge" aiNode="grainLoadAI" fillTypes="SOYBEAN CANOLA SUNFLOWER" fillLitersPerSecond="500"/>
+      <loadTrigger triggerNode="dieselRefuelTrigger" aiNode="dieselRefuelAI" fillTypes="DIESEL" fillLitersPerSecond="100" requiresExactFillRootNode="false" startFillText="$l10n_action_refuel" stopFillText="$l10n_action_stopRefuel"/>
+    </loadingStation>
+    <playerTrigger node="productionPlayerTrigger"/>
+    <sounds>
+      <idle template="grainMillIdle" linkNode="productionPoint"/>
+      <active template="grainMillWork" linkNode="productionPoint"/>
+    </sounds>
+  </productionPoint>
+  <dieselProduction playerTrigger="barrelPlayerTrigger" bunkerCapacity="10000" grainFillTypes="SOYBEAN CANOLA SUNFLOWER">
+    <barrelSpawner modName="FS25_AbandonedTaiga_4x">
+      <spawnPlaces>
+        <spawnPlace startNode="barrelSpawnStart" endNode="barrelSpawnEnd" maxLength="1.5" maxWidth="1.5" maxHeight="2"/>
+      </spawnPlaces>
+      <pallets>
+        <pallet filename="map/tools/HandLiftableConsumables/barrelIron/barrelIron_diesel.xml"/>
+      </pallets>
+    </barrelSpawner>
+  </dieselProduction>
+  <constructible>
+    <stateMachine>
+      <states>
+        <state name="SETUP" class="ConstructibleStateBuilding" StateName="Фундамент">
+          <toggleMesh node="productionPoint" active="false" updatePhysics="true"/>
+          <toggleMesh node="constructibleSellingStation" active="true" updatePhysics="true"/>
+          <toggleHotspot index="1" isVisible="true"/>
+          <toggleHotspot index="2" isVisible="false"/>
+          <toggleProgressMesh node="foundation" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <input fillType="INSTRUMENT" amount="20" usagePerHour="10.0"/>
+          <input fillType="CEMENT" amount="3000" usagePerHour="1500.0"/>
+          <sounds>
+            <active template="constructibleActive"/>
+          </sounds>
+        </state>
+        <state name="FRAME" class="ConstructibleStateBuilding" StateName="Металлический каркас">
+          <toggleProgressMesh node="steelFrame" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <input fillType="INSTRUMENT" amount="30" usagePerHour="15.0"/>
+          <input fillType="BUILDING_METAL" amount="2000" usagePerHour="1000.0"/>
+          <sounds>
+            <active template="constructibleActive"/>
+          </sounds>
+        </state>
+        <state name="ROOF" class="ConstructibleStateBuilding" StateName="Кровля">
+          <toggleProgressMesh node="roof" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <input fillType="INSTRUMENT" amount="20" usagePerHour="10.0"/>
+          <input fillType="ROOFPLATES" amount="1000" usagePerHour="500.0"/>
+          <sounds>
+            <active template="constructibleActive"/>
+          </sounds>
+        </state>
+        <state name="EQUIPMENT" class="ConstructibleStateBuilding" StateName="Монтаж оборудования">
+          <toggleProgressMesh node="equipment03" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment04" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment05" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment06" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment07" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment08" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment09" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment10" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment11" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment12" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment13" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment14" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment15" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <toggleProgressMesh node="equipment16" active="true" updatePhysics="true" progressStepByStep="true"/>
+          <input fillType="INSTRUMENT" amount="50" usagePerHour="25.0"/>
+          <input fillType="METAL" amount="2000" usagePerHour="1000.0"/>
+          <input fillType="BUILDING_METAL" amount="1000" usagePerHour="500.0"/>
+          <sounds>
+            <active template="constructibleActive"/>
+          </sounds>
+        </state>
+        <state name="FINALIZE" class="ConstructibleStateFinalize">
+          <toggleMesh node="productionPoint" active="true" updatePhysics="true"/>
+          <toggleMesh node="constructibleSellingStation" active="false" updatePhysics="true"/>
+          <toggleHotspot index="1" isVisible="false"/>
+          <toggleHotspot index="2" isVisible="true"/>
+        </state>
+        <state name="DONE" isPreviewState="true" class="ConstructibleState"/>
+      </states>
+      <transitions>
+        <transition from="SETUP" to="FRAME"/>
+        <transition from="FRAME" to="ROOF"/>
+        <transition from="ROOF" to="EQUIPMENT"/>
+        <transition from="EQUIPMENT" to="FINALIZE"/>
+        <transition from="FINALIZE" to="DONE"/>
+      </transitions>
+    </stateMachine>
+    <sellingStation node="constructibleSellingStation" supportsExtension="false" allowMissions="false" appearsOnStats="true">
+      <palletTrigger triggerNode="constructiblePalletTrigger" aiNode="constructibleAI" fillTypes="INSTRUMENT CEMENT BUILDING_METAL METAL ROOFPLATES"/>
+    </sellingStation>
+    <storage isExtension="false" fillLevelSyncThreshold="50">
+      <capacity fillType="INSTRUMENT" capacity="120"/>
+      <capacity fillType="CEMENT" capacity="3000"/>
+      <capacity fillType="BUILDING_METAL" capacity="3000"/>
+      <capacity fillType="METAL" capacity="2000"/>
+      <capacity fillType="ROOFPLATES" capacity="1000"/>
+    </storage>
+  </constructible>
+  <i3dMappings>
+    <i3dMapping id="infoTrigger" node="0&gt;3"/>
+    <i3dMapping id="grainFillPlane" node="0&gt;1|12|0"/>
+    <i3dMapping id="foundation" node="0&gt;1|0"/>
+    <i3dMapping id="steelFrame" node="0&gt;1|1"/>
+    <i3dMapping id="roof" node="0&gt;1|2"/>
+    <i3dMapping id="equipment03" node="0&gt;1|3"/>
+    <i3dMapping id="equipment04" node="0&gt;1|4"/>
+    <i3dMapping id="equipment05" node="0&gt;1|5"/>
+    <i3dMapping id="equipment06" node="0&gt;1|6"/>
+    <i3dMapping id="equipment07" node="0&gt;1|7"/>
+    <i3dMapping id="equipment08" node="0&gt;1|8"/>
+    <i3dMapping id="equipment09" node="0&gt;1|9"/>
+    <i3dMapping id="equipment10" node="0&gt;1|10"/>
+    <i3dMapping id="equipment11" node="0&gt;1|11"/>
+    <i3dMapping id="equipment12" node="0&gt;1|12"/>
+    <i3dMapping id="equipment13" node="0&gt;1|13"/>
+    <i3dMapping id="equipment14" node="0&gt;1|14"/>
+    <i3dMapping id="equipment15" node="0&gt;1|15"/>
+    <i3dMapping id="equipment16" node="0&gt;1|16"/>
+    <i3dMapping id="productionPoint" node="0&gt;4"/>
+    <i3dMapping id="grainUnloading" node="0&gt;4|0"/>
+    <i3dMapping id="grainExactFillRoot" node="0&gt;4|0|0"/>
+    <i3dMapping id="grainUnloadMarker" node="0&gt;4|0|1"/>
+    <i3dMapping id="grainUnloadAI" node="0&gt;4|0|2"/>
+    <i3dMapping id="grainLoading" node="0&gt;4|1"/>
+    <i3dMapping id="grainLoadTrigger" node="0&gt;4|1|0"/>
+    <i3dMapping id="grainDischarge" node="0&gt;4|1|1"/>
+    <i3dMapping id="grainLoadMarker" node="0&gt;4|1|2"/>
+    <i3dMapping id="grainLoadAI" node="0&gt;4|1|3"/>
+    <i3dMapping id="grainReturnUpright" node="0&gt;4|1|4"/>
+    <i3dMapping id="grainReturnArm" node="0&gt;4|1|5"/>
+    <i3dMapping id="grainReturnOutlet" node="0&gt;4|1|6"/>
+    <i3dMapping id="dieselLoading" node="0&gt;4|2"/>
+    <i3dMapping id="dieselRefuelTrigger" node="0&gt;4|2|0"/>
+    <i3dMapping id="dieselRefuelMarker" node="0&gt;4|2|1"/>
+    <i3dMapping id="dieselRefuelAI" node="0&gt;4|2|2"/>
+    <i3dMapping id="productionPlayerTrigger" node="0&gt;4|3"/>
+    <i3dMapping id="productionPlayerMarker" node="0&gt;4|3|0"/>
+    <i3dMapping id="barrelDispenser" node="0&gt;4|4"/>
+    <i3dMapping id="barrelPlayerTrigger" node="0&gt;4|4|0"/>
+    <i3dMapping id="barrelButtonMarker" node="0&gt;4|4|1"/>
+    <i3dMapping id="barrelButtonStand" node="0&gt;4|4|2"/>
+    <i3dMapping id="barrelSpawnStart" node="0&gt;4|4|4"/>
+    <i3dMapping id="barrelSpawnEnd" node="0&gt;4|4|4|0"/>
+    <i3dMapping id="constructibleSellingStation" node="0&gt;5"/>
+    <i3dMapping id="constructiblePalletTrigger" node="0&gt;5|0"/>
+    <i3dMapping id="constructibleMarker" node="0&gt;5|1"/>
+    <i3dMapping id="constructibleAI" node="0&gt;5|2"/>
+    <i3dMapping id="teleportNode" node="0&gt;6"/>
+    <i3dMapping id="clearStart" node="0&gt;0|0|0"/>
+    <i3dMapping id="clearWidth" node="0&gt;0|0|0|0"/>
+    <i3dMapping id="clearHeight" node="0&gt;0|0|0|1"/>
+    <i3dMapping id="levelStart" node="0&gt;0|1|0"/>
+    <i3dMapping id="levelWidth" node="0&gt;0|1|0|0"/>
+    <i3dMapping id="levelHeight" node="0&gt;0|1|0|1"/>
+    <i3dMapping id="indoorStart" node="0&gt;0|3|0"/>
+    <i3dMapping id="indoorWidth" node="0&gt;0|3|0|0"/>
+    <i3dMapping id="indoorHeight" node="0&gt;0|3|0|1"/>
+    <i3dMapping id="testStart" node="0&gt;0|4|0"/>
+    <i3dMapping id="testWidth" node="0&gt;0|4|0|0"/>
+    <i3dMapping id="tipStart" node="0&gt;0|5|0"/>
+    <i3dMapping id="tipWidth" node="0&gt;0|5|0|0"/>
+  </i3dMappings>
+</placeable>

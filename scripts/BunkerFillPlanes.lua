@@ -43,6 +43,9 @@ BFP.LOG_PREFIX = "[BunkerFillPlanes]"
 local function registerBunkerXMLPaths(schema, productionPath)
     local key = productionPath .. ".storage.bunkerFillPlane(?)"
 
+    schema:register(XMLValueType.FLOAT, key .. "#capacity",
+        "Optional capacity of this physical bunker, independent of other storage contents")
+
     schema:register(
         XMLValueType.NODE_INDEX,
         key .. "#node",
@@ -195,6 +198,12 @@ function BFP:loadPlaceable(placeable)
         storageKey .. ".bunkerFillPlane",
         function(index, bunkerKey)
             local bunker = {}
+
+            bunker.capacity = placeable.xmlFile:getValue(bunkerKey .. "#capacity")
+            if bunker.capacity ~= nil and bunker.capacity <= 0 then
+                Logging.xmlWarning(placeable.xmlFile, "bunkerFillPlane capacity must be positive")
+                bunker.capacity = nil
+            end
 
             bunker.node =
                 placeable.xmlFile:getValue(
@@ -449,7 +458,7 @@ function BFP:updatePlaceable(placeable)
 
             local factor =
                 math.clamp(
-                    fillLevel / bunkerCapacity,
+                    fillLevel / (bunker.capacity or bunkerCapacity),
                     0,
                     1
                 )

@@ -27,6 +27,8 @@
 		<sourceFile filename="scripts/BunkerFillPlanes.lua"/>
 		<sourceFile filename="scripts/ProductionFillVolumes.lua"/>
 		<sourceFile filename="scripts/ConstructibleProgressMeshes.lua"/>
+		<sourceFile filename="scripts/DieselProduction/PlaceableDieselProduction.lua"/>
+		<sourceFile filename="scripts/DieselProduction/DieselBarrelEvent.lua"/>
 		
 		<!-- МЯСОПЕРЕРАБАТЫВАЮЩИЙ КОМПЛЕКС -->
 		<sourceFile filename="scripts/FarmMeatIndustry/PlaceableMeatAnimalInput.lua"/>
@@ -51,6 +53,7 @@
 		<storeItem xmlFilename="map/placeables/PulpPaperProduction/PulpPaperProduction.xml"/>
 		<storeItem xmlFilename="map/placeables/MonomixProductionWorkshop/MonomixProductionWorkshop.xml"/>
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/MilkProcessingPlant.xml"/>
+		<storeItem xmlFilename="map/placeables/DieselProduction/DieselProduction.xml"/>
 		<!-- Паллеты трёх видов масла. -->
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/cowButterBoxPallet/cowButterBoxPallet.xml"/>
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/goatButterBoxPallet/goatButterBoxPallet.xml"/>
@@ -128,8 +131,13 @@
 			<specialization name="FS25_AbandonedTaiga_4x.transferFromStorage"/>
 			<specialization name="meatAnimalInput"/>
 		</type>
+		<type name="constructibleDieselProduction" parent="productionPoint" filename="$dataS/scripts/placeables/Placeable.lua">
+			<specialization name="constructible"/>
+			<specialization name="dieselProduction"/>
+		</type>
 	</placeableTypes>
 	<placeableSpecializations>
+		<specialization name="dieselProduction" className="PlaceableDieselProduction" filename="scripts/DieselProduction/PlaceableDieselProduction.lua"/>
 		<specialization name="meatAnimalInput" className="PlaceableMeatAnimalInput" filename="scripts/FarmMeatIndustry/PlaceableMeatAnimalInput.lua"/>
 	</placeableSpecializations>
 
@@ -138,6 +146,20 @@
 	</dependencies>
 
 	<l10n>
+		<text name="storeItem_DieselProduction"><ru>Производство биодизеля</ru><en>Biodiesel production</en><de>Biodieselproduktion</de></text>
+		<text name="function_DieselProduction"><ru>Строящееся производство дизеля из сои, канолы или подсолнечника. Бункер 10 000 л, дизель 25 000 л. Возврат сырья, заправка и выдача бочек по кнопке.</ru><en>Constructible diesel production from soybeans, canola or sunflowers. Grain: 10,000 L; diesel: 25,000 L. Grain return, refuelling and manual barrel dispensing.</en><de>Baubare Dieselproduktion aus Soja, Raps oder Sonnenblumen. Getreide: 10.000 l; Diesel: 25.000 l. Rohstoffrueckgabe, Betankung und manuelle Fassausgabe.</de></text>
+		<text name="dieselProduction_soybean"><ru>Дизель из сои</ru><en>Diesel from soybeans</en><de>Diesel aus Soja</de></text>
+		<text name="dieselProduction_canola"><ru>Дизель из канолы</ru><en>Diesel from canola</en><de>Diesel aus Raps</de></text>
+		<text name="dieselProduction_sunflower"><ru>Дизель из подсолнечника</ru><en>Diesel from sunflowers</en><de>Diesel aus Sonnenblumen</de></text>
+		<text name="dieselProduction_spawnBarrel"><ru>Выдать бочку дизеля (600 л)</ru><en>Dispense diesel barrel (600 L)</en><de>Dieselfass ausgeben (600 l)</de></text>
+		<text name="dieselProduction_barrelReady"><ru>Бочка дизеля готова: 600 л списано из производства.</ru><en>Diesel barrel ready: 600 L taken from production.</en><de>Dieselfass bereit: 600 l aus der Produktion entnommen.</de></text>
+		<text name="dieselProduction_noAccess"><ru>Нет доступа к производству.</ru><en>No access to this production.</en><de>Kein Zugriff auf diese Produktion.</de></text>
+		<text name="dieselProduction_notReady"><ru>Производство ещё не готово.</ru><en>Production is not ready yet.</en><de>Die Produktion ist noch nicht bereit.</de></text>
+		<text name="dieselProduction_busy"><ru>Подождите завершения выдачи бочки.</ru><en>Please wait for the barrel dispenser.</en><de>Bitte auf die Fassausgabe warten.</de></text>
+		<text name="dieselProduction_notEnoughDiesel"><ru>Для выдачи бочки нужно не менее 600 л дизеля.</ru><en>At least 600 L of diesel is required.</en><de>Mindestens 600 l Diesel erforderlich.</de></text>
+		<text name="dieselProduction_palletLimit"><ru>Достигнут лимит паллет. Дизель не списан.</ru><en>Pallet limit reached. No diesel was consumed.</en><de>Palettenlimit erreicht. Kein Diesel entnommen.</de></text>
+		<text name="dieselProduction_spawnBlocked"><ru>Освободите площадку выдачи бочек. Дизель не списан.</ru><en>Clear the barrel spawn area. No diesel was consumed.</en><de>Fassausgabebereich freimachen. Kein Diesel entnommen.</de></text>
+
 		<text name="fillType_condensedMilk">
 			<ru>Молоко сгущённое с сахаром</ru>
 			<en>Sweetened condensed milk</en>
