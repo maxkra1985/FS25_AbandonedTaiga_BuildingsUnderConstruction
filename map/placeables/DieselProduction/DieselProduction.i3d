@@ -45,7 +45,7 @@
     <File fileId="108" filename="textures/warningStripes_specular.png"/>
     <File fileId="30" filename="textures/washerSteel_diffuse.png"/>
     <File fileId="59" filename="textures/window_specular.png"/>
-    <File fileId="115" filename="../MilkProcessingPlant/MilkProcessingPlant_passport.dds"/>
+    <File fileId="115" filename="DieselProduction_passport.dds"/>
     <File fileId="22" filename="../MilkProcessingPlant/shaders/vehicleShader.xml"/>
     <File fileId="18" filename="../MilkProcessingPlant/textures/Lamps_Albedo.dds"/>
     <File fileId="19" filename="../MilkProcessingPlant/textures/Lamps_Normal.dds"/>

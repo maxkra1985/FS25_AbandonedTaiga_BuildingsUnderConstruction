@@ -116,7 +116,7 @@
 			<active template="grainMillWork" linkNode="productionPoint"/>
 		</sounds>
 	</productionPoint>
-	<dieselProduction playerTrigger="barrelPlayerTrigger" bunkerCapacity="10000" grainFillTypes="SOYBEAN CANOLA SUNFLOWER">
+	<dieselProduction playerTrigger="barrelPlayerTrigger" bunkerCapacity="50000" grainFillTypes="SOYBEAN CANOLA SUNFLOWER">
 		<barrelSpawner modName="FS25_AbandonedTaiga_4x">
 			<spawnPlaces>
 				<spawnPlace startNode="barrelSpawnStart1" endNode="barrelSpawnEnd1" maxLength="0.95" maxWidth="1.5" maxHeight="2"/>
@@ -139,8 +139,8 @@
 					<toggleHotspot index="2" isVisible="false"/>
 					<toggleProgressMesh node="phase01" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase01_props01" updatePhysics="true" progressStepMin="3" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="20" usagePerHour="10"/>
-					<input fillType="CEMENT" amount="3000" usagePerHour="1500"/>
+					<input fillType="INSTRUMENT" amount="18" usagePerHour="10"/>
+					<input fillType="CEMENT" amount="2990" usagePerHour="1500"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -150,8 +150,8 @@
 					<toggleProgressMesh node="phase02_props01" updatePhysics="true" progressStepMin="0" progressStepMax="34"/>
 					<toggleProgressMesh node="phase02_props02" updatePhysics="true" progressStepMin="33" progressStepMax="67"/>
 					<toggleProgressMesh node="phase02_props03" updatePhysics="true" progressStepMin="66" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="25" usagePerHour="12.5"/>
-					<input fillType="BUILDING_METAL" amount="5000" usagePerHour="2500"/>
+					<input fillType="INSTRUMENT" amount="22" usagePerHour="12.5"/>
+					<input fillType="BUILDING_METAL" amount="4990" usagePerHour="2500"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -160,9 +160,9 @@
 					<toggleProgressMesh node="phase03" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase03_props01" updatePhysics="true" progressStepMin="0" progressStepMax="51"/>
 					<toggleProgressMesh node="phase03_props02" updatePhysics="true" progressStepMin="49" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="15" usagePerHour="30"/>
-					<input fillType="BUILDING_METAL" amount="1000" usagePerHour="500"/>
-					<input fillType="METAL" amount="4000" usagePerHour="2000"/>
+					<input fillType="INSTRUMENT" amount="14" usagePerHour="30"/>
+					<input fillType="BUILDING_METAL" amount="995" usagePerHour="500"/>
+					<input fillType="METAL" amount="3990" usagePerHour="2000"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -170,9 +170,9 @@
 				<state name="UTILITIES" class="ConstructibleStateBuilding" StateName="Электрика и коммуникации">
 					<toggleProgressMesh node="phase04" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase04_props01" updatePhysics="true" progressStepMin="0" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="25" usagePerHour="50"/>
-					<input fillType="BUILDING_METAL" amount="250" usagePerHour="500"/>
-					<input fillType="METAL" amount="250" usagePerHour="500"/>
+					<input fillType="INSTRUMENT" amount="22" usagePerHour="50"/>
+					<input fillType="BUILDING_METAL" amount="245" usagePerHour="500"/>
+					<input fillType="METAL" amount="245" usagePerHour="500"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -181,9 +181,9 @@
 					<toggleProgressMesh node="phase05" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase05_props01" updatePhysics="true" progressStepMin="0" progressStepMax="51"/>
 					<toggleProgressMesh node="phase05_props02" updatePhysics="true" progressStepMin="49" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="30" usagePerHour="15"/>
-					<input fillType="BUILDING_METAL" amount="1000" usagePerHour="500"/>
-					<input fillType="METAL" amount="4000" usagePerHour="2000"/>
+					<input fillType="INSTRUMENT" amount="27" usagePerHour="15"/>
+					<input fillType="BUILDING_METAL" amount="995" usagePerHour="500"/>
+					<input fillType="METAL" amount="3990" usagePerHour="2000"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -193,9 +193,9 @@
 					<toggleProgressMesh node="phase06_props01" updatePhysics="true" progressStepMin="0" progressStepMax="34"/>
 					<toggleProgressMesh node="phase06_props02" updatePhysics="true" progressStepMin="33" progressStepMax="67"/>
 					<toggleProgressMesh node="phase06_props03" updatePhysics="true" progressStepMin="66" progressStepMax="100"/>
-					<input fillType="INSTRUMENT" amount="50" usagePerHour="25"/>
-					<input fillType="BUILDING_METAL" amount="2000" usagePerHour="1000"/>
-					<input fillType="METAL" amount="2000" usagePerHour="1000"/>
+					<input fillType="INSTRUMENT" amount="47" usagePerHour="25"/>
+					<input fillType="BUILDING_METAL" amount="1995" usagePerHour="1000"/>
+					<input fillType="METAL" amount="1745" usagePerHour="1000"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -207,10 +207,10 @@
 					<toggleProgressMesh node="phase07_props03" updatePhysics="true" progressStepMin="40.000000" progressStepMax="60.000000"/>
 					<toggleProgressMesh node="phase07_props04" updatePhysics="true" progressStepMin="60.000000" progressStepMax="80.000000"/>
 					<toggleProgressMesh node="phase07_props05" updatePhysics="true" progressStepMin="80.000000" progressStepMax="100.000000"/>
-					<input fillType="INSTRUMENT" amount="15" usagePerHour="15.0"/>
-					<input fillType="BOARDS" amount="1000" usagePerHour="1000"/>
-					<input fillType="PLANKS" amount="1000" usagePerHour="1000"/>
-					<input fillType="ROOFPLATES" amount="1000" usagePerHour="1000.0"/>
+					<input fillType="INSTRUMENT" amount="13" usagePerHour="15.0"/>
+					<input fillType="BOARDS" amount="995" usagePerHour="1000"/>
+					<input fillType="PLANKS" amount="995" usagePerHour="1000"/>
+					<input fillType="ROOFPLATES" amount="995" usagePerHour="1000"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
@@ -235,13 +235,15 @@
 			</transitions>
 		</stateMachine>
 		<sellingStation node="constructibleSellingStation" supportsExtension="false" allowMissions="false" appearsOnStats="true">
-			<palletTrigger triggerNode="constructiblePalletTrigger" aiNode="constructibleAI" fillTypes="INSTRUMENT CEMENT BUILDING_METAL METAL ROOFPLATES"/>
+			<palletTrigger triggerNode="constructiblePalletTrigger" aiNode="constructibleAI" fillTypes="INSTRUMENT CEMENT BUILDING_METAL METAL BOARDS PLANKS ROOFPLATES"/>
 		</sellingStation>
 		<storage isExtension="false" fillLevelSyncThreshold="50">
-			<capacity fillType="INSTRUMENT" capacity="120"/>
+			<capacity fillType="INSTRUMENT" capacity="250"/>
 			<capacity fillType="CEMENT" capacity="3000"/>
-			<capacity fillType="BUILDING_METAL" capacity="3000"/>
-			<capacity fillType="METAL" capacity="2000"/>
+			<capacity fillType="BUILDING_METAL" capacity="10000"/>
+			<capacity fillType="METAL" capacity="10000"/>
+			<capacity fillType="BOARDS" capacity="1000"/>
+			<capacity fillType="PLANKS" capacity="1000"/>
 			<capacity fillType="ROOFPLATES" capacity="1000"/>
 		</storage>
 	</constructible>
