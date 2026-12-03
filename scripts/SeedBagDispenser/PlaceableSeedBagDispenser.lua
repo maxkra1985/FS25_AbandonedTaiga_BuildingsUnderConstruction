@@ -1,6 +1,7 @@
--- Manual 1,000 L seed big bags, filled from production storage on the server.
+-- Manual 1,000 L seed big bags, filled from the production loading station on the server.
 PlaceableSeedBagDispenser = {}
 local SB = PlaceableSeedBagDispenser
+SB.BAG_CAPACITY = 1000
 SB.SPEC_TABLE = "spec_" .. g_currentModName .. ".seedBagDispenser"
 local SPEC = SB.SPEC_TABLE
 
@@ -66,7 +67,9 @@ function SB:onFinalizePlacement()
         return
     end
     local pallet = spec.spawner:getSupportedFillTypes()[FillType.SEEDS]
-    spec.bagCapacity = pallet ~= nil and pallet.capacity or nil
+    -- This button always dispenses the advertised 1,000 L, regardless of
+    -- capacity metadata changed by another pallet/big-bag mod.
+    spec.bagCapacity = pallet ~= nil and SB.BAG_CAPACITY or nil
 end
 
 function SB:isReady()
@@ -84,6 +87,31 @@ local function reply(placeable, connection, key)
     else
         SeedBagEvent.showResult(placeable, key)
     end
+end
+
+-- ProductionPoint:getFillLevel() and the bulk loading pipe aggregate these
+-- source storages. Using only production.storage can report zero while the
+-- HUD and pipe still have seeds available in another connected storage.
+local function getWithdrawalPlan(placeable, amount)
+    local production = placeable.spec_productionPoint.productionPoint
+    local station = production.loadingStation
+    local sources = station ~= nil and station:getSourceStorages() or {production.storage}
+    local plan, seen = {}, {}
+    local available = 0
+    local farmId = placeable:getOwnerFarmId()
+    for _, storage in pairs(sources) do
+        if storage ~= nil and not seen[storage]
+            and (station == nil or station:hasFarmAccessToStorage(farmId, storage)) then
+            seen[storage] = true
+            local level = math.max(storage:getFillLevel(FillType.SEEDS) or 0, 0)
+            local take = math.min(level, math.max(amount - available, 0))
+            if take > 0 then
+                plan[#plan + 1] = {storage=storage, level=level, amount=take}
+            end
+            available = available + level
+        end
+    end
+    return available + 0.001 >= amount and plan or nil, available
 end
 
 function SB:requestBag(connection)
@@ -104,7 +132,7 @@ function SB:requestBag(connection)
     local x, y, z = getWorldTranslation(player.rootNode)
     local tx, ty, tz = getWorldTranslation(spec.triggerNode)
     if MathUtil.vector3Length(x - tx, y - ty, z - tz) > 5 then return end
-    if not self:seedBagDispenserIsReady() or spec.spawner == nil or spec.bagCapacity == nil or spec.storage == nil then
+    if not self:seedBagDispenserIsReady() or spec.spawner == nil or spec.bagCapacity == nil then
         reply(self, connection, "seedBagDispenser_notReady")
         return
     end
@@ -112,7 +140,10 @@ function SB:requestBag(connection)
         reply(self, connection, "seedBagDispenser_busy")
         return
     end
-    if spec.storage:getFillLevel(FillType.SEEDS) + 0.001 < spec.bagCapacity then
+    local plan, available = getWithdrawalPlan(self, spec.bagCapacity)
+    if plan == nil then
+        Logging.info("[SeedBagDispenser] Not enough seeds: available=%.3f L, required=%.0f L",
+            available, spec.bagCapacity)
         reply(self, connection, "seedBagDispenser_notEnoughSeeds")
         return
     end
@@ -142,8 +173,14 @@ function SB:onBagSpawned(pallet, status, fillType)
     end
     -- Bulk loading, selling, or ownership changes can happen during async spawn.
     -- Recheck stock before filling; until this point nothing has been debited.
-    if not self:seedBagDispenserIsReady() or self:getOwnerFarmId() ~= spec.requestFarmId
-        or spec.storage:getFillLevel(FillType.SEEDS) + 0.001 < spec.bagCapacity then
+    if not self:seedBagDispenserIsReady() or self:getOwnerFarmId() ~= spec.requestFarmId then
+        pallet:delete()
+        reply(self, connection, "seedBagDispenser_notReady")
+        return
+    end
+    -- Rebuild after async placement: the pipe may have taken seeds meanwhile.
+    local plan = getWithdrawalPlan(self, spec.bagCapacity)
+    if plan == nil then
         pallet:delete()
         reply(self, connection, "seedBagDispenser_notEnoughSeeds")
         return
@@ -160,7 +197,11 @@ function SB:onBagSpawned(pallet, status, fillType)
         reply(self, connection, "seedBagDispenser_spawnBlocked")
         return
     end
-    spec.storage:setFillLevel(spec.storage:getFillLevel(FillType.SEEDS) - transferred, FillType.SEEDS)
+    -- Fill first, then debit only the exact successful transfer. Each storage
+    -- supplies at most its planned share; never debit the whole bag per source.
+    for _, entry in ipairs(plan) do
+        entry.storage:setFillLevel(entry.level - entry.amount, FillType.SEEDS)
+    end
     reply(self, connection, "seedBagDispenser_bagReady")
 end
 

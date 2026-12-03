@@ -9,7 +9,7 @@
             <set path="vehicle.storeData.price" value="500"/>
             <set path="vehicle.storeData.brand" value="NONE"/>
             <set path="vehicle.storeData.financeCategory" value="OTHER"/>
-            <set path="vehicle.storeData.functions.function" value="$l10n_function_spices"/>
+            <set path="vehicle.storeData.functions.function" value="$l10n_function_euroPallet"/>
 
             <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#fillTypes" value="EUROPALLET"/>
             <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillType" value="EUROPALLET"/>

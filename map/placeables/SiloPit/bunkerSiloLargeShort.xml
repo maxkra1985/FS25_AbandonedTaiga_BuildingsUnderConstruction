@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <placeable type="constructibleBunkerSilo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
 	<storeData>
 		<name>
@@ -90,7 +90,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" StateName="Монтаж арматуры" class="ConstructibleStateBuilding" >
+				<state name="SETUP" StateName="$l10n_taiga_installing_reinforcement_068d1" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_01"				active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_02"				active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_03_formwork"	active="false"	updatePhysics="false"/>
@@ -115,7 +115,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_1" StateName="Монтаж арматуры" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_1" StateName="$l10n_taiga_installing_reinforcement_068d1" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_01"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="50"/>
 					<input fillType="BUILDING_METAL"		amount="4490"	usagePerHour="2250"/>
@@ -124,7 +124,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_2" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_2" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_02"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="100"/>
 					<input fillType="PLANKS"				amount="998"	usagePerHour="1000"/>
@@ -134,7 +134,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_3" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_3" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_03_formwork"	active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="33"/>
 					<input fillType="CEMENT"				amount="4990"	usagePerHour="1667"/>
@@ -143,7 +143,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_4" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_4" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_03_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_03"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="100"/>
@@ -154,7 +154,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_5" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_5" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_04_formwork"	active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="33"/>
 					<input fillType="CEMENT"				amount="4990"	usagePerHour="1667"/>
@@ -163,7 +163,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_6" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_6" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_04_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_04"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="100"/>
@@ -174,7 +174,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_7" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_7" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_05_formwork"	active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="33"/>
 					<input fillType="CEMENT"				amount="4890"	usagePerHour="1667"/>
@@ -183,7 +183,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_8" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_8" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_05_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_05"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="100"/>
@@ -194,7 +194,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_9" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_9" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_06_formwork"	active="true"	updatePhysics="true"/>
 					<toggleMesh node="phase_01"				active="false"	updatePhysics="false"/>
 					<input fillType="INSTRUMENT"			amount="98"		usagePerHour="33"/>
@@ -204,7 +204,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_10" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_10" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_06_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_06"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="100"/>
@@ -215,7 +215,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_11" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_11" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_07_formwork"	active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="33"/>
 					<input fillType="CEMENT"				amount="4990"	usagePerHour="1667"/>
@@ -224,7 +224,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_12" StateName="Монтаж опалубки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_12" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_07_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_07"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="100"/>
@@ -235,7 +235,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_13" StateName="Заливка бетона" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_13" StateName="$l10n_taiga_pouring_concrete_5193d" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_08_formwork"	active="true"	updatePhysics="true"/>
 					<toggleMesh node="phase_02"				active="false"	updatePhysics="false"/>
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="33"/>
@@ -245,7 +245,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_14" StateName="Монтаж освещения" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_14" StateName="$l10n_taiga_installing_lighting_9a6db" class="ConstructibleStateBuilding" >
 					<toggleMesh node="phase_08_formwork"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="phase_08"				active="true"	updatePhysics="true"/>
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="100"/>

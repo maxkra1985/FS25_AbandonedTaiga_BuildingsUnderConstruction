@@ -3,7 +3,7 @@
 	<storeData>
 		<name>$l10n_storeItem_animalSlaughterhouse</name>
 		<functions>
-			<function>Строящийся забойный цех со встроенным морозильным складом поддонов.</function>
+			<function>$l10n_taiga_slaughterhouse_under_construction_with_integrated_refri_c22b5</function>
 		</functions>
 		<image>map/placeables/FarmMeatIndustry/store_animalSlaughterhouse.dds</image>
 		<price>100</price>
@@ -55,7 +55,7 @@
 		</updateAreas>
 	</ai>
 	<infoTrigger triggerNode="infoTrigger"/>
-	<meatAnimalInput triggerNode="animalTrigger" moveButtonText="button_moveAnimal" unloadConfirmationText="message_unloadAnimalConfirmation" unloadSuccessText="message_unloadAnimalSuccess">
+	<meatAnimalInput triggerNode="animalTrigger" moveButtonText="meatInput_move" unloadConfirmationText="meatInput_confirm" unloadSuccessText="meatInput_success">
 		<animal type="COW" fillType="COW_INPUT" healthWeightPenalty="0.45" foodWeightPenalty="0.50" minWeightFactor="0.05" healthYieldPenalty="0.08" foodYieldPenalty="0.12" minYieldFactor="0.75">
 			<weight age="0" kg="45"/>
 			<weight age="6" kg="220"/>
@@ -434,7 +434,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" class="ConstructibleStateBuilding" StateName="Монтаж арматуры">
+				<state name="SETUP" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_reinforcement_068d1">
 					<toggleMesh node="productionPoint" active="false" updatePhysics="true"/>
 					<toggleMesh node="sellingStation" active="false" updatePhysics="true"/>
 					<toggleMesh node="freezerWarehouse" active="false" updatePhysics="true"/>
@@ -485,7 +485,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="Монтаж опалубки">
+				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_formwork_cf9ff">
 					<toggleMesh node="phase_01" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_01_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_02_props" active="true" updatePhysics="true"/>
@@ -497,7 +497,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="Заливка фундамента">
+				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
 					<toggleMesh node="phase_02" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_02_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_03_props" active="true" updatePhysics="true"/>
@@ -507,7 +507,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="Заливка фундамента">
+				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
 					<toggleMesh node="phase_03" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_03_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_04_props" active="true" updatePhysics="true"/>
@@ -517,7 +517,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="Заливка фундамента">
+				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
 					<toggleMesh node="phase_04" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_04_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_05_props" active="true" updatePhysics="true"/>
@@ -527,7 +527,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_05" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_01" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_02" active="false" updatePhysics="true"/>
@@ -542,7 +542,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_06" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_06_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_07_props" active="true" updatePhysics="true"/>
@@ -553,7 +553,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_07" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_07_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_08_props" active="true" updatePhysics="true"/>
@@ -564,7 +564,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_8" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_8" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_08" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_08_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_09_props" active="true" updatePhysics="true"/>
@@ -575,7 +575,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_9" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_9" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_09" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_09_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_10_props" active="true" updatePhysics="true"/>
@@ -586,7 +586,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_10" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_10" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_10" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_10_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_11_props" active="true" updatePhysics="true"/>
@@ -597,7 +597,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_11" class="ConstructibleStateBuilding" StateName="Укладка венцов сруба">
+				<state name="BUILDING_11" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
 					<toggleMesh node="phase_11" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_11_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_12_props" active="true" updatePhysics="true"/>
@@ -608,7 +608,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_12" class="ConstructibleStateBuilding" StateName="Набивка обрешётки крыши">
+				<state name="BUILDING_12" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_roof_battens_b5028">
 					<toggleMesh node="phase_12" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_12_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_13_props" active="true" updatePhysics="true"/>
@@ -620,7 +620,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_13" class="ConstructibleStateBuilding" StateName="Укладка кровли">
+				<state name="BUILDING_13" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_roofing_9c954">
 					<toggleMesh node="phase_13" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_13_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_14_props" active="true" updatePhysics="true"/>
@@ -631,7 +631,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_14" class="ConstructibleStateBuilding" StateName="Монтаж электрики">
+				<state name="BUILDING_14" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_electrical_systems_6b40c">
 					<toggleMesh node="phase_14" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_14_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_15_props" active="true" updatePhysics="true"/>
@@ -643,7 +643,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_15" class="ConstructibleStateBuilding" StateName="Монтаж металлоконструкций">
+				<state name="BUILDING_15" class="ConstructibleStateBuilding" StateName="$l10n_taiga_assembling_steel_structures_1043c">
 					<toggleMesh node="phase_15" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_15_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_16_props" active="true" updatePhysics="true"/>
@@ -655,7 +655,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_16" class="ConstructibleStateBuilding" StateName="Монтаж окон и дверей">
+				<state name="BUILDING_16" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_windows_and_doors_ded4e">
 					<toggleMesh node="phase_16" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_16_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_17_props" active="true" updatePhysics="true"/>
@@ -668,7 +668,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_17" class="ConstructibleStateBuilding" StateName="Монтаж мебели">
+				<state name="BUILDING_17" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_furniture_83a3f">
 					<toggleMesh node="phase_17" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_17_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_18_props" active="true" updatePhysics="true"/>
@@ -679,7 +679,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_18" class="ConstructibleStateBuilding" StateName="Завершение строительства">
+				<state name="BUILDING_18" class="ConstructibleStateBuilding" StateName="$l10n_taiga_completing_construction_1c6ba">
 					<toggleMesh node="phase_18" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_18_props" active="false" updatePhysics="true"/>
 					<input fillType="INSTRUMENT" amount="20" usagePerHour="5"/>

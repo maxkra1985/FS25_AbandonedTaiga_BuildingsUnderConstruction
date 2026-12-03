@@ -43,7 +43,7 @@ function AnimalScreenTrailerMeatPlant:getTargetName()
         return self.meatPlant:getName()
     end
 
-    return string.format("%s - %s (%d / %d kg)", self.meatPlant:getName(), title, math.floor(fillLevel + 0.5), math.floor(capacity + 0.5))
+    return string.format(g_i18n:getText("meatInput_storage", PlaceableMeatAnimalInput.MOD_NAME), self.meatPlant:getName(), title, math.floor(fillLevel + 0.5), math.floor(capacity + 0.5))
 end
 
 function AnimalScreenTrailerMeatPlant:getSourceActionText()
@@ -51,7 +51,7 @@ function AnimalScreenTrailerMeatPlant:getSourceActionText()
         return string.format(self.moveButtonText, self.plantName)
     end
 
-    return g_i18n:getText("action_tip")
+    return g_i18n:getText("meatInput_move", PlaceableMeatAnimalInput.MOD_NAME):format(self.meatPlant:getName())
 end
 
 function AnimalScreenTrailerMeatPlant:getTargetActionText()
@@ -94,10 +94,10 @@ function AnimalScreenTrailerMeatPlant:getApplySourceConfirmationText(animalTypeI
     if self.unloadConfirmationText ~= nil and self.plantName ~= nil then
         text = string.format(self.unloadConfirmationText, numItems, name, self.plantName)
     else
-        text = string.format("Move %d animals (%s)?", numItems, name)
+        text = string.format(g_i18n:getText("meatInput_confirmationFallback", PlaceableMeatAnimalInput.MOD_NAME), numItems, name)
     end
 
-    return string.format("%s\n%d kg", text, math.floor(totalWeight + 0.5))
+    return string.format(g_i18n:getText("meatInput_weight", PlaceableMeatAnimalInput.MOD_NAME), text, math.floor(totalWeight + 0.5))
 end
 
 function AnimalScreenTrailerMeatPlant:getErrorText(errorCode)
@@ -110,10 +110,10 @@ function AnimalScreenTrailerMeatPlant:getErrorText(errorCode)
     elseif errorCode == MeatAnimalMoveEvent.ERROR_NOT_ENOUGH_ANIMALS then
         return g_i18n:getText("shop_messageNotEnoughAnimals")
     elseif errorCode == MeatAnimalMoveEvent.ERROR_NOT_ENOUGH_SPACE then
-        return "Not enough free storage for the calculated animal weight"
+        return g_i18n:getText("meatInput_noSpace", PlaceableMeatAnimalInput.MOD_NAME)
     end
 
-    return "Animal could not be moved to the meat processing plant"
+    return g_i18n:getText("meatInput_failed", PlaceableMeatAnimalInput.MOD_NAME)
 end
 
 function AnimalScreenTrailerMeatPlant:applySource(animalTypeIndex, itemIndex, numItems)
@@ -146,10 +146,10 @@ function AnimalScreenTrailerMeatPlant:onAnimalMovedToPlant(errorCode, movedWeigh
         if self.unloadSuccessText ~= nil and self.plantName ~= nil then
             text = string.format(self.unloadSuccessText, self.plantName)
         else
-            text = "Animals were moved to the meat processing plant"
+            text = g_i18n:getText("meatInput_successFallback", PlaceableMeatAnimalInput.MOD_NAME)
         end
 
-        text = string.format("%s (%d kg)", text, math.floor((movedWeight or 0) + 0.5))
+        text = string.format(g_i18n:getText("meatInput_resultWeight", PlaceableMeatAnimalInput.MOD_NAME), text, math.floor((movedWeight or 0) + 0.5))
         self.sourceActionFinished(false, text)
     else
         self.sourceActionFinished(true, self:getErrorText(errorCode))

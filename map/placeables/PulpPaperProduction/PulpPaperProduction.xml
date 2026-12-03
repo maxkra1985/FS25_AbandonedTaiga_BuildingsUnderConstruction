@@ -4,9 +4,9 @@
 		<name>$l10n_PulpPaperProduction</name>
 		<image>map/placeables/PulpPaperProduction/store_PulpPaperProduction.dds</image>
 		<functions>
-			<function>Возводимое целлюлозно-бумажное производство, потребляющее щепу.</function>
-			<function>Для его возведения требуются инструменты, цемент, железо, брёвна, доски, длинные доски, металл, кровельные панели и гвозди.</function>
-			<function>Оформление проекта на строительство данного производства составляет 100$.</function>
+			<function>$l10n_taiga_pulp_and_paper_plant_under_construction_7a124</function>
+			<function>$l10n_taiga_construction_requires_tools_cement_construction_steel_74fe2</function>
+			<function>$l10n_taiga_the_construction_project_registration_fee_for_4502f</function>
 		</functions>
 		<price>100</price>
 		<canBeSold>true</canBeSold>

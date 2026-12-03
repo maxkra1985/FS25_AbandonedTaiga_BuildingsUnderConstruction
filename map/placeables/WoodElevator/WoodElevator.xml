@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <placeable type="constructibleSeedCleaningElevator" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
 	<storeData>
-		<name>Деревянный элеватор</name>
+		<name>$l10n_taiga_wooden_grain_elevator_a12a0</name>
 		<functions>
-			<function>Возводимый элеватор с зерноочистительным оборудованием, хранит зерновые и масличные культуры, убираемые зерноуборочным комбайном.</function>
-			<function>Очищает пшеницу, ячмень, овёс и сорго с выделением зерновых отходов.</function>
-			<function>Для строительства требуются инструменты, строительное железо, цемент, деревянные балки, доски, длинные доски, OSB плиты, листовое железо, отделка и гвозди.</function>
-			<function>С рейтинга 10 доступны отдельные рецепты очистки с отбором и протравливанием семян. Протравитель принимается на паллетах у зоны разгрузки зерна; семена выдаются через загрузочную трубу или бигбэгами по 1 000 л у наружной стены со стороны въезда.</function>
+			<function>$l10n_taiga_grain_elevator_under_construction_with_cleaning_c1b51</function>
+			<function>$l10n_taiga_cleans_wheat_barley_oats_and_sorghum_f90f2</function>
+			<function>$l10n_taiga_construction_requires_tools_construction_steel_cement_ab012</function>
+			<function>$l10n_taiga_at_rating_separate_cleaning_recipes_select_fe6b5</function>
 		</functions>
 		<image>map/placeables/WoodElevator/storage_WoodElevator.dds</image>
 		<price>100</price>
@@ -132,7 +132,7 @@
 
 	<productionPoint>
 		<productions sharedThroughputCapacity="false">
-			<production id="clean_wheat" name="Очистка пшеницы" cyclesPerHour="10" costsPerActiveHour="15">
+			<production id="clean_wheat" name="$l10n_taiga_cleaning_wheat_93a30" cyclesPerHour="10" costsPerActiveHour="15">
 				<inputs>
 					<input fillType="WHEAT" amount="1000"/>
 				</inputs>
@@ -141,7 +141,7 @@
 					<output fillType="GRAINWASTE" amount="100"/>
 				</outputs>
 			</production>
-			<production id="clean_barley" name="Очистка ячменя" cyclesPerHour="10" costsPerActiveHour="15">
+			<production id="clean_barley" name="$l10n_taiga_cleaning_barley_bf5ab" cyclesPerHour="10" costsPerActiveHour="15">
 				<inputs>
 					<input fillType="BARLEY" amount="1000"/>
 				</inputs>
@@ -150,7 +150,7 @@
 					<output fillType="GRAINWASTE" amount="100"/>
 				</outputs>
 			</production>
-			<production id="clean_oat" name="Очистка овса" cyclesPerHour="10" costsPerActiveHour="15">
+			<production id="clean_oat" name="$l10n_taiga_cleaning_oats_c10fc" cyclesPerHour="10" costsPerActiveHour="15">
 				<inputs>
 					<input fillType="OAT" amount="1000"/>
 				</inputs>
@@ -159,7 +159,7 @@
 					<output fillType="GRAINWASTE" amount="100"/>
 				</outputs>
 			</production>
-			<production id="clean_sorghum" name="Очистка сорго" cyclesPerHour="10" costsPerActiveHour="15">
+			<production id="clean_sorghum" name="$l10n_taiga_cleaning_sorghum_db5f0" cyclesPerHour="10" costsPerActiveHour="15">
 				<inputs>
 					<input fillType="SORGHUM" amount="1000"/>
 				</inputs>
@@ -168,7 +168,7 @@
 					<output fillType="GRAINWASTE" amount="100"/>
 				</outputs>
 			</production>
-			<production id="clean_wheat_seeds" name="Очистка пшеницы с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+			<production id="clean_wheat_seeds" name="$l10n_taiga_cleaning_wheat_with_seed_selection_rating_1f6c0" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
 				<inputs>
 					<input fillType="WHEAT" amount="1000" />
 					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
@@ -179,7 +179,7 @@
 					<output fillType="SEEDS" amount="20" />
 				</outputs>
 			</production>
-			<production id="clean_barley_seeds" name="Очистка ячменя с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+			<production id="clean_barley_seeds" name="$l10n_taiga_cleaning_barley_with_seed_selection_rating_8f731" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
 				<inputs>
 					<input fillType="BARLEY" amount="1000" />
 					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
@@ -190,7 +190,7 @@
 					<output fillType="SEEDS" amount="20" />
 				</outputs>
 			</production>
-			<production id="clean_oat_seeds" name="Очистка овса с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+			<production id="clean_oat_seeds" name="$l10n_taiga_cleaning_oats_with_seed_selection_rating_cf523" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
 				<inputs>
 					<input fillType="OAT" amount="1000" />
 					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
@@ -201,7 +201,7 @@
 					<output fillType="SEEDS" amount="20" />
 				</outputs>
 			</production>
-			<production id="clean_sorghum_seeds" name="Очистка сорго с отбором семян [рейтинг 10]" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
+			<production id="clean_sorghum_seeds" name="$l10n_taiga_cleaning_sorghum_with_seed_selection_rating_5b255" cyclesPerHour="10" costsPerActiveHour="15" minRating="10">
 				<inputs>
 					<input fillType="SORGHUM" amount="1000" />
 					<input fillType="LIQUIDSEEDTREATMENT" amount="0.16" />
@@ -216,7 +216,7 @@
 
 		<storage isExtension="false"
 				fillLevelSyncThreshold="50"
-				capacity="20000000"
+				capacity="21000000"
 				supportsMultipleFillTypes="true"
 				fillTypes="WHEAT BARLEY OAT CANOLA SORGHUM SUNFLOWER SOYBEAN MAIZE WHEAT_CLEAN BARLEY_CLEAN OAT_CLEAN SORGHUM_CLEAN GRAINWASTE SEEDS LIQUIDSEEDTREATMENT">
 			<capacity fillType="LIQUIDSEEDTREATMENT" capacity="1000"/>
@@ -288,7 +288,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" StateName="Монтаж арматуры" class="ConstructibleStateBuilding">
+				<state name="SETUP" StateName="$l10n_taiga_installing_reinforcement_068d1" class="ConstructibleStateBuilding">
 					<!-- phase_01: установка арматуры -->
 					<toggleMesh node="productionRoot" active="false" updatePhysics="false"/>
 					<toggleMesh node="finalCollision" active="false" updatePhysics="false"/>
@@ -362,7 +362,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_1" StateName="Монтаж опалубки" class="ConstructibleStateBuilding">
+				<state name="BUILDING_1" StateName="$l10n_taiga_installing_formwork_cf9ff" class="ConstructibleStateBuilding">
 					<!-- phase_02: установка опалубки; целевая длительность 6 ч -->
 					<toggleMesh node="phase_01_props" active="false" updatePhysics="false"/>
 					<toggleMesh node="phase_01_prepare" active="true" updatePhysics="true"/>
@@ -374,7 +374,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_2" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_2" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_03: заливка фундамента, часть 1; целевая длительность 5 ч -->
 					<toggleMesh node="phase_02_props" active="false" updatePhysics="false"/>
 					<toggleMesh node="phase_02_prepare" active="true" updatePhysics="true"/>
@@ -384,7 +384,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_3" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_3" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_04: заливка фундамента, часть 2; целевая длительность 5 ч -->
 					<toggleMesh node="phase_03_fundament01" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_03_props" active="false" updatePhysics="false"/>
@@ -394,7 +394,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_4" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_4" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_05: заливка фундамента, часть 3; целевая длительность 5 ч -->
 					<toggleMesh node="phase_04_fundament02" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_04_props" active="false" updatePhysics="false"/>
@@ -404,7 +404,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_5" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_5" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_06: заливка фундамента, часть 4; целевая длительность 5 ч -->
 					<toggleMesh node="phase_05_fundament03" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_05_props" active="false" updatePhysics="false"/>
@@ -414,7 +414,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_6" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_6" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_07: заливка фундамента, часть 5; целевая длительность 5 ч -->
 					<toggleMesh node="phase_06_fundament04" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_06_props" active="false" updatePhysics="false"/>
@@ -424,7 +424,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_7" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_7" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_08: заливка фундамента, часть 6; целевая длительность 5 ч -->
 					<toggleMesh node="phase_07_fundament05" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_07_props" active="false" updatePhysics="false"/>
@@ -434,7 +434,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_8" StateName="Заливка фундамента" class="ConstructibleStateBuilding">
+				<state name="BUILDING_8" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding">
 					<!-- phase_09: заливка фундамента, часть 7; целевая длительность 5 ч -->
 					<toggleMesh node="phase_08_fundament06" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_08_props" active="false" updatePhysics="false"/>
@@ -444,7 +444,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_9" StateName="Установка оборудования" class="ConstructibleStateBuilding">
+				<state name="BUILDING_9" StateName="$l10n_taiga_installing_equipment_0c12d" class="ConstructibleStateBuilding">
 					<!-- phase_10: оборудование зерноприёмника и зерноочистителя; целевая длительность 4 ч -->
 					<toggleMesh node="phase_09_fundament07" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_09_props" active="false" updatePhysics="false"/>
@@ -457,7 +457,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_10" StateName="Монтаж зернового бункера" class="ConstructibleStateBuilding">
+				<state name="BUILDING_10" StateName="$l10n_taiga_installing_the_grain_hopper_01f39" class="ConstructibleStateBuilding">
 					<!-- phase_11: зерновой бункер 1; целевая длительность 4 ч -->
 					<toggleMesh node="phase_10_equipment" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_10_props" active="false" updatePhysics="false"/>
@@ -468,7 +468,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_11" StateName="Монтаж зернового бункера" class="ConstructibleStateBuilding">
+				<state name="BUILDING_11" StateName="$l10n_taiga_installing_the_grain_hopper_01f39" class="ConstructibleStateBuilding">
 					<!-- phase_12: зерновой бункер 2; целевая длительность 4 ч -->
 					<toggleMesh node="phase_11_grainSilo_01" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_11_props" active="false" updatePhysics="false"/>
@@ -479,7 +479,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_12" StateName="Монтаж зернового бункера" class="ConstructibleStateBuilding">
+				<state name="BUILDING_12" StateName="$l10n_taiga_installing_the_grain_hopper_01f39" class="ConstructibleStateBuilding">
 					<!-- phase_13: зерновой бункер 3; целевая длительность 4 ч -->
 					<toggleMesh node="phase_12_grainSilo_02" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_12_props" active="false" updatePhysics="false"/>
@@ -490,7 +490,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_13" StateName="Монтаж каркаса стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_13" StateName="$l10n_taiga_assembling_wall_frames_a73cf" class="ConstructibleStateBuilding">
 					<!-- phase_14: каркас стен, часть 1; целевая длительность 4 ч -->
 					<toggleMesh node="phase_13_grainSilo_03" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_13_props" active="false" updatePhysics="false"/>
@@ -501,7 +501,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_14" StateName="Монтаж каркаса стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_14" StateName="$l10n_taiga_assembling_wall_frames_a73cf" class="ConstructibleStateBuilding">
 					<!-- phase_15: каркас стен, часть 2 (восстановлено по i3d); целевая длительность 4 ч -->
 					<toggleMesh node="phase_14_frame_01" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_14_props" active="false" updatePhysics="false"/>
@@ -512,7 +512,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_15" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_15" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_16: обшивка стен, часть 1; целевая длительность 4 ч -->
 					<toggleMesh node="phase_15_frame_02" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_15_props" active="false" updatePhysics="false"/>
@@ -524,7 +524,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_16" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_16" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_17: обшивка стен, часть 2; целевая длительность 4 ч -->
 					<toggleMesh node="phase_16_wall_01" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_16_props" active="false" updatePhysics="false"/>
@@ -536,7 +536,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_17" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_17" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_18: обшивка стен, часть 3; целевая длительность 4 ч -->
 					<toggleMesh node="phase_17_wall_02" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_17_props" active="false" updatePhysics="false"/>
@@ -548,7 +548,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_18" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_18" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_19: обшивка стен, часть 4; целевая длительность 4 ч -->
 					<toggleMesh node="phase_18_wall_03" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_18_props" active="false" updatePhysics="false"/>
@@ -560,7 +560,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_19" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_19" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_20: обшивка стен, часть 5; целевая длительность 4 ч -->
 					<toggleMesh node="phase_19_wall_04" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_19_props" active="false" updatePhysics="false"/>
@@ -572,7 +572,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_20" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_20" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_21: обшивка стен, часть 6; целевая длительность 4 ч -->
 					<toggleMesh node="phase_20_wall_05" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_20_props" active="false" updatePhysics="false"/>
@@ -584,7 +584,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_21" StateName="Монтаж стропильной системы" class="ConstructibleStateBuilding">
+				<state name="BUILDING_21" StateName="$l10n_taiga_installing_the_roof_frame_90da5" class="ConstructibleStateBuilding">
 					<!-- phase_22: стропильная система; целевая длительность 6 ч -->
 					<toggleMesh node="phase_21_wall_06" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_21_props" active="false" updatePhysics="false"/>
@@ -595,7 +595,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_22" StateName="Обшивка стен" class="ConstructibleStateBuilding">
+				<state name="BUILDING_22" StateName="$l10n_taiga_cladding_walls_5ba68" class="ConstructibleStateBuilding">
 					<!-- phase_23: основная обшивка стен; целевая длительность 6 ч -->
 					<toggleMesh node="phase_22_stropila" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_22_props" active="false" updatePhysics="false"/>
@@ -608,7 +608,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_23" StateName="Каркас нории и навеса" class="ConstructibleStateBuilding">
+				<state name="BUILDING_23" StateName="$l10n_taiga_bucket_elevator_and_shelter_frame_54d81" class="ConstructibleStateBuilding">
 					<!-- phase_24: каркас нории и навеса; целевая длительность 4 ч -->
 					<toggleMesh node="phase_23_sheathing" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_23_props" active="false" updatePhysics="false"/>
@@ -619,7 +619,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_24" StateName="Установка оборудования" class="ConstructibleStateBuilding">
+				<state name="BUILDING_24" StateName="$l10n_taiga_installing_equipment_0c12d" class="ConstructibleStateBuilding">
 					<!-- phase_25: транспортировка зерна, лестницы и помосты; целевая длительность 6 ч -->
 					<toggleMesh node="phase_24_noria" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_24_props" active="false" updatePhysics="false"/>
@@ -632,7 +632,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_25" StateName="Обшивка стен нории" class="ConstructibleStateBuilding">
+				<state name="BUILDING_25" StateName="$l10n_taiga_cladding_bucket_elevator_walls_2e13a" class="ConstructibleStateBuilding">
 					<!-- phase_26: обшивка нории, часть 1; целевая длительность 4 ч -->
 					<toggleMesh node="phase_25_equipment" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_25_props" active="false" updatePhysics="false"/>
@@ -645,7 +645,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_26" StateName="Установка оборудования нории" class="ConstructibleStateBuilding">
+				<state name="BUILDING_26" StateName="$l10n_taiga_installing_bucket_elevator_equipment_c630d" class="ConstructibleStateBuilding">
 					<!-- phase_27: оборудование нории; целевая длительность 8 ч -->
 					<toggleMesh node="phase_26_sheathing" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_26_props" active="false" updatePhysics="false"/>
@@ -657,7 +657,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_27" StateName="Монтаж обрешётки крыши" class="ConstructibleStateBuilding">
+				<state name="BUILDING_27" StateName="$l10n_taiga_installing_roof_battens_67889" class="ConstructibleStateBuilding">
 					<!-- phase_28: обрешётка крыши; целевая длительность 6 ч -->
 					<toggleMesh node="phase_27_equipment" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_27_props" active="false" updatePhysics="false"/>
@@ -668,7 +668,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_28" StateName="Обшивка нории" class="ConstructibleStateBuilding">
+				<state name="BUILDING_28" StateName="$l10n_taiga_cladding_the_bucket_elevator_b22e9" class="ConstructibleStateBuilding">
 					<!-- phase_29: обшивка нории, часть 2; целевая длительность 4 ч -->
 					<toggleMesh node="phase_28_supportPillars" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_28_props" active="false" updatePhysics="false"/>
@@ -681,7 +681,7 @@
 					<sounds><active template="carpenterSmallWork"/></sounds>
 				</state>
 
-				<state name="BUILDING_29" StateName="Монтаж кровли" class="ConstructibleStateBuilding">
+				<state name="BUILDING_29" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding">
 					<!-- phase_30: монтаж кровли; целевая длительность 8 ч -->
 					<toggleMesh node="phase_29_sheathing" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_29_props" active="false" updatePhysics="false"/>
@@ -693,7 +693,7 @@
 					<sounds><active template="constructibleActive"/></sounds>
 				</state>
 
-				<state name="BUILDING_30" StateName="Монтаж электрики, отделка" class="ConstructibleStateBuilding">
+				<state name="BUILDING_30" StateName="$l10n_taiga_electrical_installation_and_finishing_b146b" class="ConstructibleStateBuilding">
 					<!-- phase_31_furniture: вентиляция, окна, двери, электрика и финальная отделка; оценочная длительность 8 ч -->
 					<toggleMesh node="phase_30_corrugatedSheets" active="true" updatePhysics="true"/>
 					<toggleMesh node="phase_30_props" active="false" updatePhysics="false"/>

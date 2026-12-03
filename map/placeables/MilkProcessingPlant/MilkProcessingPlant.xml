@@ -226,9 +226,9 @@
 		<playerTrigger node="storagePlayerTrigger"/>
 		<objectTrigger node="storagePalletTrigger"/>
 		<transferFromStorage playerTrigger="transferFromStorageTrigger">
-			<destination fillType="GOATMILK" target="productionStorage" actionText="В производство"/>
-			<destination fillType="BUFFALOMILK" target="productionStorage" actionText="В производство"/>
-			<destination fillType="SUGAR" target="productionStorage" actionText="В производство"/>
+			<destination fillType="GOATMILK" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
+			<destination fillType="BUFFALOMILK" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
+			<destination fillType="SUGAR" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
 		</transferFromStorage>
 		<spawnAreas>
 			<spawnArea startNode="spawnAreaStart_Row1" endNode="spawnAreaEnd_Row1" maxHeight="3"/>
@@ -288,7 +288,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" class="ConstructibleStateBuilding" StateName="Монтаж арматуры">
+				<state name="SETUP" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_reinforcement_068d1">
 					<!-- Функциональные узлы активируются только после завершения строительства. -->
 					<toggleMesh node="productionPoint" active="false" updatePhysics="true"/>
 					<toggleMesh node="storage" active="false" updatePhysics="true"/>
@@ -308,7 +308,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="Монтаж опалубки">
+				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_formwork_cf9ff">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_02" active="true" updatePhysics="true" progressStepByStep="true"/>
@@ -324,7 +324,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="Заливка фундамента">
+				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_03" active="true" updatePhysics="true" progressStepByStep="true"/>
@@ -342,7 +342,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="Возведение первого этажа">
+				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="$l10n_taiga_building_the_ground_floor_13a72">
 					<!-- Прячем опалубку и арматуру -->
 					<toggleMesh node="phase_01" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_02" active="false" updatePhysics="true"/>
@@ -360,7 +360,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="Монтаж межэтажного перекрытия">
+				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_the_upper_floor_structure_74881">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_05" active="true" updatePhysics="true" progressStepByStep="true"/>
@@ -378,7 +378,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="Возведение второго этажа">
+				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="$l10n_taiga_building_the_upper_floor_e02a3">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_06" active="true" updatePhysics="true" progressStepByStep="true"/>
@@ -394,7 +394,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="Монтаж обрешётки и кровли">
+				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_battens_and_roofing_5cee5">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_07" active="true" updatePhysics="true" progressStepByStep="true"/>
@@ -413,7 +413,7 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="Монтаж оборудования и коммуникаций">
+				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_equipment_and_utilities_58703">
 
 					<!-- Основная геометрия стадии появляется по отдельным Shape в порядке Scenegraph. -->
 					<toggleProgressMesh node="phase_08" active="true" updatePhysics="true" progressStepByStep="true"/>

@@ -132,7 +132,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" class="ConstructibleStateBuilding" StateName="Фундамент">
+				<state name="SETUP" class="ConstructibleStateBuilding" StateName="$l10n_taiga_foundation_807e6">
 					<toggleMesh node="productionPoint" active="false" updatePhysics="true"/>
 					<toggleMesh node="constructibleSellingStation" active="true" updatePhysics="true"/>
 					<toggleHotspot index="1" isVisible="true"/>
@@ -145,7 +145,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="FRAME" class="ConstructibleStateBuilding" StateName="Металлический каркас">
+				<state name="FRAME" class="ConstructibleStateBuilding" StateName="$l10n_taiga_steel_frame_2479a">
 					<toggleProgressMesh node="phase02" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase02_props01" updatePhysics="true" progressStepMin="0" progressStepMax="34"/>
 					<toggleProgressMesh node="phase02_props02" updatePhysics="true" progressStepMin="33" progressStepMax="67"/>
@@ -156,7 +156,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="TANK" class="ConstructibleStateBuilding" StateName="Монтаж топливного резервуара">
+				<state name="TANK" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_the_fuel_tank_38012">
 					<toggleProgressMesh node="phase03" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase03_props01" updatePhysics="true" progressStepMin="0" progressStepMax="51"/>
 					<toggleProgressMesh node="phase03_props02" updatePhysics="true" progressStepMin="49" progressStepMax="100"/>
@@ -167,7 +167,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="UTILITIES" class="ConstructibleStateBuilding" StateName="Электрика и коммуникации">
+				<state name="UTILITIES" class="ConstructibleStateBuilding" StateName="$l10n_taiga_electrical_systems_and_utilities_0f072">
 					<toggleProgressMesh node="phase04" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase04_props01" updatePhysics="true" progressStepMin="0" progressStepMax="100"/>
 					<input fillType="INSTRUMENT" amount="22" usagePerHour="50"/>
@@ -177,7 +177,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="SILO" class="ConstructibleStateBuilding" StateName="Монтаж зернового силоса">
+				<state name="SILO" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_the_grain_silo_5dbc7">
 					<toggleProgressMesh node="phase05" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase05_props01" updatePhysics="true" progressStepMin="0" progressStepMax="51"/>
 					<toggleProgressMesh node="phase05_props02" updatePhysics="true" progressStepMin="49" progressStepMax="100"/>
@@ -188,7 +188,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="EQUIPMENT" class="ConstructibleStateBuilding" StateName="Производственное оборудование">
+				<state name="EQUIPMENT" class="ConstructibleStateBuilding" StateName="$l10n_taiga_production_equipment_b5d14">
 					<toggleProgressMesh node="phase06" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase06_props01" updatePhysics="true" progressStepMin="0" progressStepMax="34"/>
 					<toggleProgressMesh node="phase06_props02" updatePhysics="true" progressStepMin="33" progressStepMax="67"/>
@@ -200,7 +200,7 @@
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="ROOF" class="ConstructibleStateBuilding" StateName="Кровля, дымоходы и освещение">
+				<state name="ROOF" class="ConstructibleStateBuilding" StateName="$l10n_taiga_roofing_chimneys_and_lighting_7336a">
 					<toggleProgressMesh node="phase07" active="true" updatePhysics="true" progressStepByStep="true"/>
 					<toggleProgressMesh node="phase07_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="20.000000"/>
 					<toggleProgressMesh node="phase07_props02" updatePhysics="true" progressStepMin="20.000000" progressStepMax="40.000000"/>

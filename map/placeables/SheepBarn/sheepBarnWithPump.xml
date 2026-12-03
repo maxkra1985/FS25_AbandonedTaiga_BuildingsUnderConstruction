@@ -4,9 +4,9 @@
 		<name>$l10n_SheepBarnWithPump</name>
 		<image>map/placeables/SheepBarn/store_sheepBarn.dds</image>
 		<functions>
-			<function>Возводимая овчарня на 250 голов.</function>
-			<function>Для её возведения требуются инструменты, деревянные балки, доски, длинные доски, кровельные панели, строительное и листовое железо, гвозди.</function>
-			<function>Оформление проекта на строительство данной овчарни составляет 100$.</function>
+			<function>$l10n_taiga_sheep_barn_under_construction_for_sheep_649c5</function>
+			<function>$l10n_taiga_construction_requires_tools_wooden_beams_planks_e6116</function>
+			<function>$l10n_taiga_the_construction_project_registration_fee_for_48294</function>
 		</functions>
 		<lifetime>1000</lifetime>
 		<price>100</price>
@@ -175,7 +175,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" StateName="Установка опор каркаса" class="ConstructibleStateBuilding" >
+				<state name="SETUP" StateName="$l10n_taiga_installing_frame_supports_047bc" class="ConstructibleStateBuilding" >
 					<toggleMesh node="fenceNodes"			active="false"	updatePhysics="false"/>
 					<toggleMesh node="husbandry"			active="false"	updatePhysics="false"/>
 					<toggleMesh node="supportPillars"		active="false"	updatePhysics="false"/>
@@ -199,7 +199,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_1" StateName="Монтаж каркаса" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_1" StateName="$l10n_taiga_assembling_the_frame_f9e9b" class="ConstructibleStateBuilding" >
 					<toggleMesh node="supportPillars"		active="true"	updatePhysics="true"/>		<!-- столбы каркаса установлены -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="33"/>			<!-- устанавливаем поперечные крепления -->
 					<input fillType="WOODBEAM"				amount="2998"	usagePerHour="1000"/>
@@ -209,7 +209,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_2" StateName="Обшивка стен каркаса" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_2" StateName="$l10n_taiga_cladding_framed_walls_e8cc3" class="ConstructibleStateBuilding" >
 					<toggleMesh node="crossMounts"			active="true"	updatePhysics="true"/>		<!-- поперечины установлены -->
 					<input fillType="INSTRUMENT"			amount="149"	usagePerHour="30"/>			<!-- обиваем стены досками -->
 					<input fillType="PLANKS"				amount="4998"	usagePerHour="1000"/>
@@ -220,7 +220,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_3" StateName="Укладываем балки перекрытия" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_3" StateName="$l10n_taiga_laying_floor_beams_d9f23" class="ConstructibleStateBuilding" >
 					<toggleMesh node="walls"				active="true"	updatePhysics="true"/>		<!-- стены обшиты -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="33"/>			<!-- укладываем балки перекрытия -->
 					<input fillType="WOODBEAM"				amount="2998"	usagePerHour="1000"/>
@@ -230,7 +230,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_4" StateName="Монтаж стропил" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_4" StateName="$l10n_taiga_installing_rafters_fbcc7" class="ConstructibleStateBuilding" >
 					<toggleMesh node="floorBeams"			active="true"	updatePhysics="true"/>		<!-- перекрытия установлены -->
 					<input fillType="INSTRUMENT"			amount="49"		usagePerHour="50"/>			<!-- устанавливаем стропила -->
 					<input fillType="WOODBEAM"				amount="2998"	usagePerHour="3000"/>
@@ -240,7 +240,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_5" StateName="Набивка обрешётки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_5" StateName="$l10n_taiga_installing_battens_30e12" class="ConstructibleStateBuilding" >
 					<toggleMesh  node="rafters"				active="true"	updatePhysics="true"/>		<!-- стропила установлены -->
 					<input fillType="INSTRUMENT"			amount="49"		usagePerHour="50"/>			<!-- набиваем обрешётку -->
 					<input fillType="PLANKS"				amount="998"	usagePerHour="1000"/>
@@ -251,7 +251,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_6" StateName="Монтаж кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_6" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding" >
 					<toggleMesh node="lathings"		active="true"	updatePhysics="true"/>				<!-- обрешётка набита -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="50"/>			<!-- укладываем крышу -->
 					<input fillType="ROOFPLATES"			amount="4995"	usagePerHour="2500"/>
@@ -261,7 +261,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_7" StateName="Монтаж ёмкостей воды" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_7" StateName="$l10n_taiga_installing_water_tanks_15803" class="ConstructibleStateBuilding" >
 					<toggleMesh node="roofs"				active="true"	updatePhysics="true"/>		<!-- крыша уложена -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="50"/>			<!-- устанавливаем ёмкости с водой -->
 					<input fillType="METAL"					amount="1995"	usagePerHour="1000"/>
@@ -270,7 +270,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_8" StateName="Монтаж водного насоса" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_8" StateName="$l10n_taiga_installing_the_water_pump_86d76" class="ConstructibleStateBuilding" >
 					<toggleMesh node="water"				active="true"	updatePhysics="true"/>		<!-- ёмкости с водой установлены -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="50"/>			<!-- устанавливаем насос с бочкой -->
 					<input fillType="METAL"					amount="1995"	usagePerHour="1000"/>
@@ -279,7 +279,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_9" StateName="Установка ограждения" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_9" StateName="$l10n_taiga_installing_fencing_2e1cc" class="ConstructibleStateBuilding" >
 					<toggleMesh node="pumpTankStation"		active="true"	updatePhysics="true"/>		<!-- насос с бочкой установлены -->
 					<input fillType="INSTRUMENT"			amount="99"		usagePerHour="50"/>			<!-- устанавливаем забор -->
 					<input fillType="BOARDS"				amount="4998"	usagePerHour="2500"/>
@@ -289,7 +289,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_10" StateName="Обустройство постройки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_10" StateName="$l10n_taiga_fitting_out_the_building_0e539" class="ConstructibleStateBuilding" >
 					<toggleMesh node="fences"				active="true"	updatePhysics="true"/>	<!-- установили забор -->
 					<input fillType="INSTRUMENT"			amount="49"		usagePerHour="50"/>		<!-- готовимся к финалу, завершаем стройку -->
 					<input fillType="BUILDING_METAL"		amount="999"	usagePerHour="1000"/>

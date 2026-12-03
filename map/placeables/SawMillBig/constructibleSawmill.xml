@@ -4,9 +4,9 @@
 		<name>$l10n_BigSawMill</name>
 		<image>map/placeables/SawMillBig/store_ConstructibleSawmill.dds</image>
 		<functions>
-			<function>Позволяет производить доски, длинные доски, стеновые панели из дерева.</function>
-			<function>Для возведения требуются инструменты и строительные материалы.</function>
-			<function>Отходы производства перерабатываются в дрова и опилки.</function>
+			<function>$l10n_taiga_produces_planks_long_planks_and_wooden_01c97</function>
+			<function>$l10n_taiga_construction_requires_tools_and_building_materials_b9b87</function>
+			<function>$l10n_taiga_production_waste_is_processed_into_firewood_9ae43</function>
 		</functions>
 		<price>100</price>
 		<canBeSold>true</canBeSold>
@@ -206,7 +206,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="BUILDING_1" StateName="Установка опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_1" StateName="$l10n_taiga_installing_supports_e8107" class="ConstructibleStateBuilding" >
 					<toggleMesh node="productionPoint"			active="false"	updatePhysics="false" />
 					<toggleMesh node="sellingStation"			active="false"	updatePhysics="false" />
 					<toggleMesh node="racks_01"					active="false"	updatePhysics="false"/>
@@ -242,7 +242,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_2" StateName="Установка опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_2" StateName="$l10n_taiga_installing_supports_e8107" class="ConstructibleStateBuilding" >
 					<toggleMesh node="racks_01"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="49"		usagePerHour="25"/>
 					<input fillType="WOODBEAM"			amount="1999"	usagePerHour="1000"/>
@@ -253,7 +253,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_3" StateName="Установка опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_3" StateName="$l10n_taiga_installing_supports_e8107" class="ConstructibleStateBuilding" >
 					<toggleMesh node="racks_02"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="49"		usagePerHour="25"/>
 					<input fillType="WOODBEAM"			amount="1999"	usagePerHour="1000"/>
@@ -264,7 +264,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_4" StateName="Укрепление опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_4" StateName="$l10n_taiga_reinforcing_supports_7e031" class="ConstructibleStateBuilding" >
 					<toggleMesh node="racks_03"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="24"		usagePerHour="25"/>
 					<input fillType="PLANKS"			amount="599"	usagePerHour="600"/>
@@ -274,7 +274,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_5" StateName="Монтаж обрешётки кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_5" StateName="$l10n_taiga_installing_roof_battens_c7e3f" class="ConstructibleStateBuilding" >
 					<toggleMesh node="transverseBracings_01"	active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="24"		usagePerHour="25"/>
 					<input fillType="PLANKS"			amount="599"	usagePerHour="600"/>
@@ -284,7 +284,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_6" StateName="Монтаж обрешётки кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_6" StateName="$l10n_taiga_installing_roof_battens_c7e3f" class="ConstructibleStateBuilding" >
 					<toggleMesh node="lathing_01"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="24"		usagePerHour="25"/>
 					<input fillType="PLANKS"			amount="100"	usagePerHour="100"/>
@@ -294,7 +294,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_7" StateName="Установка опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_7" StateName="$l10n_taiga_installing_supports_e8107" class="ConstructibleStateBuilding" >
 					<toggleMesh node="lathing_02"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="24"		usagePerHour="25"/>
 					<input fillType="WOODBEAM"			amount="999"	usagePerHour="1000"/>
@@ -305,7 +305,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_8" StateName="Установка опор" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_8" StateName="$l10n_taiga_installing_supports_e8107" class="ConstructibleStateBuilding" >
 					<toggleMesh node="racks_04"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="24"		usagePerHour="25"/>
 					<input fillType="WOODBEAM"			amount="999"	usagePerHour="1000"/>
@@ -316,7 +316,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_9" StateName="Монтаж обрешётки кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_9" StateName="$l10n_taiga_installing_roof_battens_c7e3f" class="ConstructibleStateBuilding" >
 					<toggleMesh node="racks_05"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="25"		usagePerHour="25"/>
 					<input fillType="PLANKS"			amount="599"	usagePerHour="600"/>
@@ -326,7 +326,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_10" StateName="Монтаж кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_10" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding" >
 					<toggleMesh node="lathing_03"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>
 					<input fillType="METAL"				amount="999"	usagePerHour="334"/>
@@ -335,7 +335,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_11" StateName="Монтаж кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_11" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding" >
 					<toggleMesh node="roof_1_01"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>
 					<input fillType="METAL"				amount="999"	usagePerHour="334"/>
@@ -344,7 +344,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_12" StateName="Монтаж кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_12" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding" >
 					<toggleMesh node="roof_1_02"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>
 					<input fillType="METAL"				amount="999"	usagePerHour="334"/>
@@ -353,7 +353,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_13" StateName="Монтаж разгрузочного крана" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_13" StateName="$l10n_taiga_installing_the_unloading_crane_72abc" class="ConstructibleStateBuilding" >
 					<toggleMesh node="roof_2_01"		active="true"	updatePhysics="true" />
 					<toggleMesh node="truck_crane"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>
@@ -364,7 +364,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_14" StateName="Монтаж склада древесины" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_14" StateName="$l10n_taiga_building_timber_storage_d1461" class="ConstructibleStateBuilding" >
 					<toggleMesh node="truck_crane"		active="false"	updatePhysics="false"/>
 					<toggleMesh node="crane"			active="true"	updatePhysics="true" />
 					<toggleMesh node="truck_wood_support"	active="true"	updatePhysics="true"/>
@@ -376,7 +376,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_15" StateName="Установка ленточных пил" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_15" StateName="$l10n_taiga_installing_band_saws_eb11c" class="ConstructibleStateBuilding" >
 					<toggleMesh node="truck_wood_support"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="wood_supports"	active="true"	updatePhysics="true" />
 					<toggleMesh node="truck_semitrailer_saws"	active="true"	updatePhysics="true"/>
@@ -387,7 +387,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_16" StateName="Монтаж склада древесины" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_16" StateName="$l10n_taiga_building_timber_storage_d1461" class="ConstructibleStateBuilding" >
 					<toggleMesh node="truck_semitrailer_saws"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="saws_lt15"		active="true"	updatePhysics="true" />
 					<toggleMesh node="truck_semitrailer_wood_dryer_chipper"	active="true"	updatePhysics="true"/>
@@ -398,7 +398,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_17" StateName="Монтаж щеподробильной установки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_17" StateName="$l10n_taiga_installing_the_wood_chipper_c57f4" class="ConstructibleStateBuilding" >
 					<toggleMesh node="truck_wood_support"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="wood_supports"		active="true"	updatePhysics="true" />
 					<toggleMesh node="truck_semitrailer_wood_dryer_chipper"	active="true"	updatePhysics="true"/>
@@ -409,7 +409,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_18" StateName="Монтаж сушилки древесины" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_18" StateName="$l10n_taiga_installing_the_timber_dryer_0f845" class="ConstructibleStateBuilding" >
 					<toggleMesh node="woodchipper"		active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>
 					<input fillType="METAL"				amount="1999"	usagePerHour="667"/>
@@ -418,7 +418,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_19" StateName="Завершение строительства, наладка оборудования" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_19" StateName="$l10n_taiga_completing_construction_and_commissioning_equipment_296a5" class="ConstructibleStateBuilding" >
 					<toggleMesh node="truck_semitrailer_wood_dryer_chipper"	active="false"	updatePhysics="false"/>
 					<toggleMesh node="Blaszak"			active="true"	updatePhysics="true" />
 					<input fillType="INSTRUMENT"		amount="100"	usagePerHour="34"/>

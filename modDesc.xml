@@ -155,7 +155,7 @@
 
 	<l10n>
 		<text name="storeItem_DieselProduction"><ru>Производство биодизеля</ru><en>Biodiesel production</en><de>Biodieselproduktion</de></text>
-		<text name="function_DieselProduction"><ru>Строящееся производство дизеля из сои, канолы или подсолнечника. Силос 50 000 л, дизель 25 000 л. Возврат сырья, заправка и выдача бочек по кнопке.</ru><en>Constructible diesel production from soybeans, canola or sunflowers. Grain: 50,000 L; diesel: 25,000 L. Grain return, refuelling and manual barrel dispensing.</en><de>Baubare Dieselproduktion aus Soja, Raps oder Sonnenblumen. Getreide: 50.000 l; Diesel: 25.000 l. Rohstoffrueckgabe, Betankung und manuelle Fassausgabe.</de></text>
+		<text name="function_DieselProduction"><ru>Строящееся производство дизеля из сои, канолы или подсолнечника. Силос 50 000 л, дизель 25 000 л. Возврат сырья, заправка и выдача бочек по кнопке.</ru><en>Constructible diesel production from soybeans, canola or sunflowers. Grain: 50,000 L; diesel: 25,000 L. Grain return, refuelling and manual barrel dispensing.</en><de>Baubare Dieselproduktion aus Soja, Raps oder Sonnenblumen. Getreide: 50.000 l; Diesel: 25.000 l. Rohstoffrückgabe, Betankung und manuelle Fassausgabe.</de></text>
 		<text name="dieselProduction_soybean"><ru>Дизель из сои</ru><en>Diesel from soybeans</en><de>Diesel aus Soja</de></text>
 		<text name="dieselProduction_canola"><ru>Дизель из канолы</ru><en>Diesel from canola</en><de>Diesel aus Raps</de></text>
 		<text name="dieselProduction_sunflower"><ru>Дизель из подсолнечника</ru><en>Diesel from sunflowers</en><de>Diesel aus Sonnenblumen</de></text>
@@ -256,7 +256,7 @@
 		<text name="function_woodd">
 			<ru>Склад древесины, который распределяет древесину по производствам. ВНИМАНИЕ: после размещения древесины на склад её нельзя будет забрать.</ru>
 			<en>Wood storage facility that distributes the wood to production. PLEASE NOTE: once wood has been stored, it cannot be removed.</en>
-			<de>Holzlager das das Holz in die Produktionen verteilt. ACHTUNG, einmal eingelagertes Holz bekommt man nicht mehr heraus.</de>
+			<de>Holzlager, das Holz an Produktionsstätten verteilt. ACHTUNG: Einmal eingelagertes Holz kann nicht wieder entnommen werden.</de>
 		</text>
 		<text name="fillType_Wood">
 			<ru>Древесина</ru>
@@ -311,18 +311,18 @@
 		</text>
 		<text name="fillType_chickenmeat">
 			<ru>Филе куриное</ru>
-			<en>Chickenmeat</en>
-			<de>Hühnerfleisch</de>
+			<en>Chicken fillet</en>
+			<de>Hähnchenfilet</de>
 		</text>
 		<text name="fillType_porc">
 			<ru>Свинина</ru>
-			<en>Porc</en>
-			<de>Schwein</de>
+			<en>Pork</en>
+			<de>Schweinefleisch</de>
 		</text>
 		<text name="fillType_mutton">
 			<ru>Баранина</ru>
 			<en>Mutton</en>
-			<de>Hammel</de>
+			<de>Hammelfleisch</de>
 		</text>
 
 		<text name="fillType_meatobr">
@@ -333,7 +333,7 @@
 		<text name="fillType_kosti">
 			<ru>Кости</ru>
 			<en>Bones</en>
-			<de>Bones</de>
+			<de>Knochen</de>
 		</text>
 		<text name="fillType_krow">
 			<ru>Кровь</ru>
@@ -342,8 +342,8 @@
 		</text>
 		<text name="fillType_salo">
 			<ru>Сало</ru>
-			<en>Bacon</en>
-			<de>Speck</de>
+			<en>Pork fat</en>
+			<de>Schweinespeck</de>
 		</text>
 		<text name="fillType_kostim">
 			<ru>Мясо-костная мука</ru>
@@ -351,7 +351,7 @@
 			<de>Fleisch- und Knochenmehl</de>
 		</text>
 		<text name="fillType_euroPallet">
-			<ru>Пустой паллет</ru>
+			<ru>Пустой поддон</ru>
 			<en>Empty pallet</en>
 			<de>Leere Palette</de>
 		</text>
@@ -367,19 +367,19 @@
 		</text>
 
 		<text name="button_moveAnimal">
-			<ru>Сдать на %s</ru>
-			<en>Submit for %s</en>
-			<de>Abgeben für %s</de>
+			<ru>Передать в %s</ru>
+			<en>Deliver to %s</en>
+			<de>An %s übergeben</de>
 		</text>
 		<text name="message_unloadAnimalConfirmation">
-			<ru>Животные были успешно сданы на %s!</ru>
-			<en>The animals were successfully handed over to %s!</en>
-			<de>Die Tiere wurden erfolgreich bei %s abgegeben!</de>
+			<ru>Передать %d животных (%s) в %s на переработку?</ru>
+			<en>Deliver %d animals (%s) to %s for processing?</en>
+			<de>%d Tiere (%s) zur Verarbeitung an %s übergeben?</de>
 		</text>
 		<text name="message_unloadAnimalSuccess">
-			<ru>Вы хотите сдать %d животных (%s) на %s?</ru>
-			<en>Do you want to hand over %d animals (%s) to %s?</en>
-			<de>Möchten Sie %d Tiere (%s) bei %s abgeben?</de>
+			<ru>Животные переданы в %s.</ru>
+			<en>Animals delivered to %s.</en>
+			<de>Tiere an %s übergeben.</de>
 		</text>
 		<text name="seedBagDispenser_spawnBag"><ru>Выдать бигбэг семян (1 000 л)</ru><en>Dispense seed big bag (1,000 L)</en><de>Saatgut-Bigbag ausgeben (1.000 l)</de></text>
 		<text name="seedBagDispenser_bagReady"><ru>Бигбэг готов: 1 000 л семян выдано из элеватора.</ru><en>Big bag ready: 1,000 L of seeds taken from the elevator.</en><de>Bigbag bereit: 1.000 l Saatgut aus dem Silo entnommen.</de></text>
@@ -389,6 +389,133 @@
 		<text name="seedBagDispenser_notEnoughSeeds"><ru>Для выдачи бигбэга нужно не менее 1 000 л семян.</ru><en>At least 1,000 L of seeds is required.</en><de>Mindestens 1.000 l Saatgut erforderlich.</de></text>
 		<text name="seedBagDispenser_palletLimit"><ru>Достигнут лимит паллет. Семена не списаны.</ru><en>Pallet limit reached. No seeds were consumed.</en><de>Palettenlimit erreicht. Kein Saatgut entnommen.</de></text>
 		<text name="seedBagDispenser_spawnBlocked"><ru>Освободите площадку выдачи бигбэгов. Семена не списаны.</ru><en>Clear the big-bag spawn area. No seeds were consumed.</en><de>Bigbag-Ausgabebereich freimachen. Kein Saatgut entnommen.</de></text>
+
+		<!-- Building descriptions, construction stages and meat intake -->
+		<text name="function_euroPallet"><ru>Пустые европоддоны для упаковки продукции.</ru><en>Empty Euro pallets for packaging products.</en><de>Leere Europaletten zum Verpacken von Produkten.</de></text>
+		<text name="function_spices"><ru>Специи для пищевого производства.</ru><en>Spices for food production.</en><de>Gewürze für die Lebensmittelproduktion.</de></text>
+		<text name="meatInput_confirm"><ru>Передать %d животных (%s) в %s на переработку?</ru><en>Deliver %d animals (%s) to %s for processing?</en><de>%d Tiere (%s) zur Verarbeitung an %s übergeben?</de></text>
+		<text name="meatInput_confirmationFallback"><ru>Передать %d животных (%s) на переработку?</ru><en>Deliver %d animals (%s) for processing?</en><de>%d Tiere (%s) zur Verarbeitung übergeben?</de></text>
+		<text name="meatInput_failed"><ru>Не удалось передать животных в мясокомбинат.</ru><en>Animals could not be delivered to the meat processing plant.</en><de>Die Tiere konnten nicht an den Fleischverarbeitungsbetrieb übergeben werden.</de></text>
+		<text name="meatInput_move"><ru>Передать в %s</ru><en>Deliver to %s</en><de>An %s übergeben</de></text>
+		<text name="meatInput_noSpace"><ru>Недостаточно места для рассчитанного веса животных.</ru><en>Not enough free storage for the calculated animal weight.</en><de>Nicht genug Lagerplatz für das berechnete Tiergewicht.</de></text>
+		<text name="meatInput_resultWeight"><ru>%s (%d кг)</ru><en>%s (%d kg)</en><de>%s (%d kg)</de></text>
+		<text name="meatInput_storage"><ru>%s — %s (%d / %d кг)</ru><en>%s — %s (%d / %d kg)</en><de>%s — %s (%d / %d kg)</de></text>
+		<text name="meatInput_success"><ru>Животные переданы в %s.</ru><en>Animals delivered to %s.</en><de>Tiere an %s übergeben.</de></text>
+		<text name="meatInput_successFallback"><ru>Животные переданы в мясокомбинат.</ru><en>Animals delivered to the meat processing plant.</en><de>Tiere an den Fleischverarbeitungsbetrieb übergeben.</de></text>
+		<text name="meatInput_weight"><ru>%s
+%d кг</ru><en>%s
+%d kg</en><de>%s
+%d kg</de></text>
+		<text name="taiga_assembling_steel_structures_1043c"><ru>Монтаж металлоконструкций</ru><en>Assembling steel structures</en><de>Stahlkonstruktionen montieren</de></text>
+		<text name="taiga_assembling_the_frame_f9e9b"><ru>Монтаж каркаса</ru><en>Assembling the frame</en><de>Rahmen montieren</de></text>
+		<text name="taiga_assembling_wall_frames_a73cf"><ru>Монтаж каркаса стен</ru><en>Assembling wall frames</en><de>Wandrahmen montieren</de></text>
+		<text name="taiga_at_rating_separate_cleaning_recipes_select_fe6b5"><ru>С рейтинга 10 доступны отдельные рецепты очистки с отбором и протравливанием семян. Протравитель принимается на паллетах у зоны разгрузки зерна; семена выдаются через загрузочную трубу или бигбэгами по 1 000 л у наружной стены со стороны въезда.</ru><en>At rating 10, separate cleaning recipes select and treat seed. Seed treatment is accepted on pallets at the grain unloading area. Seeds are dispensed through the loading pipe or in 1,000 L big bags by the outer wall near the entrance.</en><de>Ab Bewertung 10 stehen separate Reinigungsrezepte zur Saatgutauswahl und Beizung bereit. Beizmittel wird auf Paletten am Getreide-Abladebereich angenommen. Saatgut wird über das Laderohr oder in 1.000-l-Bigbags an der Außenwand nahe der Einfahrt ausgegeben.</de></text>
+		<text name="taiga_bucket_elevator_and_shelter_frame_54d81"><ru>Каркас нории и навеса</ru><en>Bucket elevator and shelter frame</en><de>Rahmen des Becherelevators und Unterstands</de></text>
+		<text name="taiga_building_gables_3035b"><ru>Возведение фронтонов</ru><en>Building gables</en><de>Giebel errichten</de></text>
+		<text name="taiga_building_log_walls_1a58f"><ru>Возведение стен сруба</ru><en>Building log walls</en><de>Blockwände errichten</de></text>
+		<text name="taiga_building_the_ground_floor_13a72"><ru>Возведение первого этажа</ru><en>Building the ground floor</en><de>Erdgeschoss errichten</de></text>
+		<text name="taiga_building_the_upper_floor_e02a3"><ru>Возведение второго этажа</ru><en>Building the upper floor</en><de>Obergeschoss errichten</de></text>
+		<text name="taiga_building_timber_storage_d1461"><ru>Монтаж склада древесины</ru><en>Building timber storage</en><de>Holzlager errichten</de></text>
+		<text name="taiga_chicken_coop_under_construction_for_chickens_cc9b4"><ru>Возводимый курятник на 1 000 голов.</ru><en>Chicken coop under construction for 1,000 chickens.</en><de>Hühnerstall zum Selbstbau für 1.000 Tiere.</de></text>
+		<text name="taiga_cladding_bucket_elevator_walls_2e13a"><ru>Обшивка стен нории</ru><en>Cladding bucket elevator walls</en><de>Wände des Becherelevators verkleiden</de></text>
+		<text name="taiga_cladding_framed_walls_e8cc3"><ru>Обшивка стен каркаса</ru><en>Cladding framed walls</en><de>Rahmenwände verkleiden</de></text>
+		<text name="taiga_cladding_the_bucket_elevator_b22e9"><ru>Обшивка нории</ru><en>Cladding the bucket elevator</en><de>Becherelevator verkleiden</de></text>
+		<text name="taiga_cladding_the_roof_1f7a7"><ru>Обшивка крыши</ru><en>Cladding the roof</en><de>Dach verkleiden</de></text>
+		<text name="taiga_cladding_wall_frames_4f95d"><ru>Обшивка каркаса стен</ru><en>Cladding wall frames</en><de>Wandrahmen verkleiden</de></text>
+		<text name="taiga_cladding_walls_5ba68"><ru>Обшивка стен</ru><en>Cladding walls</en><de>Wände verkleiden</de></text>
+		<text name="taiga_cleaning_barley_bf5ab"><ru>Очистка ячменя</ru><en>Cleaning barley</en><de>Gerste reinigen</de></text>
+		<text name="taiga_cleaning_barley_with_seed_selection_rating_8f731"><ru>Очистка ячменя с отбором семян [рейтинг 10]</ru><en>Cleaning barley with seed selection [rating 10]</en><de>Gerste reinigen und Saatgut auswählen [Bewertung 10]</de></text>
+		<text name="taiga_cleaning_oats_c10fc"><ru>Очистка овса</ru><en>Cleaning oats</en><de>Hafer reinigen</de></text>
+		<text name="taiga_cleaning_oats_with_seed_selection_rating_cf523"><ru>Очистка овса с отбором семян [рейтинг 10]</ru><en>Cleaning oats with seed selection [rating 10]</en><de>Hafer reinigen und Saatgut auswählen [Bewertung 10]</de></text>
+		<text name="taiga_cleaning_sorghum_db5f0"><ru>Очистка сорго</ru><en>Cleaning sorghum</en><de>Sorghum reinigen</de></text>
+		<text name="taiga_cleaning_sorghum_with_seed_selection_rating_5b255"><ru>Очистка сорго с отбором семян [рейтинг 10]</ru><en>Cleaning sorghum with seed selection [rating 10]</en><de>Sorghum reinigen und Saatgut auswählen [Bewertung 10]</de></text>
+		<text name="taiga_cleaning_wheat_93a30"><ru>Очистка пшеницы</ru><en>Cleaning wheat</en><de>Weizen reinigen</de></text>
+		<text name="taiga_cleaning_wheat_with_seed_selection_rating_1f6c0"><ru>Очистка пшеницы с отбором семян [рейтинг 10]</ru><en>Cleaning wheat with seed selection [rating 10]</en><de>Weizen reinigen und Saatgut auswählen [Bewertung 10]</de></text>
+		<text name="taiga_cleans_wheat_barley_oats_and_sorghum_f90f2"><ru>Очищает пшеницу, ячмень, овёс и сорго с выделением зерновых отходов.</ru><en>Cleans wheat, barley, oats and sorghum, separating grain waste.</en><de>Reinigt Weizen, Gerste, Hafer und Sorghum und trennt Getreideabfälle ab.</de></text>
+		<text name="taiga_completing_construction_1c6ba"><ru>Завершение строительства</ru><en>Completing construction</en><de>Bau abschließen</de></text>
+		<text name="taiga_completing_construction_and_commissioning_equipment_296a5"><ru>Завершение строительства, наладка оборудования</ru><en>Completing construction and commissioning equipment</en><de>Bau abschließen und Anlagen in Betrieb nehmen</de></text>
+		<text name="taiga_construction_requires_tools_and_building_materials_b9b87"><ru>Для возведения требуются инструменты и строительные материалы.</ru><en>Construction requires tools and building materials.</en><de>Für den Bau werden Werkzeuge und Baumaterialien benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_cement_construction_steel_5164c"><ru>Для её возведения требуются инструменты, цемент, железо, брёвна, доски, длинные доски, металл, кровельные панели и гвозди.</ru><en>Construction requires tools, cement, construction steel, logs, planks, long planks, sheet metal, roof panels and nails.</en><de>Für den Bau werden Werkzeuge, Zement, Baustahl, Baumstämme, Bretter, lange Bretter, Blech, Dachplatten und Nägel benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_cement_construction_steel_74fe2"><ru>Для его возведения требуются инструменты, цемент, железо, брёвна, доски, длинные доски, металл, кровельные панели и гвозди.</ru><en>Construction requires tools, cement, construction steel, logs, planks, long planks, sheet metal, roof panels and nails.</en><de>Für den Bau werden Werkzeuge, Zement, Baustahl, Baumstämme, Bretter, lange Bretter, Blech, Dachplatten und Nägel benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_construction_steel_cement_ab012"><ru>Для строительства требуются инструменты, строительное железо, цемент, деревянные балки, доски, длинные доски, OSB плиты, листовое железо, отделка и гвозди.</ru><en>Construction requires tools, construction steel, cement, wooden beams, planks, long planks, OSB boards, sheet metal, finishing materials and nails.</en><de>Für den Bau werden Werkzeuge, Baustahl, Zement, Holzbalken, Bretter, lange Bretter, OSB-Platten, Blech, Ausbaumaterialien und Nägel benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_logs_and_long_3c321"><ru>Для его возведения требуются инструменты, брёвна и длинные доски.</ru><en>Construction requires tools, logs and long planks.</en><de>Für den Bau werden Werkzeuge, Baumstämme und lange Bretter benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_logs_planks_long_fa772"><ru>Для его возведения требуются инструменты, брёвна, доски, длинные доски и гвозди.</ru><en>Construction requires tools, logs, planks, long planks and nails.</en><de>Für den Bau werden Werkzeuge, Baumstämme, Bretter, lange Bretter und Nägel benötigt.</de></text>
+		<text name="taiga_construction_requires_tools_wooden_beams_planks_e6116"><ru>Для её возведения требуются инструменты, деревянные балки, доски, длинные доски, кровельные панели, строительное и листовое железо, гвозди.</ru><en>Construction requires tools, wooden beams, planks, long planks, roof panels, construction steel, sheet metal and nails.</en><de>Für den Bau werden Werkzeuge, Holzbalken, Bretter, lange Bretter, Dachplatten, Baustahl, Blech und Nägel benötigt.</de></text>
+		<text name="taiga_electrical_installation_and_finishing_b146b"><ru>Монтаж электрики, отделка</ru><en>Electrical installation and finishing</en><de>Elektrik installieren und Ausbau abschließen</de></text>
+		<text name="taiga_electrical_systems_and_utilities_0f072"><ru>Электрика и коммуникации</ru><en>Electrical systems and utilities</en><de>Elektrik und Versorgungsleitungen</de></text>
+		<text name="taiga_fitting_out_the_building_0e539"><ru>Обустройство постройки</ru><en>Fitting out the building</en><de>Gebäude ausstatten</de></text>
+		<text name="taiga_fitting_out_the_chicken_coop_ebf3f"><ru>Оборудование курятника</ru><en>Fitting out the chicken coop</en><de>Hühnerstall ausstatten</de></text>
+		<text name="taiga_foundation_807e6"><ru>Фундамент</ru><en>Foundation</en><de>Fundament</de></text>
+		<text name="taiga_grain_elevator_under_construction_with_cleaning_c1b51"><ru>Возводимый элеватор с зерноочистительным оборудованием, хранит зерновые и масличные культуры, убираемые зерноуборочным комбайном.</ru><en>Grain elevator under construction with cleaning equipment. Stores combine-harvested grains and oilseeds.</en><de>Getreidesilo zum Selbstbau mit Reinigungsanlage. Lagert mit dem Mähdrescher geerntetes Getreide und Ölsaaten.</de></text>
+		<text name="taiga_installing_band_saws_eb11c"><ru>Установка ленточных пил</ru><en>Installing band saws</en><de>Bandsägen installieren</de></text>
+		<text name="taiga_installing_battens_30e12"><ru>Набивка обрешётки</ru><en>Installing battens</en><de>Lattung montieren</de></text>
+		<text name="taiga_installing_battens_7822a"><ru>Монтаж обрешётки</ru><en>Installing battens</en><de>Lattung montieren</de></text>
+		<text name="taiga_installing_battens_and_roofing_5cee5"><ru>Монтаж обрешётки и кровли</ru><en>Installing battens and roofing</en><de>Lattung und Dacheindeckung montieren</de></text>
+		<text name="taiga_installing_bucket_elevator_equipment_c630d"><ru>Установка оборудования нории</ru><en>Installing bucket elevator equipment</en><de>Anlagen des Becherelevators installieren</de></text>
+		<text name="taiga_installing_doors_and_windows_61b94"><ru>Монтаж дверей, окон</ru><en>Installing doors and windows</en><de>Türen und Fenster montieren</de></text>
+		<text name="taiga_installing_electrical_systems_6b40c"><ru>Монтаж электрики</ru><en>Installing electrical systems</en><de>Elektrik installieren</de></text>
+		<text name="taiga_installing_equipment_0c12d"><ru>Установка оборудования</ru><en>Installing equipment</en><de>Anlagen installieren</de></text>
+		<text name="taiga_installing_equipment_1d23b"><ru>Монтаж оборудования</ru><en>Installing equipment</en><de>Anlagen installieren</de></text>
+		<text name="taiga_installing_equipment_and_utilities_58703"><ru>Монтаж оборудования и коммуникаций</ru><en>Installing equipment and utilities</en><de>Anlagen und Versorgungsleitungen installieren</de></text>
+		<text name="taiga_installing_fence_posts_44068"><ru>Установка столбов забора</ru><en>Installing fence posts</en><de>Zaunpfosten aufstellen</de></text>
+		<text name="taiga_installing_fencing_2e1cc"><ru>Установка ограждения</ru><en>Installing fencing</en><de>Zaun montieren</de></text>
+		<text name="taiga_installing_fencing_3626d"><ru>Монтаж ограждения</ru><en>Installing fencing</en><de>Zaun montieren</de></text>
+		<text name="taiga_installing_formwork_cf9ff"><ru>Монтаж опалубки</ru><en>Installing formwork</en><de>Schalung montieren</de></text>
+		<text name="taiga_installing_frame_supports_047bc"><ru>Установка опор каркаса</ru><en>Installing frame supports</en><de>Rahmenstützen aufstellen</de></text>
+		<text name="taiga_installing_frame_supports_and_fence_posts_749f8"><ru>Монтаж опор каркаса и столбов забора</ru><en>Installing frame supports and fence posts</en><de>Rahmenstützen und Zaunpfosten aufstellen</de></text>
+		<text name="taiga_installing_furniture_83a3f"><ru>Монтаж мебели</ru><en>Installing furniture</en><de>Möbel aufstellen</de></text>
+		<text name="taiga_installing_lighting_9a6db"><ru>Монтаж освещения</ru><en>Installing lighting</en><de>Beleuchtung installieren</de></text>
+		<text name="taiga_installing_rafters_238d7"><ru>Установка стропил</ru><en>Installing rafters</en><de>Sparren montieren</de></text>
+		<text name="taiga_installing_rafters_fbcc7"><ru>Монтаж стропил</ru><en>Installing rafters</en><de>Sparren montieren</de></text>
+		<text name="taiga_installing_reinforcement_068d1"><ru>Монтаж арматуры</ru><en>Installing reinforcement</en><de>Bewehrung einbauen</de></text>
+		<text name="taiga_installing_roof_battens_67889"><ru>Монтаж обрешётки крыши</ru><en>Installing roof battens</en><de>Dachlattung montieren</de></text>
+		<text name="taiga_installing_roof_battens_b5028"><ru>Набивка обрешётки крыши</ru><en>Installing roof battens</en><de>Dachlattung montieren</de></text>
+		<text name="taiga_installing_roof_battens_c7e3f"><ru>Монтаж обрешётки кровли</ru><en>Installing roof battens</en><de>Dachlattung montieren</de></text>
+		<text name="taiga_installing_roofing_334b6"><ru>Монтаж кровли</ru><en>Installing roofing</en><de>Dach eindecken</de></text>
+		<text name="taiga_installing_supports_e8107"><ru>Установка опор</ru><en>Installing supports</en><de>Stützen aufstellen</de></text>
+		<text name="taiga_installing_the_base_017a0"><ru>Монтаж основания</ru><en>Installing the base</en><de>Unterbau montieren</de></text>
+		<text name="taiga_installing_the_fuel_tank_38012"><ru>Монтаж топливного резервуара</ru><en>Installing the fuel tank</en><de>Kraftstofftank montieren</de></text>
+		<text name="taiga_installing_the_grain_hopper_01f39"><ru>Монтаж зернового бункера</ru><en>Installing the grain hopper</en><de>Getreidebunker montieren</de></text>
+		<text name="taiga_installing_the_grain_silo_5dbc7"><ru>Монтаж зернового силоса</ru><en>Installing the grain silo</en><de>Getreidesilo montieren</de></text>
+		<text name="taiga_installing_the_roof_frame_90da5"><ru>Монтаж стропильной системы</ru><en>Installing the roof frame</en><de>Dachstuhl montieren</de></text>
+		<text name="taiga_installing_the_timber_dryer_0f845"><ru>Монтаж сушилки древесины</ru><en>Installing the timber dryer</en><de>Holztrockner installieren</de></text>
+		<text name="taiga_installing_the_unloading_crane_72abc"><ru>Монтаж разгрузочного крана</ru><en>Installing the unloading crane</en><de>Entladekran montieren</de></text>
+		<text name="taiga_installing_the_upper_floor_structure_74881"><ru>Монтаж межэтажного перекрытия</ru><en>Installing the upper floor structure</en><de>Geschossdecke montieren</de></text>
+		<text name="taiga_installing_the_water_pump_86d76"><ru>Монтаж водного насоса</ru><en>Installing the water pump</en><de>Wasserpumpe installieren</de></text>
+		<text name="taiga_installing_the_wood_chipper_c57f4"><ru>Монтаж щеподробильной установки</ru><en>Installing the wood chipper</en><de>Holzhacker installieren</de></text>
+		<text name="taiga_installing_water_tanks_15803"><ru>Монтаж ёмкостей воды</ru><en>Installing water tanks</en><de>Wassertanks montieren</de></text>
+		<text name="taiga_installing_windows_and_doors_ded4e"><ru>Монтаж окон и дверей</ru><en>Installing windows and doors</en><de>Fenster und Türen montieren</de></text>
+		<text name="taiga_installing_windows_doors_and_fittings_b7a6b"><ru>Монтаж окон, дверей и оснащения</ru><en>Installing windows, doors and fittings</en><de>Fenster, Türen und Ausstattung montieren</de></text>
+		<text name="taiga_installing_wooden_shingles_e0b07"><ru>Монтаж дранки</ru><en>Installing wooden shingles</en><de>Holzschindeln anbringen</de></text>
+		<text name="taiga_laying_floor_beams_d9f23"><ru>Укладываем балки перекрытия</ru><en>Laying floor beams</en><de>Deckenbalken verlegen</de></text>
+		<text name="taiga_laying_gable_log_courses_14082"><ru>Укладка венцов фронтонов</ru><en>Laying gable log courses</en><de>Blockbohlenlagen der Giebel verlegen</de></text>
+		<text name="taiga_laying_gable_log_courses_and_rafters_c45e2"><ru>Укладка венцов фронтонов и стропил</ru><en>Laying gable log courses and rafters</en><de>Giebelbohlen und Sparren verlegen</de></text>
+		<text name="taiga_laying_log_courses_ff16a"><ru>Укладка венцов сруба</ru><en>Laying log courses</en><de>Blockbohlenlagen verlegen</de></text>
+		<text name="taiga_laying_rafters_09523"><ru>Укладка стропил</ru><en>Laying rafters</en><de>Sparren verlegen</de></text>
+		<text name="taiga_laying_roofing_9c954"><ru>Укладка кровли</ru><en>Laying roofing</en><de>Dacheindeckung verlegen</de></text>
+		<text name="taiga_laying_the_warehouse_floor_05510"><ru>Укладка пола склада</ru><en>Laying the warehouse floor</en><de>Lagerboden verlegen</de></text>
+		<text name="taiga_pouring_concrete_5193d"><ru>Заливка бетона</ru><en>Pouring concrete</en><de>Beton gießen</de></text>
+		<text name="taiga_pouring_the_foundation_381fa"><ru>Заливка фундамента</ru><en>Pouring the foundation</en><de>Fundament gießen</de></text>
+		<text name="taiga_preparing_the_construction_site_8bf5e"><ru>Подготовка стройплощадки</ru><en>Preparing the construction site</en><de>Baustelle vorbereiten</de></text>
+		<text name="taiga_produces_planks_long_planks_and_wooden_01c97"><ru>Позволяет производить доски, длинные доски, стеновые панели из дерева.</ru><en>Produces planks, long planks and wooden wall panels.</en><de>Produziert Bretter, lange Bretter und Holzwandpaneele.</de></text>
+		<text name="taiga_production_equipment_b5d14"><ru>Производственное оборудование</ru><en>Production equipment</en><de>Produktionsanlagen</de></text>
+		<text name="taiga_production_waste_is_processed_into_firewood_9ae43"><ru>Отходы производства перерабатываются в дрова и опилки.</ru><en>Production waste is processed into firewood and wood chips.</en><de>Produktionsreste werden zu Brennholz und Hackschnitzeln verarbeitet.</de></text>
+		<text name="taiga_pulp_and_paper_plant_under_construction_7a124"><ru>Возводимое целлюлозно-бумажное производство, потребляющее щепу.</ru><en>Pulp and paper plant under construction, using wood chips.</en><de>Zellstoff- und Papierwerk zum Selbstbau, das Hackschnitzel verarbeitet.</de></text>
+		<text name="taiga_reinforcing_supports_7e031"><ru>Укрепление опор</ru><en>Reinforcing supports</en><de>Stützen verstärken</de></text>
+		<text name="taiga_roofing_chimneys_and_lighting_7336a"><ru>Кровля, дымоходы и освещение</ru><en>Roofing, chimneys and lighting</en><de>Dacheindeckung, Schornsteine und Beleuchtung</de></text>
+		<text name="taiga_sawing_material_bd4d3"><ru>Распил материала</ru><en>Sawing material</en><de>Material zusägen</de></text>
+		<text name="taiga_sheep_barn_under_construction_for_sheep_649c5"><ru>Возводимая овчарня на 250 голов.</ru><en>Sheep barn under construction for 250 sheep.</en><de>Schafstall zum Selbstbau für 250 Tiere.</de></text>
+		<text name="taiga_slaughterhouse_under_construction_with_integrated_refri_c22b5"><ru>Строящийся забойный цех со встроенным морозильным складом поддонов.</ru><en>Slaughterhouse under construction with integrated refrigerated pallet storage.</en><de>Schlachthof zum Selbstbau mit integriertem Tiefkühllager für Paletten.</de></text>
+		<text name="taiga_steel_frame_2479a"><ru>Металлический каркас</ru><en>Steel frame</en><de>Stahlrahmen</de></text>
+		<text name="taiga_the_construction_project_registration_fee_for_4502f"><ru>Оформление проекта на строительство данного производства составляет 100$.</ru><en>The construction project registration fee for this production building is $100.</en><de>Die Anmeldegebühr für das Bauprojekt für dieses Produktionsgebäude beträgt 100 $.</de></text>
+		<text name="taiga_the_construction_project_registration_fee_for_48294"><ru>Оформление проекта на строительство данной овчарни составляет 100$.</ru><en>The construction project registration fee for this sheep barn is $100.</en><de>Die Anmeldegebühr für das Bauprojekt für diesen Schafstall beträgt 100 $.</de></text>
+		<text name="taiga_the_construction_project_registration_fee_for_5bfe8"><ru>Оформление проекта на строительство данной мастерской составляет 100$.</ru><en>The construction project registration fee for this workshop is $100.</en><de>Die Anmeldegebühr für das Bauprojekt für diese Werkstatt beträgt 100 $.</de></text>
+		<text name="taiga_the_construction_project_registration_fee_for_e18ce"><ru>Оформление проекта на строительство данного курятника составляет 100$.</ru><en>The construction project registration fee for this chicken coop is $100.</en><de>Die Anmeldegebühr für das Bauprojekt für diesen Hühnerstall beträgt 100 $.</de></text>
+		<text name="taiga_the_construction_project_registration_fee_for_f16dc"><ru>Оформление проекта на строительство данного склада составляет 100$.</ru><en>The construction project registration fee for this warehouse is $100.</en><de>Die Anmeldegebühr für das Bauprojekt für dieses Lager beträgt 100 $.</de></text>
+		<text name="taiga_to_production_2f124"><ru>В производство</ru><en>To production</en><de>Zur Produktion</de></text>
+		<text name="taiga_warehouse_under_construction_for_pallets_of_e4299"><ru>Возводимый склад на 1 000 поддонов продукции.</ru><en>Warehouse under construction for 1,000 pallets of goods.</en><de>Lager zum Selbstbau für 1.000 Warenpaletten.</de></text>
+		<text name="taiga_wooden_grain_elevator_a12a0"><ru>Деревянный элеватор</ru><en>Wooden grain elevator</en><de>Hölzernes Getreidesilo</de></text>
+		<text name="taiga_workshop_under_construction_eaeaf"><ru>Возводимая мастерская.</ru><en>Workshop under construction.</en><de>Werkstatt zum Selbstbau.</de></text>
 	</l10n>
 
 </modDesc>

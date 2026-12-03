@@ -5,9 +5,9 @@
 		<image>map/placeables/RepairWorkshop/RepairWorkshop.dds</image>
 		<price>100</price>
 		<functions>
-			<function>Возводимая мастерская.</function>
-			<function>Для её возведения требуются инструменты, цемент, железо, брёвна, доски, длинные доски, металл, кровельные панели и гвозди.</function>
-			<function>Оформление проекта на строительство данной мастерской составляет 100$.</function>
+			<function>$l10n_taiga_workshop_under_construction_eaeaf</function>
+			<function>$l10n_taiga_construction_requires_tools_cement_construction_steel_5164c</function>
+			<function>$l10n_taiga_the_construction_project_registration_fee_for_5bfe8</function>
 		</functions>
 		<dailyUpkeep>1</dailyUpkeep>
 		<canBeSold>true</canBeSold>
@@ -122,7 +122,7 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" StateName="Заливка фундамента" class="ConstructibleStateBuilding" >
+				<state name="SETUP" StateName="$l10n_taiga_pouring_the_foundation_381fa" class="ConstructibleStateBuilding" >
 					<toggleMesh node="workshop"			active="false"	updatePhysics="false"/>
 					<toggleMesh node="ConstructibleSellingStation"	active="true"	updatePhysics="true"/>
 					<toggleMesh node="warningStripes01"	active="true"	updatePhysics="true"/>
@@ -159,7 +159,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_1" StateName="Укладка венцов сруба" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_1" StateName="$l10n_taiga_laying_log_courses_ff16a" class="ConstructibleStateBuilding" >
 					<toggleMesh node="foundation"		active="true"	updatePhysics="true"/>		<!-- фундамент залит -->
 					<toggleMesh node="cementMixer01"	active="false"	updatePhysics="false"/>		<!-- бетономешалка не нужна -->
 					<toggleMesh node="sawhorseLogSaw"	active="true"	updatePhysics="true"/>		<!-- отображаем пилу -->
@@ -170,7 +170,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_2" StateName="Укладка венцов сруба" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_2" StateName="$l10n_taiga_laying_log_courses_ff16a" class="ConstructibleStateBuilding" >
 					<toggleMesh node="blockhouse01"		active="true"	updatePhysics="true"/>		<!-- Сруб №1 установлен -->
 					<toggleMesh node="blockhouse02"		active="true"	updatePhysics="true"/>		<!-- Сруб №2 установлен -->
 					<toggleMesh node="blockhouse03"		active="true"	updatePhysics="true"/>		<!-- Сруб №3 установлен -->
@@ -181,7 +181,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_3" StateName="Укладка венцов сруба" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_3" StateName="$l10n_taiga_laying_log_courses_ff16a" class="ConstructibleStateBuilding" >
 					<toggleMesh node="blockhouse04"		active="true"	updatePhysics="true"/>		<!-- Сруб №4 установлен -->
 					<toggleMesh node="blockhouse05"		active="true"	updatePhysics="true"/>		<!-- Сруб №5 установлен -->
 					<toggleMesh node="blockhouse06"		active="true"	updatePhysics="true"/>		<!-- Сруб №6 установлен -->
@@ -193,7 +193,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_4" StateName="Укладка венцов фронтонов и стропил" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_4" StateName="$l10n_taiga_laying_gable_log_courses_and_rafters_c45e2" class="ConstructibleStateBuilding" >
 					<toggleMesh node="blockhouse08"		active="true"	updatePhysics="true"/>		<!-- Сруб №8 установлен -->
 					<toggleMesh node="blockhouse09"		active="true"	updatePhysics="true"/>		<!-- Сруб №9 установлен -->
 					<toggleMesh node="blockhouse10"		active="true"	updatePhysics="true"/>		<!-- Сруб №10 установлен -->
@@ -207,7 +207,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_5" StateName="Монтаж обрешётки" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_5" StateName="$l10n_taiga_installing_battens_7822a" class="ConstructibleStateBuilding" >
 					<toggleMesh node="blockhouse13"		active="true"	updatePhysics="true"/>		<!-- Сруб №13 установлен -->
 					<toggleMesh node="blockhouse14"		active="true"	updatePhysics="true"/>		<!-- Сруб №14 (стропила) установлен -->
 					<toggleMesh node="blockhouse15"		active="true"	updatePhysics="true"/>		<!-- Сруб №15 (фронтоны) установлен -->
@@ -221,7 +221,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_6" StateName="Монтаж кровли" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_6" StateName="$l10n_taiga_installing_roofing_334b6" class="ConstructibleStateBuilding" >
 					<toggleMesh node="lathings01"		active="true"	updatePhysics="true"/>		<!-- обрешётка набита -->
 					<toggleMesh node="lathings02"		active="true"	updatePhysics="true"/>		<!-- обрешётка набита -->
 					<input fillType="INSTRUMENT"		amount="99"		usagePerHour="50"/>			<!-- укладываем крышу -->
@@ -232,7 +232,7 @@
 					</sounds>
 				</state>
 
-				<state name="BUILDING_7" StateName="Укладка венцов сруба" class="ConstructibleStateBuilding" >
+				<state name="BUILDING_7" StateName="$l10n_taiga_laying_log_courses_ff16a" class="ConstructibleStateBuilding" >
 					<toggleMesh node="roof"				active="true"	updatePhysics="true"/>		<!-- крыша уложена -->
 					<input fillType="INSTRUMENT"		amount="295"	usagePerHour="100"/>		<!-- устанавливаем роллет, инструменты, шкафы, окна -->
 					<input fillType="METAL"				amount="2995"	usagePerHour="1000"/>
@@ -243,7 +243,7 @@
 					</sounds>
 				</state>
 
-				<state name="FINALIZE" StateName="Монтаж оборудования" class="ConstructibleStateFinalize" >
+				<state name="FINALIZE" StateName="$l10n_taiga_installing_equipment_1d23b" class="ConstructibleStateFinalize" >
 					<toggleMesh node="furniture"		active="true"	updatePhysics="true"/>
 					<toggleMesh node="workshop"			active="true"	updatePhysics="true"/>
 					<toggleMesh node="ConstructibleSellingStation"	active="false"	updatePhysics="false"/>
