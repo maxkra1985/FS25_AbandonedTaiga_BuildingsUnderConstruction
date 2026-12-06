@@ -10,7 +10,7 @@
     <File fileId="85" filename="textures/Elektrik_Diffuse.dds"/>
     <File fileId="86" filename="textures/aircon_diffuse.dds"/>
     <File fileId="87" filename="textures/aircon_normal.dds"/>
-    <File fileId="28" filename="textures/anchorBolt_diffuse.png"/>
+    <File fileId="28" filename="textures/anchorBolt_diffuse.dds"/>
     <File fileId="69" filename="textures/backflowUSset_diffuse.png"/>
     <File fileId="70" filename="textures/backflowUSset_normal.png"/>
     <File fileId="71" filename="textures/backflowUSset_specular.png"/>
@@ -43,7 +43,7 @@
     <File fileId="106" filename="textures/warningStripes_diffuse.png"/>
     <File fileId="107" filename="textures/warningStripes_normal.png"/>
     <File fileId="108" filename="textures/warningStripes_specular.png"/>
-    <File fileId="30" filename="textures/washerSteel_diffuse.png"/>
+    <File fileId="30" filename="textures/washerSteel_diffuse.dds"/>
     <File fileId="59" filename="textures/window_specular.png"/>
     <File fileId="115" filename="DieselProduction_passport.dds"/>
     <File fileId="22" filename="../MilkProcessingPlant/shaders/vehicleShader.xml"/>
