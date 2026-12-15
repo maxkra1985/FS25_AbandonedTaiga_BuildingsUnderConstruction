@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="pallet" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/vehicle.xsd">
+    <!-- Native GIANTS geometry, physics, crate contents, LODs and straps; only the product/label changes. -->
+    <parentFile xmlFilename="$data/objects/pallets/chocolateBoxPallet/chocolateBoxPallet.xml">
+        <attributes>
+            <set path="vehicle.storeData.name" value="$l10n_fillType_dairyStarter"/>
+            <set path="vehicle.storeData.image" value="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/hud_dairyStarter.dds"/>
+            <set path="vehicle.storeData.price" value="600"/>
+            <set path="vehicle.storeData.showInStore" value="true"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#fillTypes" value="DAIRY_STARTER"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillType" value="DAIRY_STARTER"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#capacity" value="20000"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillLevel" value="20000"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#unitTextOverride" value="g"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#fillType" value="DAIRY_STARTER"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#materialSlotName" value="chocolateBox_mat1"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#diffuse" value="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarter_diffuse.dds"/>
+            <set path="vehicle.storeData.functions.function(0)" value="$l10n_function_dairyStarter"/>
+        </attributes>
+    </parentFile>
+</vehicle>

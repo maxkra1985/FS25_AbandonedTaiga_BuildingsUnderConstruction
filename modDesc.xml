@@ -88,6 +88,11 @@
 		<storeItem xmlFilename="map/placeables/FarmMeatIndustry/pallets/pokupka/euroPallet.xml" />
 		<storeItem xmlFilename="map/placeables/FarmMeatIndustry/pallets/pokupka/bigBagPallet_euroPallet.xml" />
 		<storeItem xmlFilename="map/placeables/FarmMeatIndustry/pallets/pokupka/multiPurchaseBigBag_euroPallet.xml" />
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaWholeMilkPallet/taigaWholeMilkPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaBakedMilkPallet/taigaBakedMilkPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaRyazhenkaPallet/taigaRyazhenkaPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/taigaKefirPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarterPallet.xml"/>
 	</storeItems>
 
 	<placeableTypes>
@@ -516,6 +521,12 @@
 		<text name="taiga_warehouse_under_construction_for_pallets_of_e4299"><ru>Возводимый склад на 1 000 поддонов продукции.</ru><en>Warehouse under construction for 1,000 pallets of goods.</en><de>Lager zum Selbstbau für 1.000 Warenpaletten.</de></text>
 		<text name="taiga_wooden_grain_elevator_a12a0"><ru>Деревянный элеватор</ru><en>Wooden grain elevator</en><de>Hölzernes Getreidesilo</de></text>
 		<text name="taiga_workshop_under_construction_eaeaf"><ru>Возводимая мастерская.</ru><en>Workshop under construction.</en><de>Werkstatt zum Selbstbau.</de></text>
+		<text name="fillType_taigaWholeMilk"><ru>Молоко таёжное цельное</ru><en>Taiga Whole Milk</en><de>Taiga-Vollmilch</de></text>
+		<text name="fillType_taigaBakedMilk"><ru>Молоко таёжное топлёное</ru><en>Taiga Baked Milk</en><de>Taiga-Ofenmilch</de></text>
+		<text name="fillType_taigaRyazhenka"><ru>Ряженка таёжная</ru><en>Taiga Ryazhenka</en><de>Taiga-Rjaschenka</de></text>
+		<text name="fillType_taigaKefir"><ru>Кефир таёжный</ru><en>Taiga Kefir</en><de>Taiga-Kefir</de></text>
+		<text name="fillType_dairyStarter"><ru>Закваска молочная</ru><en>Dairy Starter Culture</en><de>Milchsäure-Starterkultur</de></text>
+		<text name="function_dairyStarter"><ru>Сухая молочная закваска для производства кефира и ряженки. Упаковка 20 кг.</ru><en>Dry dairy starter culture for kefir and ryazhenka production. 20 kg package.</en><de>Trockene Starterkultur für Kefir und Rjaschenka. Packung: 20 kg.</de></text>
 	</l10n>
 
 </modDesc>

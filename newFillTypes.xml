@@ -307,11 +307,43 @@
 			<image hud="$dataS/menu/hud/fillTypes/hud_fill_milkCow.png"/>
 			<pallet filename="map/placeables/MilkProcessingPlant/pallets/condensedMilkPallet/condensedMilkPallet.xml"/>
 		</fillType>
+		<fillType name="TAIGA_WHOLE_MILK" title="$l10n_fillType_taigaWholeMilk" showOnPriceTable="true" isPalletType="true">
+			<physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="1.10"/>
+			<image hud="map/placeables/MilkProcessingPlant/pallets/taigaWholeMilkPallet/hud_taigaWholeMilk.dds"/>
+			<pallet filename="map/placeables/MilkProcessingPlant/pallets/taigaWholeMilkPallet/taigaWholeMilkPallet.xml"/>
+		</fillType>
+		<fillType name="TAIGA_BAKED_MILK" title="$l10n_fillType_taigaBakedMilk" showOnPriceTable="true" isPalletType="true">
+			<physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="1.30"/>
+			<image hud="map/placeables/MilkProcessingPlant/pallets/taigaBakedMilkPallet/hud_taigaBakedMilk.dds"/>
+			<pallet filename="map/placeables/MilkProcessingPlant/pallets/taigaBakedMilkPallet/taigaBakedMilkPallet.xml"/>
+		</fillType>
+		<fillType name="TAIGA_RYAZHENKA" title="$l10n_fillType_taigaRyazhenka" showOnPriceTable="true" isPalletType="true">
+			<physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="1.45"/>
+			<image hud="map/placeables/MilkProcessingPlant/pallets/taigaRyazhenkaPallet/hud_taigaRyazhenka.dds"/>
+			<pallet filename="map/placeables/MilkProcessingPlant/pallets/taigaRyazhenkaPallet/taigaRyazhenkaPallet.xml"/>
+		</fillType>
+		<fillType name="TAIGA_KEFIR" title="$l10n_fillType_taigaKefir" showOnPriceTable="true" isPalletType="true">
+			<physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="1.25"/>
+			<image hud="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/hud_taigaKefir.dds"/>
+			<pallet filename="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/taigaKefirPallet.xml"/>
+		</fillType>
+		<!-- Покупаемая сухая молочная закваска. Единица ресурса — грамм; упаковка 20 кг за 600.
+		     Граммы сохраняют точность дозировки и штатной синхронизации уровня хранилища. -->
+		<fillType name="DAIRY_STARTER" title="$l10n_fillType_dairyStarter" showOnPriceTable="false" isPalletType="true" unitShort="g">
+			<physics massPerLiter="0.001" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="0.03"/>
+			<image hud="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/hud_dairyStarter.dds"/>
+			<pallet filename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarterPallet.xml"/>
+		</fillType>
 	</fillTypes>
 	<fillTypeCategories>
 		<fillTypeCategory name="SELLINGSTATION_PRODUCTS">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO</fillTypeCategory>
-		<fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK</fillTypeCategory>
-		<fillTypeCategory name="PRODUCT">BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK</fillTypeCategory>
+		<fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR</fillTypeCategory>
+		<fillTypeCategory name="PRODUCT">BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR</fillTypeCategory>
 		<fillTypeCategory name="LIQUID">SKIMMED_MILK</fillTypeCategory>
 	</fillTypeCategories>
 </map>

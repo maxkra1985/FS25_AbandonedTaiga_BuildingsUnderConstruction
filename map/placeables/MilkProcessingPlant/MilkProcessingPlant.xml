@@ -86,7 +86,7 @@
 			<animationNode node="milkMixer08" rotSpeed="170" rotAxis="2" turnOnFadeTime="1.5" turnOffFadeTime="2"/>
 		</animationNodes>
 		<productions sharedThroughputCapacity="false">
-			<!-- Все 10 линий используют 25 циклов в час (600 за игровой месяц).
+			<!-- Молочные линии используют 25 циклов в час (600 за игровой месяц).
 				 Мощность каждых двух молочных линий одного вида покрывает максимальный удой хозяйства.
 				 Независимая пропускная способность сохраняет выбор активных рецептов за игроком. -->
 			<production id="butter_milk" name="$l10n_milkProcessing_butter_milk" cyclesPerHour="25" costsPerActiveHour="1">
@@ -183,8 +183,49 @@
 					<output fillType="CONDENSED_MILK" amount="14"/>
 				</outputs>
 			</production>
+			<!-- Таёжная линейка. Закваска учтена в граммах: 0.1 г на литр, игровая дозировка.
+			     Топлёное молоко одновременно готовый товар и сырьё для ряженки. -->
+			<production id="taigaWholeMilk" name="$l10n_fillType_taigaWholeMilk" cyclesPerHour="25" costsPerActiveHour="1">
+				<inputs>
+					<input fillType="MILK" amount="40"/>
+				</inputs>
+				<outputs>
+					<output fillType="TAIGA_WHOLE_MILK" amount="39.6"/>
+				</outputs>
+			</production>
+			<production id="taigaBakedMilk" name="$l10n_fillType_taigaBakedMilk" cyclesPerHour="25" costsPerActiveHour="6" minRating="10">
+				<inputs>
+					<input fillType="MILK" amount="40"/>
+				</inputs>
+				<outputs>
+					<output fillType="TAIGA_BAKED_MILK" amount="38"/>
+				</outputs>
+			</production>
+			<production id="taigaRyazhenka" name="$l10n_fillType_taigaRyazhenka" cyclesPerHour="25" costsPerActiveHour="3" minRating="10">
+				<inputs>
+					<input fillType="TAIGA_BAKED_MILK" amount="38"/>
+					<input fillType="DAIRY_STARTER" amount="3.8"/>
+				</inputs>
+				<outputs>
+					<output fillType="TAIGA_RYAZHENKA" amount="37.62"/>
+				</outputs>
+			</production>
+			<production id="taigaKefir" name="$l10n_fillType_taigaKefir" cyclesPerHour="25" costsPerActiveHour="3">
+				<inputs>
+					<input fillType="MILK" amount="40"/>
+					<input fillType="DAIRY_STARTER" amount="4"/>
+				</inputs>
+				<outputs>
+					<output fillType="TAIGA_KEFIR" amount="39.6"/>
+				</outputs>
+			</production>
 		</productions>
 		<storage isExtension="false" fillLevelSyncThreshold="50">
+			<capacity fillType="TAIGA_WHOLE_MILK" capacity="30000"/>
+			<capacity fillType="TAIGA_BAKED_MILK" capacity="30000"/>
+			<capacity fillType="TAIGA_RYAZHENKA" capacity="30000"/>
+			<capacity fillType="TAIGA_KEFIR" capacity="30000"/>
+			<capacity fillType="DAIRY_STARTER" capacity="20000"/>
 			<capacity fillType="MILK" capacity="100000"/>
 			<capacity fillType="GOATMILK" capacity="50000"/>
 			<capacity fillType="BUFFALOMILK" capacity="50000"/>
@@ -208,9 +249,11 @@
 				<fillType name="MILK"/>
 				<fillType name="GOATMILK"/>
 				<fillType name="BUFFALOMILK"/>
+				<fillType name="TAIGA_BAKED_MILK"/>
+				<fillType name="DAIRY_STARTER"/>
 			</supportedFillTypes>
 			<unloadTrigger exactFillRootNode="exactFillRootNodeWater" aiNode="unloadTriggerAINodeWater" fillTypes="MILK GOATMILK BUFFALOMILK"/>
-			<palletTrigger triggerNode="productionPalletTrigger" aiNode="productionPalletAiNode" fillTypes="GOATMILK BUFFALOMILK SUGAR"/>
+			<palletTrigger triggerNode="productionPalletTrigger" aiNode="productionPalletAiNode" fillTypes="GOATMILK BUFFALOMILK SUGAR TAIGA_BAKED_MILK DAIRY_STARTER"/>
 		</sellingStation>
 		<palletSpawner node="palletSpawner">
 			<spawnPlaces>
@@ -222,13 +265,15 @@
 
 	<!-- Склад готовой продукции и ингредиентов на паллетах. -->
 	<objectStorage isExtension="true" supportsExtension="false" supportsBales="false" supportsPallets="true" capacity="120" maxUnloadAmount="25" maxLength="8.5" maxWidth="6" maxHeight="4"
-				   fillTypes="GOATMILK BUFFALOMILK BUTTER GOATBUTTER BUFFALOBUTTER CHEESE GOATCHEESE BUFFALOMOZZARELLA MILK_BOTTLED GOATMILK_BOTTLED BUFFALOMILK_BOTTLED SKIMMED_MILK_POWDER SUGAR CONDENSED_MILK">
+				   fillTypes="GOATMILK BUFFALOMILK BUTTER GOATBUTTER BUFFALOBUTTER CHEESE GOATCHEESE BUFFALOMOZZARELLA MILK_BOTTLED GOATMILK_BOTTLED BUFFALOMILK_BOTTLED SKIMMED_MILK_POWDER SUGAR CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR DAIRY_STARTER">
 		<playerTrigger node="storagePlayerTrigger"/>
 		<objectTrigger node="storagePalletTrigger"/>
 		<transferFromStorage playerTrigger="transferFromStorageTrigger">
 			<destination fillType="GOATMILK" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
 			<destination fillType="BUFFALOMILK" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
 			<destination fillType="SUGAR" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
+			<destination fillType="TAIGA_BAKED_MILK" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
+			<destination fillType="DAIRY_STARTER" target="productionStorage" actionText="$l10n_taiga_to_production_2f124"/>
 		</transferFromStorage>
 		<spawnAreas>
 			<spawnArea startNode="spawnAreaStart_Row1" endNode="spawnAreaEnd_Row1" maxHeight="3"/>

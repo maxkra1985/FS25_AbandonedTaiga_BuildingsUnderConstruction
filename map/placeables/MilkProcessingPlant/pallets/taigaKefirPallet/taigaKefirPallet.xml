@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="pallet" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/vehicle.xsd">
+    <!-- Native GIANTS geometry, physics, crate contents, LODs and straps; only the product/label changes. -->
+    <parentFile xmlFilename="$data/objects/pallets/milkBottlesBoxPallet/milkBottlesBoxPallet.xml">
+        <attributes>
+            <remove path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(2)"/>
+            <remove path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(1)"/>
+            <set path="vehicle.storeData.name" value="$l10n_fillType_taigaKefir"/>
+            <set path="vehicle.storeData.image" value="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/hud_taigaKefir.dds"/>
+            <set path="vehicle.storeData.price" value="1250"/>
+            <set path="vehicle.storeData.showInStore" value="false"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#fillTypes" value="TAIGA_KEFIR"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillType" value="TAIGA_KEFIR"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#capacity" value="1000"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillLevel" value="0"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#unitTextOverride" value="$l10n_unit_literShort"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#fillType" value="TAIGA_KEFIR"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#materialSlotName" value="milkBottlesCowBox_mat"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#diffuse" value="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/taigaKefir_diffuse.dds"/>
+        </attributes>
+    </parentFile>
+</vehicle>
