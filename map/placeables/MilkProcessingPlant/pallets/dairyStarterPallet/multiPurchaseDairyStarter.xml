@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="multipleItemPurchase" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/vehicle.xsd">
+    <storeData>
+        <name>$l10n_fillType_dairyStarter</name>
+        <specs><fillTypes>DAIRY_STARTER</fillTypes><weight ignore="true"/></specs>
+        <functions><function>$l10n_function_dairyStarter</function></functions>
+        <image>map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/hud_dairyStarter.dds</image>
+        <price>600</price>
+        <showInStore>true</showInStore><allowLeasing>false</allowLeasing><canBeSold>false</canBeSold>
+        <rotation>0</rotation><brand>LIZARD</brand><category>pallets</category><financeCategory>OTHER</financeCategory>
+    </storeData>
+    <base>
+        <typeDesc>$l10n_typeDesc_pallet</typeDesc>
+        <filename>$data/objects/multiPurchaseItem/multiPurchaseItem.i3d</filename>
+        <size width="2.7" length="4.8" height="1.2"/>
+        <input allowed="false"/><canBeReset>false</canBeReset>
+        <components><component centerOfMass="0 0.1 0" solverIterationCount="10" mass="1"/></components>
+        <showInVehicleMenu>false</showInVehicleMenu><mapHotspot available="false"/>
+    </base>
+    <fillUnit><fillUnitConfigurations><fillUnitConfiguration><fillUnits>
+        <fillUnit unitTextOverride="g" fillTypes="DAIRY_STARTER" capacity="20000"/>
+    </fillUnits></fillUnitConfiguration></fillUnitConfigurations></fillUnit>
+    <!-- Native MultipleItemPurchase creates N separate, full, farm-owned physical pallets. -->
+    <multipleItemPurchase filename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarterPallet.xml" isVehicle="true">
+        <offsets>
+            <offset amount="2" offset="0.675 0 0"/>
+            <offset amount="3" offset="0.675 0 0.475"/>
+            <offset amount="5" offset="0.675 0 0.95"/>
+            <offset amount="7" offset="0.675 0 1.425"/>
+            <offset amount="9" offset="0.675 0 1.9"/>
+        </offsets>
+        <itemPositions>
+            <itemPosition position="-0 0 -0" rotation="0 0 0"/>
+            <itemPosition position="-1.35 0 -0" rotation="0 0 0"/>
+            <itemPosition position="-0 0 -0.95" rotation="0 0 0"/>
+            <itemPosition position="-1.35 0 -0.95" rotation="0 0 0"/>
+            <itemPosition position="-0 0 -1.9" rotation="0 0 0"/>
+            <itemPosition position="-1.35 0 -1.9" rotation="0 0 0"/>
+            <itemPosition position="-0 0 -2.85" rotation="0 0 0"/>
+            <itemPosition position="-1.35 0 -2.85" rotation="0 0 0"/>
+            <itemPosition position="-0 0 -3.8" rotation="0 0 0"/>
+            <itemPosition position="-1.35 0 -3.8" rotation="0 0 0"/>
+        </itemPositions>
+    </multipleItemPurchase>
+    <multipleItemPurchaseAmountConfigurations>
+        <multipleItemPurchaseAmountConfiguration name="1" price="0"/>
+        <multipleItemPurchaseAmountConfiguration name="2" price="600"/>
+        <multipleItemPurchaseAmountConfiguration name="3" price="1200"/>
+        <multipleItemPurchaseAmountConfiguration name="4" price="1800"/>
+        <multipleItemPurchaseAmountConfiguration name="5" price="2400"/>
+        <multipleItemPurchaseAmountConfiguration name="6" price="3000"/>
+        <multipleItemPurchaseAmountConfiguration name="7" price="3600"/>
+        <multipleItemPurchaseAmountConfiguration name="8" price="4200"/>
+        <multipleItemPurchaseAmountConfiguration name="9" price="4800"/>
+        <multipleItemPurchaseAmountConfiguration name="10" price="5400"/>
+    </multipleItemPurchaseAmountConfigurations>
+</vehicle>

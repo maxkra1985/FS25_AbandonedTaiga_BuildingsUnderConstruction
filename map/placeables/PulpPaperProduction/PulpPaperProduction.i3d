@@ -921,6 +921,10 @@
             <TransformGroup name="unloadTriggerAINodeWater" translation="-0.107185 2.62268e-07 -0.0674706" rotation="-1.14088e-15 1.3786 2.2628e-11" scale="0.690497 0.207828 0.999952" nodeId="693"/>
           </Shape>
           <Shape name="baleTrigger" translation="0 -100 0" shapeId="42" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="1224" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="33"/>
+          <Shape name="resinPalletTrigger" translation="-1.122988 1.07609 -14.5" shapeId="44" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="1225" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
+            <TransformGroup name="resinPalletUnloadMarker" translation="0 -2.05609 0.05401" nodeId="1226"/>
+            <TransformGroup name="resinPalletAINode" translation="0 -2.05609 1.054" rotation="0 -90 0" nodeId="1227"/>
+          </Shape>
         </TransformGroup>
         <TransformGroup name="palletSpawner" rotation="0 90 0" nodeId="694">
           <TransformGroup name="spawnSpaces" nodeId="695">

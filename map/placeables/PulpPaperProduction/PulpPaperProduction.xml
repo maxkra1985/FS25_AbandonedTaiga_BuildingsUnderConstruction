@@ -2,6 +2,7 @@
 <placeable type="constructibleProductionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
 	<storeData>
 		<name>$l10n_PulpPaperProduction</name>
+		<functions><function>$l10n_function_pulpPaperOsb</function></functions>
 		<image>map/placeables/PulpPaperProduction/store_PulpPaperProduction.dds</image>
 		<functions>
 			<function>$l10n_taiga_pulp_and_paper_plant_under_construction_7a124</function>
@@ -99,11 +100,24 @@
 					<output fillType="PAPERROLL" amount="230" />
 				</outputs>
 			</production>
+			<!-- Separate OSB line. Per hour: 2000 L wood chips + 25 L binder -> one 1000-unit pallet.
+			     Material/energy usage is an in-game approximation; existing PLYWOOD represents OSB. -->
+			<production id="osbBoards" name="$l10n_pulpPaperProduction_osb" cyclesPerHour="1" costsPerActiveHour="6" minRating="5">
+				<inputs>
+					<input fillType="WOODCHIPS" amount="2000"/>
+					<input fillType="OSB_RESIN" amount="25"/>
+				</inputs>
+				<outputs>
+					<output fillType="PLYWOOD" amount="1000"/>
+				</outputs>
+			</production>
 		</productions>
 
 		<storage isExtension="false" fillLevelSyncThreshold="50">
 			<capacity fillType="GROUNDWATER"	capacity="100" />
 			<capacity fillType="WATER"			capacity="100000" />
+			<capacity fillType="OSB_RESIN" capacity="2800"/>
+			<capacity fillType="PLYWOOD" capacity="50000"/>
 			<capacity fillType="WOODCHIPS"		capacity="1000000" />
 			<capacity fillType="CARTONROLL"		capacity="51000" />
 			<capacity fillType="PAPERROLL"		capacity="55000" />
@@ -116,10 +130,12 @@
 				<fillType name="WOODCHIPS" />
 				<fillType name="WATER" />
 				<fillType name="GROUNDWATER" />
+				<fillType name="OSB_RESIN"/>
 			</supportedFillTypes>
 			<unloadTrigger fillTypes="WOODCHIPS"	exactFillRootNode="bulkFillRootNode"		aiNode="bulkAiUnloadingNode" />
 			<unloadTrigger fillTypes="WATER"		exactFillRootNode="exactFillRootNodeWater"	aiNode="unloadTriggerAINodeWater"/>
 			<baleTrigger triggerNode="baleTrigger" fillTypes="WOODCHIPS"/>
+			<palletTrigger triggerNode="resinPalletTrigger" aiNode="resinPalletAINode" fillTypes="OSB_RESIN" deleteLitersPerSecond="25"/>
 		</sellingStation>
 
 		<palletSpawner>
@@ -149,6 +165,7 @@
 		<triggerMarker node="bulkUnloadLinkNode"				adjustToGround="false"	filename="$data/shared/assets/marker/markerIconUnload.i3d"/>
 		<triggerMarker node="unloadTriggerMarkerWater"			adjustToGround="true"	filename="$data/shared/assets/marker/markerIconWater.i3d"/>
 		<triggerMarker node="playerTriggerMarker"				adjustToGround="false"	filename="$data/shared/assets/marker/markerIconWrench.i3d"/>
+		<triggerMarker node="resinPalletUnloadMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconPallet.i3d"/>
 	</triggerMarkers>
 
 	<hotspots>
@@ -407,5 +424,8 @@
 		<i3dMapping id="phase_08" node="0>1|7" />
 		<i3dMapping id="furniture" node="0>1|8" />
 
+		<i3dMapping id="resinPalletTrigger" node="0>2|1|5"/>
+		<i3dMapping id="resinPalletUnloadMarker" node="0>2|1|5|0"/>
+		<i3dMapping id="resinPalletAINode" node="0>2|1|5|1"/>
 	</i3dMappings>
 </placeable>

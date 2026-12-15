@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="115">
 	<author>MaxKra1985</author>
-	<version>0.6.0.0</version>
+	<version>0.6.0.2</version>
 
 	<title>
 		<ru>Комплект проектов возводимых домов, производств, загонов для животных.</ru>
@@ -93,6 +93,9 @@
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaRyazhenkaPallet/taigaRyazhenkaPallet.xml"/>
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/taigaKefirPallet/taigaKefirPallet.xml"/>
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarterPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/osbResinPallet.xml"/>
+		<storeItem xmlFilename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/multiPurchaseOsbResin.xml"/>
+		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/multiPurchaseDairyStarter.xml"/>
 	</storeItems>
 
 	<placeableTypes>
@@ -527,6 +530,10 @@
 		<text name="fillType_taigaKefir"><ru>Кефир таёжный</ru><en>Taiga Kefir</en><de>Taiga-Kefir</de></text>
 		<text name="fillType_dairyStarter"><ru>Закваска молочная</ru><en>Dairy Starter Culture</en><de>Milchsäure-Starterkultur</de></text>
 		<text name="function_dairyStarter"><ru>Сухая молочная закваска для производства кефира и ряженки. Упаковка 20 кг.</ru><en>Dry dairy starter culture for kefir and ryazhenka production. 20 kg package.</en><de>Trockene Starterkultur für Kefir und Rjaschenka. Packung: 20 kg.</de></text>
+		<text name="fillType_osbResin"><ru>Смола связующая для OSB</ru><en>OSB Binder Resin</en><de>Bindeharz für OSB</de></text>
+		<text name="function_osbResin"><ru>Связующая смола для производства OSB. 56 канистр по 5 л, всего 280 л на паллете.</ru><en>Binder resin for OSB production. 56 five-litre canisters, 280 L per pallet.</en><de>Bindeharz zur OSB-Herstellung. 56 Kanister zu je 5 l, insgesamt 280 l pro Palette.</de></text>
+		<text name="pulpPaperProduction_osb"><ru>Производство OSB-плит</ru><en>OSB board production</en><de>Herstellung von OSB-Platten</de></text>
+		<text name="function_pulpPaperOsb"><ru>Производство бумаги, картона и OSB-плит. Для плит необходимы щепа и связующая смола.</ru><en>Paper, cardboard and OSB production. Boards require wood chips and binder resin.</en><de>Herstellung von Papier, Karton und OSB-Platten. Für Platten werden Hackschnitzel und Bindeharz benötigt.</de></text>
 	</l10n>
 
 </modDesc>

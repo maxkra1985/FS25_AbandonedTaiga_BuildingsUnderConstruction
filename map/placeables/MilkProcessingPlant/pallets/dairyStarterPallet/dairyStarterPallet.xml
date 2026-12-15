@@ -6,7 +6,7 @@
             <set path="vehicle.storeData.name" value="$l10n_fillType_dairyStarter"/>
             <set path="vehicle.storeData.image" value="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/hud_dairyStarter.dds"/>
             <set path="vehicle.storeData.price" value="600"/>
-            <set path="vehicle.storeData.showInStore" value="true"/>
+            <set path="vehicle.storeData.showInStore" value="false"/>
             <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#fillTypes" value="DAIRY_STARTER"/>
             <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillType" value="DAIRY_STARTER"/>
             <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#capacity" value="20000"/>

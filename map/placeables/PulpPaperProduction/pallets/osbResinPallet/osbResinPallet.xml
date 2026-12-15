@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="pallet" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/vehicle.xsd">
+    <!-- 56 native plastic canisters x 5 L. Geometry, hideByIndex animation and straps are unchanged. -->
+    <parentFile xmlFilename="$data/objects/pallets/liquidSeedTreatmentPallet/liquidSeedTreatmentPallet.xml">
+        <attributes>
+            <remove path="vehicle.storeData.specs.combination"/>
+            <set path="vehicle.storeData.name" value="$l10n_fillType_osbResin"/>
+            <set path="vehicle.storeData.functions.function(0)" value="$l10n_function_osbResin"/>
+            <set path="vehicle.storeData.specs.fillTypes" value="OSB_RESIN"/>
+            <set path="vehicle.storeData.price" value="700"/>
+            <set path="vehicle.storeData.showInStore" value="false"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#fillTypes" value="OSB_RESIN"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillType" value="OSB_RESIN"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#capacity" value="280"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit#startFillLevel" value="280"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#fillType" value="OSB_RESIN"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#materialSlotName" value="liquidSeedBottle_mat"/>
+            <set path="vehicle.fillUnit.fillUnitConfigurations.fillUnitConfiguration(0).fillUnits.fillUnit.fillTypeMaterials.material(0)#diffuse" value="map/placeables/PulpPaperProduction/pallets/osbResinPallet/osbResin_diffuse.dds"/>
+        </attributes>
+    </parentFile>
+</vehicle>

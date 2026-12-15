@@ -339,6 +339,13 @@
 			<image hud="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/hud_dairyStarter.dds"/>
 			<pallet filename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/dairyStarterPallet.xml"/>
 		</fillType>
+		<!-- Industrial binder, supplied in 56 x 5 L canisters. -->
+		<fillType name="OSB_RESIN" title="$l10n_fillType_osbResin" showOnPriceTable="false" isPalletType="true" unitShort="$l10n_unit_literShort">
+			<physics massPerLiter="1.15" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="2.50"/>
+			<image hud="map/placeables/PulpPaperProduction/pallets/osbResinPallet/hud_osbResin.dds"/>
+			<pallet filename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/osbResinPallet.xml"/>
+		</fillType>
 	</fillTypes>
 	<fillTypeCategories>
 		<fillTypeCategory name="SELLINGSTATION_PRODUCTS">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO</fillTypeCategory>
