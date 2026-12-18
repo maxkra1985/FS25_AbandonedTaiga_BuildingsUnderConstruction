@@ -576,6 +576,14 @@
 			<en>Salted pork fat</en>
 			<de>Gesalzener Schweinespeck</de>
 		</text>
+		<text name="meatConstruction_phase01"><ru>Укладка арматуры</ru><en>Placing reinforcement</en><de>Bewehrung verlegen</de></text>
+		<text name="meatConstruction_phase02"><ru>Установка опалубки</ru><en>Installing formwork</en><de>Schalung montieren</de></text>
+		<text name="meatConstruction_phase03"><ru>Заливка фундамента</ru><en>Pouring the foundation</en><de>Fundament gießen</de></text>
+		<text name="meatConstruction_phase04"><ru>Возведение стен</ru><en>Building walls</en><de>Wände errichten</de></text>
+		<text name="meatConstruction_phase05"><ru>Обрешётка кровли</ru><en>Roof battens</en><de>Dachlattung</de></text>
+		<text name="meatConstruction_phase06"><ru>Укладка фальцевой кровли</ru><en>Installing standing seam roofing</en><de>Stehfalzdeckung verlegen</de></text>
+		<text name="meatConstruction_phase07"><ru>Установка оборудования</ru><en>Installing equipment</en><de>Anlagen installieren</de></text>
+		<text name="meatConstruction_phase08"><ru>Мебель, расходники, завершение строительства</ru><en>Furniture, consumables and construction completion</en><de>Möbel, Verbrauchsmaterial und Bauabschluss</de></text>
 	</l10n>
 
 </modDesc>

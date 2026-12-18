@@ -329,183 +329,67 @@
 	<constructible>
 		<stateMachine>
 			<states>
-				<state name="SETUP" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_reinforcement_068d1">
+				<state name="SETUP" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase01" progressFillType="BUILDING_METAL">
 					<toggleMesh node="productionPoint" active="false" updatePhysics="true"/>
 					<toggleMesh node="sellingStation" active="false" updatePhysics="true"/>
 					<toggleMesh node="freezerWarehouse" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_01" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_02" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_03" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_04" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_05" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_06" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_07" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_08" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_09" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_10" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_11" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_12" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_13" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_14" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_15" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_16" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_17" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_18" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_19" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_01_props" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_02_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_03_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_04_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_05_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_06_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_07_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_08_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_09_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_10_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_11_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_12_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_13_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_14_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_15_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_16_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_17_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_18_props" active="false" updatePhysics="true"/>
 					<toggleMesh node="constructibleSellingStation" active="true" updatePhysics="true"/>
+					<toggleMesh node="phase_01" active="true" updatePhysics="true"/>
+					<toggleMesh node="phase_02" active="true" updatePhysics="true"/>
 					<toggleHotspot index="1" isVisible="true"/>
 					<toggleHotspot index="2" isVisible="false"/>
+					<toggleProgressMesh node="phase_01" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_01_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="33.333333"/>
+					<toggleProgressMesh node="phase_01_props02" updatePhysics="true" progressStepMin="33.333333" progressStepMax="66.666667"/>
+					<toggleProgressMesh node="phase_01_props03" updatePhysics="true" progressStepMin="66.666667" progressStepMax="100.000000"/>
 					<input fillType="INSTRUMENT" amount="55" usagePerHour="18.333333"/>
-					<input fillType="BUILDING_METAL" amount="4998" usagePerHour="1666"/>
+					<input fillType="BUILDING_METAL" amount="4998" usagePerHour="1665.99996971"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_formwork_cf9ff">
-					<toggleMesh node="phase_01" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_01_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_02_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="54" usagePerHour="9"/>
-					<input fillType="BOARDS" amount="996" usagePerHour="166"/>
-					<input fillType="PLANKS" amount="1998" usagePerHour="333"/>
+				<state name="BUILDING_1" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase02" progressFillType="PLANKS">
+					<toggleProgressMesh node="phase_02" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_02_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="33.333333"/>
+					<toggleProgressMesh node="phase_02_props02" updatePhysics="true" progressStepMin="33.333333" progressStepMax="66.666667"/>
+					<toggleProgressMesh node="phase_02_props03" updatePhysics="true" progressStepMin="66.666667" progressStepMax="100.000000"/>
+					<input fillType="INSTRUMENT" amount="54" usagePerHour="8.99999964"/>
+					<input fillType="BOARDS" amount="996" usagePerHour="165.99999336"/>
+					<input fillType="PLANKS" amount="1998" usagePerHour="332.99998668"/>
 					<input fillType="NAILS" amount="50" usagePerHour="8.333333"/>
 					<sounds>
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
-					<toggleMesh node="phase_02" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_02_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_03_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="11"/>
-					<input fillType="CEMENT" amount="2995" usagePerHour="599"/>
+				<state name="BUILDING_2" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase03" progressFillType="CEMENT">
+					<toggleProgressMesh node="phase_03" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_03_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="33.333333"/>
+					<toggleProgressMesh node="phase_03_props02" updatePhysics="true" progressStepMin="33.333333" progressStepMax="66.666667"/>
+					<toggleProgressMesh node="phase_03_props03" updatePhysics="true" progressStepMin="66.666667" progressStepMax="100.000000"/>
+					<input fillType="INSTRUMENT" amount="165" usagePerHour="10.7437390798"/>
+					<input fillType="CEMENT" amount="8985" usagePerHour="585.045428072"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
-					<toggleMesh node="phase_03" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_03_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_04_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="11"/>
-					<input fillType="CEMENT" amount="2995" usagePerHour="599"/>
-					<sounds>
-						<active template="constructibleActive"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="$l10n_taiga_pouring_the_foundation_381fa">
-					<toggleMesh node="phase_04" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_04_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_05_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="11"/>
-					<input fillType="CEMENT" amount="2995" usagePerHour="559"/>
-					<sounds>
-						<active template="constructibleActive"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_05" active="true" updatePhysics="true"/>
+				<state name="BUILDING_3" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase04" progressFillType="WOODBEAM">
 					<toggleMesh node="phase_01" active="false" updatePhysics="true"/>
 					<toggleMesh node="phase_02" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_01_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_02_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_05_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_06_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="13.75"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
+					<toggleProgressMesh node="phase_04" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_04_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="25.000000"/>
+					<toggleProgressMesh node="phase_04_props02" updatePhysics="true" progressStepMin="25.000000" progressStepMax="50.000000"/>
+					<toggleProgressMesh node="phase_04_props03" updatePhysics="true" progressStepMin="50.000000" progressStepMax="75.000000"/>
+					<toggleProgressMesh node="phase_04_props04" updatePhysics="true" progressStepMin="75.000000" progressStepMax="100.000000"/>
+					<input fillType="INSTRUMENT" amount="373" usagePerHour="13.3214285714"/>
+					<input fillType="WOODBEAM" amount="34972" usagePerHour="1249"/>
+					<input fillType="NAILS" amount="338" usagePerHour="12.0714285714"/>
 					<sounds>
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_06" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_06_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_07_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="13.75"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_07" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_07_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_08_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="52" usagePerHour="13"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_8" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_08" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_08_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_09_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="52" usagePerHour="13"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="50" usagePerHour="12.5"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_9" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_09" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_09_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_10_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="52" usagePerHour="13"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_10" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_10" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_10_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_11_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="52" usagePerHour="13"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_11" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_log_courses_ff16a">
-					<toggleMesh node="phase_11" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_11_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_12_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="55" usagePerHour="13.75"/>
-					<input fillType="WOODBEAM" amount="4996" usagePerHour="1249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_12" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_roof_battens_b5028">
-					<toggleMesh node="phase_12" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_12_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_13_props" active="true" updatePhysics="true"/>
+				<state name="BUILDING_4" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase05" progressFillType="PLANKS">
+					<toggleProgressMesh node="phase_05" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_05_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="100.000000"/>
 					<input fillType="INSTRUMENT" amount="54" usagePerHour="9"/>
 					<input fillType="BOARDS" amount="1998" usagePerHour="333"/>
 					<input fillType="PLANKS" amount="6996" usagePerHour="1166"/>
@@ -514,78 +398,41 @@
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_13" class="ConstructibleStateBuilding" StateName="$l10n_taiga_laying_roofing_9c954">
-					<toggleMesh node="phase_13" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_13_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_14_props" active="true" updatePhysics="true"/>
+				<state name="BUILDING_5" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase06" progressFillType="METAL">
+					<toggleProgressMesh node="phase_06" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_06_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="100.000000"/>
 					<input fillType="INSTRUMENT" amount="110" usagePerHour="18.333333"/>
-					<input fillType="METAL" amount="6996" usagePerHour="1166"/>
-					<input fillType="NAILS" amount="39" usagePerHour="6.5"/>
+					<input fillType="METAL" amount="6996" usagePerHour="1165.9999788"/>
+					<input fillType="NAILS" amount="39" usagePerHour="6.49999988182"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_14" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_electrical_systems_6b40c">
-					<toggleMesh node="phase_14" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_14_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_15_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="110" usagePerHour="22"/>
-					<input fillType="METAL" amount="995" usagePerHour="199"/>
-					<input fillType="FURNITURE" amount="995" usagePerHour="199"/>
-					<input fillType="NAILS" amount="20" usagePerHour="4"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_15" class="ConstructibleStateBuilding" StateName="$l10n_taiga_assembling_steel_structures_1043c">
-					<toggleMesh node="phase_15" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_15_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_16_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="165" usagePerHour="27.5"/>
-					<input fillType="METAL" amount="1998" usagePerHour="333"/>
-					<input fillType="BUILDING_METAL" amount="2994" usagePerHour="449"/>
-					<input fillType="NAILS" amount="20" usagePerHour="3.333333"/>
+				<state name="BUILDING_6" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase07" progressFillType="METAL">
+					<toggleProgressMesh node="phase_07" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_07_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="100.000000"/>
+					<input fillType="INSTRUMENT" amount="385" usagePerHour="23.8928818245"/>
+					<input fillType="METAL" amount="4989" usagePerHour="309.614512785"/>
+					<input fillType="FURNITURE" amount="1991" usagePerHour="123.560331721"/>
+					<input fillType="NAILS" amount="88" usagePerHour="5.46123013131"/>
+					<input fillType="BUILDING_METAL" amount="2994" usagePerHour="185.805943331"/>
+					<input fillType="BOARDS" amount="996" usagePerHour="61.8111955771"/>
 					<sounds>
 						<active template="constructibleActive"/>
 					</sounds>
 				</state>
-				<state name="BUILDING_16" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_windows_and_doors_ded4e">
-					<toggleMesh node="phase_16" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_16_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_17_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="110" usagePerHour="27.5"/>
-					<input fillType="BOARDS" amount="996" usagePerHour="249"/>
-					<input fillType="METAL" amount="1996" usagePerHour="449"/>
-					<input fillType="FURNITURE" amount="996" usagePerHour="249"/>
-					<input fillType="NAILS" amount="48" usagePerHour="12"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_17" class="ConstructibleStateBuilding" StateName="$l10n_taiga_installing_furniture_83a3f">
-					<toggleMesh node="phase_17" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_17_props" active="false" updatePhysics="true"/>
-					<toggleMesh node="phase_18_props" active="true" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="20" usagePerHour="5"/>
-					<input fillType="FURNITURE" amount="3996" usagePerHour="999"/>
-					<input fillType="NAILS" amount="10" usagePerHour="2.5"/>
-					<sounds>
-						<active template="carpenterSmallWork"/>
-					</sounds>
-				</state>
-				<state name="BUILDING_18" class="ConstructibleStateBuilding" StateName="$l10n_taiga_completing_construction_1c6ba">
-					<toggleMesh node="phase_18" active="true" updatePhysics="true"/>
-					<toggleMesh node="phase_18_props" active="false" updatePhysics="true"/>
-					<input fillType="INSTRUMENT" amount="20" usagePerHour="5"/>
-					<input fillType="BOARDS" amount="996" usagePerHour="249"/>
-					<input fillType="FURNITURE" amount="996" usagePerHour="249"/>
-					<input fillType="NAILS" amount="10" usagePerHour="2.5"/>
+				<state name="BUILDING_7" class="ConstructibleStateBuilding" StateName="$l10n_meatConstruction_phase08" progressFillType="FURNITURE">
+					<toggleProgressMesh node="phase_08" active="true" updatePhysics="true" progressStepByStep="true"/>
+					<toggleProgressMesh node="phase_09_props01" updatePhysics="true" progressStepMin="0.000000" progressStepMax="100.000000"/>
+					<input fillType="INSTRUMENT" amount="40" usagePerHour="5"/>
+					<input fillType="FURNITURE" amount="4992" usagePerHour="624"/>
+					<input fillType="NAILS" amount="20" usagePerHour="2.5"/>
+					<input fillType="BOARDS" amount="996" usagePerHour="124.5"/>
 					<sounds>
 						<active template="carpenterSmallWork"/>
 					</sounds>
 				</state>
 				<state name="FINALIZE" class="ConstructibleStateFinalize">
-					<toggleMesh node="phase_19" active="true" updatePhysics="true"/>
 					<toggleMesh node="productionPoint" active="true" updatePhysics="true"/>
 					<toggleMesh node="sellingStation" active="true" updatePhysics="true"/>
 					<toggleMesh node="freezerWarehouse" active="true" updatePhysics="true"/>
@@ -603,18 +450,7 @@
 				<transition from="BUILDING_4" to="BUILDING_5"/>
 				<transition from="BUILDING_5" to="BUILDING_6"/>
 				<transition from="BUILDING_6" to="BUILDING_7"/>
-				<transition from="BUILDING_7" to="BUILDING_8"/>
-				<transition from="BUILDING_8" to="BUILDING_9"/>
-				<transition from="BUILDING_9" to="BUILDING_10"/>
-				<transition from="BUILDING_10" to="BUILDING_11"/>
-				<transition from="BUILDING_11" to="BUILDING_12"/>
-				<transition from="BUILDING_12" to="BUILDING_13"/>
-				<transition from="BUILDING_13" to="BUILDING_14"/>
-				<transition from="BUILDING_14" to="BUILDING_15"/>
-				<transition from="BUILDING_15" to="BUILDING_16"/>
-				<transition from="BUILDING_16" to="BUILDING_17"/>
-				<transition from="BUILDING_17" to="BUILDING_18"/>
-				<transition from="BUILDING_18" to="FINALIZE"/>
+				<transition from="BUILDING_7" to="FINALIZE"/>
 				<transition from="FINALIZE" to="DONE"/>
 			</transitions>
 		</stateMachine>
@@ -622,7 +458,7 @@
 			<palletTrigger triggerNode="constructiblePalletTrigger" aiNode="constructibleUnloadTriggerAINode" fillTypes="INSTRUMENT BOARDS PLANKS BUILDING_METAL CEMENT WOODBEAM METAL FURNITURE NAILS" deleteLitersPerSecond="200"/>
 		</sellingStation>
 		<storage isExtension="false" fillLevelSyncThreshold="50">
-			<!--Total duration: 87 h. Final totals rounded to pallet capacities / 1000 L rule requested by the author.-->
+			<!-- Construction duration: 88.471368 h. Eight phases; original total material consumption preserved. -->
 			<capacity fillType="INSTRUMENT" capacity="1250"/>
 			<capacity fillType="BUILDING_METAL" capacity="8000"/>
 			<capacity fillType="BOARDS" capacity="5000"/>
@@ -718,72 +554,60 @@
 		<i3dMapping id="constructiblePalletTrigger" node="0&gt;6|1"/>
 		<i3dMapping id="constructibleUnloadTriggerMarker" node="0&gt;6|2"/>
 		<i3dMapping id="constructibleUnloadTriggerAINode" node="0&gt;6|3"/>
-		<i3dMapping id="phase_01_props" node="0&gt;1|0|0"/>
-		<i3dMapping id="phase_02_props" node="0&gt;1|0|1"/>
-		<i3dMapping id="phase_03_props" node="0&gt;1|0|2"/>
-		<i3dMapping id="phase_04_props" node="0&gt;1|0|3"/>
-		<i3dMapping id="phase_05_props" node="0&gt;1|0|4"/>
-		<i3dMapping id="phase_06_props" node="0&gt;1|0|5"/>
-		<i3dMapping id="phase_07_props" node="0&gt;1|0|6"/>
-		<i3dMapping id="phase_08_props" node="0&gt;1|0|7"/>
-		<i3dMapping id="phase_09_props" node="0&gt;1|0|8"/>
-		<i3dMapping id="phase_10_props" node="0&gt;1|0|9"/>
-		<i3dMapping id="phase_11_props" node="0&gt;1|0|10"/>
-		<i3dMapping id="phase_12_props" node="0&gt;1|0|11"/>
-		<i3dMapping id="phase_13_props" node="0&gt;1|0|12"/>
-		<i3dMapping id="phase_14_props" node="0&gt;1|0|13"/>
-		<i3dMapping id="phase_15_props" node="0&gt;1|0|14"/>
-		<i3dMapping id="phase_16_props" node="0&gt;1|0|15"/>
-		<i3dMapping id="phase_17_props" node="0&gt;1|0|16"/>
-		<i3dMapping id="phase_18_props" node="0&gt;1|0|17"/>
-		<i3dMapping id="phase_01" node="0&gt;1|1"/>
-		<i3dMapping id="phase_02" node="0&gt;1|2"/>
-		<i3dMapping id="phase_03" node="0&gt;1|3"/>
-		<i3dMapping id="phase_04" node="0&gt;1|4"/>
-		<i3dMapping id="phase_05" node="0&gt;1|5"/>
-		<i3dMapping id="phase_06" node="0&gt;1|6"/>
-		<i3dMapping id="phase_07" node="0&gt;1|7"/>
-		<i3dMapping id="phase_08" node="0&gt;1|8"/>
-		<i3dMapping id="phase_09" node="0&gt;1|9"/>
-		<i3dMapping id="phase_10" node="0&gt;1|10"/>
-		<i3dMapping id="phase_11" node="0&gt;1|11"/>
-		<i3dMapping id="phase_12" node="0&gt;1|12"/>
-		<i3dMapping id="phase_13" node="0&gt;1|13"/>
-		<i3dMapping id="phase_14" node="0&gt;1|14"/>
-		<i3dMapping id="phase_15" node="0&gt;1|15"/>
-		<i3dMapping id="phase_16" node="0&gt;1|16"/>
-		<i3dMapping id="phase_17" node="0&gt;1|17"/>
-		<i3dMapping id="phase_18" node="0&gt;1|18"/>
-		<i3dMapping id="phase_19" node="0&gt;1|19"/>
-		<i3dMapping id="rotor01" node="0&gt;1|15|6|2"/>
-		<i3dMapping id="rotor02" node="0&gt;1|15|7|2"/>
-		<i3dMapping id="rotor03" node="0&gt;1|15|8|2"/>
-		<i3dMapping id="rotor04" node="0&gt;1|15|9|2"/>
-		<i3dMapping id="rollingDoor1Base" node="0&gt;1|17|0|2"/>
-		<i3dMapping id="rollingDoor1" node="0&gt;1|17|0|2|0"/>
-		<i3dMapping id="rollingDoor1ColBottom" node="0&gt;1|17|0|2|1"/>
-		<i3dMapping id="rollingDoor1ColTop" node="0&gt;1|17|0|2|2"/>
-		<i3dMapping id="rollingDoor1Trigger" node="0&gt;1|17|0|2|3"/>
-		<i3dMapping id="rollingDoor2Base" node="0&gt;1|17|1|2"/>
-		<i3dMapping id="rollingDoor2" node="0&gt;1|17|1|2|0"/>
-		<i3dMapping id="rollingDoor2ColBottom" node="0&gt;1|17|1|2|1"/>
-		<i3dMapping id="rollingDoor2ColTop" node="0&gt;1|17|1|2|2"/>
-		<i3dMapping id="rollingDoor2Trigger" node="0&gt;1|17|1|2|3"/>
-		<i3dMapping id="rollingDoor3Base" node="0&gt;1|17|2|2"/>
-		<i3dMapping id="rollingDoor3" node="0&gt;1|17|2|2|0"/>
-		<i3dMapping id="rollingDoor3ColBottom" node="0&gt;1|17|2|2|1"/>
-		<i3dMapping id="rollingDoor3ColTop" node="0&gt;1|17|2|2|2"/>
-		<i3dMapping id="rollingDoor3Trigger" node="0&gt;1|17|2|2|3"/>
-		<i3dMapping id="rollingDoor4Base" node="0&gt;1|17|3|2"/>
-		<i3dMapping id="rollingDoor4" node="0&gt;1|17|3|2|0"/>
-		<i3dMapping id="rollingDoor4ColBottom" node="0&gt;1|17|3|2|1"/>
-		<i3dMapping id="rollingDoor4ColTop" node="0&gt;1|17|3|2|2"/>
-		<i3dMapping id="rollingDoor4Trigger" node="0&gt;1|17|3|2|3"/>
-		<i3dMapping id="drzwiWew" node="0&gt;1|17|4"/>
-		<i3dMapping id="slidingDoor2" node="0&gt;1|17|5|0"/>
-		<i3dMapping id="slidingDoor2Trigger" node="0&gt;1|17|5|1"/>
-		<i3dMapping id="slidingDoor2Sound" node="0&gt;1|17|5|2"/>
-		<i3dMapping id="drzwiWewDoorLeaf" node="0&gt;1|17|4|0"/>
-		<i3dMapping id="drzwiWewTrigger" node="0&gt;1|17|4|2"/>
+		<i3dMapping id="rotor01" node="0&gt;1|21|6|2"/>
+		<i3dMapping id="rotor02" node="0&gt;1|21|7|2"/>
+		<i3dMapping id="rotor03" node="0&gt;1|21|8|2"/>
+		<i3dMapping id="rotor04" node="0&gt;1|21|9|2"/>
+		<i3dMapping id="rollingDoor1Base" node="0&gt;1|21|55|2"/>
+		<i3dMapping id="rollingDoor1" node="0&gt;1|21|55|2|0"/>
+		<i3dMapping id="rollingDoor1ColBottom" node="0&gt;1|21|55|2|1"/>
+		<i3dMapping id="rollingDoor1ColTop" node="0&gt;1|21|55|2|2"/>
+		<i3dMapping id="rollingDoor1Trigger" node="0&gt;1|21|55|2|3"/>
+		<i3dMapping id="rollingDoor2Base" node="0&gt;1|21|56|2"/>
+		<i3dMapping id="rollingDoor2" node="0&gt;1|21|56|2|0"/>
+		<i3dMapping id="rollingDoor2ColBottom" node="0&gt;1|21|56|2|1"/>
+		<i3dMapping id="rollingDoor2ColTop" node="0&gt;1|21|56|2|2"/>
+		<i3dMapping id="rollingDoor2Trigger" node="0&gt;1|21|56|2|3"/>
+		<i3dMapping id="rollingDoor3Base" node="0&gt;1|21|57|2"/>
+		<i3dMapping id="rollingDoor3" node="0&gt;1|21|57|2|0"/>
+		<i3dMapping id="rollingDoor3ColBottom" node="0&gt;1|21|57|2|1"/>
+		<i3dMapping id="rollingDoor3ColTop" node="0&gt;1|21|57|2|2"/>
+		<i3dMapping id="rollingDoor3Trigger" node="0&gt;1|21|57|2|3"/>
+		<i3dMapping id="rollingDoor4Base" node="0&gt;1|21|58|2"/>
+		<i3dMapping id="rollingDoor4" node="0&gt;1|21|58|2|0"/>
+		<i3dMapping id="rollingDoor4ColBottom" node="0&gt;1|21|58|2|1"/>
+		<i3dMapping id="rollingDoor4ColTop" node="0&gt;1|21|58|2|2"/>
+		<i3dMapping id="rollingDoor4Trigger" node="0&gt;1|21|58|2|3"/>
+		<i3dMapping id="drzwiWew" node="0&gt;1|21|59"/>
+		<i3dMapping id="slidingDoor2" node="0&gt;1|21|60|0"/>
+		<i3dMapping id="slidingDoor2Trigger" node="0&gt;1|21|60|1"/>
+		<i3dMapping id="slidingDoor2Sound" node="0&gt;1|21|60|2"/>
+		<i3dMapping id="drzwiWewDoorLeaf" node="0&gt;1|21|59|0"/>
+		<i3dMapping id="drzwiWewTrigger" node="0&gt;1|21|59|2"/>
+		<i3dMapping id="phase_01" node="0&gt;1|0"/>
+		<i3dMapping id="phase_02" node="0&gt;1|4"/>
+		<i3dMapping id="phase_03" node="0&gt;1|8"/>
+		<i3dMapping id="phase_04" node="0&gt;1|12"/>
+		<i3dMapping id="phase_05" node="0&gt;1|17"/>
+		<i3dMapping id="phase_06" node="0&gt;1|19"/>
+		<i3dMapping id="phase_07" node="0&gt;1|21"/>
+		<i3dMapping id="phase_08" node="0&gt;1|23"/>
+		<i3dMapping id="phase_01_props01" node="0&gt;1|1"/>
+		<i3dMapping id="phase_01_props02" node="0&gt;1|2"/>
+		<i3dMapping id="phase_01_props03" node="0&gt;1|3"/>
+		<i3dMapping id="phase_02_props01" node="0&gt;1|5"/>
+		<i3dMapping id="phase_02_props02" node="0&gt;1|6"/>
+		<i3dMapping id="phase_02_props03" node="0&gt;1|7"/>
+		<i3dMapping id="phase_03_props01" node="0&gt;1|9"/>
+		<i3dMapping id="phase_03_props02" node="0&gt;1|10"/>
+		<i3dMapping id="phase_03_props03" node="0&gt;1|11"/>
+		<i3dMapping id="phase_04_props01" node="0&gt;1|13"/>
+		<i3dMapping id="phase_04_props02" node="0&gt;1|14"/>
+		<i3dMapping id="phase_04_props03" node="0&gt;1|15"/>
+		<i3dMapping id="phase_04_props04" node="0&gt;1|16"/>
+		<i3dMapping id="phase_05_props01" node="0&gt;1|18"/>
+		<i3dMapping id="phase_06_props01" node="0&gt;1|20"/>
+		<i3dMapping id="phase_07_props01" node="0&gt;1|22"/>
+		<i3dMapping id="phase_09_props01" node="0&gt;1|24"/>
 	</i3dMappings>
 </placeable>
