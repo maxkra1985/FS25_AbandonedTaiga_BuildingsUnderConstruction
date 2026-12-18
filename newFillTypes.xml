@@ -346,11 +346,95 @@
 			<image hud="map/placeables/PulpPaperProduction/pallets/osbResinPallet/hud_osbResin.dds"/>
 			<pallet filename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/osbResinPallet.xml"/>
 		</fillType>
+		<fillType name="TAIGA_HOME_MINCE" title="$l10n_fillType_taigaHomeMince" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+			<physics massPerLiter="0.15" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="3.1">
+				<factors>
+					<factor period="1" value="1.12"/>
+					<factor period="2" value="1.04"/>
+					<factor period="3" value="0.93"/>
+					<factor period="4" value="0.85"/>
+					<factor period="5" value="0.79"/>
+					<factor period="6" value="0.79"/>
+					<factor period="7" value="0.86"/>
+					<factor period="8" value="0.96"/>
+					<factor period="9" value="1.08"/>
+					<factor period="10" value="1.16"/>
+					<factor period="11" value="1.22"/>
+					<factor period="12" value="1.21"/>
+				</factors>
+			</economy>
+			<image hud="map/placeables/MeatProcessingFacility/pallets/homeMince/hud_homeMince.dds"/>
+			<pallet filename="map/placeables/MeatProcessingFacility/pallets/homeMince/homeMince.xml"/>
+		</fillType>
+		<fillType name="TAIGA_CHICKEN_MINCE" title="$l10n_fillType_taigaChickenMince" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+			<physics massPerLiter="0.15" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="2.7">
+				<factors>
+					<factor period="1" value="1.00"/>
+					<factor period="2" value="1.07"/>
+					<factor period="3" value="0.99"/>
+					<factor period="4" value="0.94"/>
+					<factor period="5" value="0.85"/>
+					<factor period="6" value="0.81"/>
+					<factor period="7" value="0.86"/>
+					<factor period="8" value="0.99"/>
+					<factor period="9" value="1.08"/>
+					<factor period="10" value="1.13"/>
+					<factor period="11" value="1.21"/>
+					<factor period="12" value="1.08"/>
+				</factors>
+			</economy>
+			<image hud="map/placeables/MeatProcessingFacility/pallets/chickenMince/hud_chickenMince.dds"/>
+			<pallet filename="map/placeables/MeatProcessingFacility/pallets/chickenMince/chickenMince.xml"/>
+		</fillType>
+		<fillType name="TAIGA_GRILL_SAUSAGES" title="$l10n_fillType_taigaGrillSausages" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+			<physics massPerLiter="0.225" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="3.25">
+				<factors>
+					<factor period="1" value="1.12"/>
+					<factor period="2" value="1.04"/>
+					<factor period="3" value="0.93"/>
+					<factor period="4" value="0.85"/>
+					<factor period="5" value="0.79"/>
+					<factor period="6" value="0.79"/>
+					<factor period="7" value="0.86"/>
+					<factor period="8" value="0.96"/>
+					<factor period="9" value="1.08"/>
+					<factor period="10" value="1.16"/>
+					<factor period="11" value="1.22"/>
+					<factor period="12" value="1.21"/>
+				</factors>
+			</economy>
+			<image hud="map/placeables/MeatProcessingFacility/pallets/grillSausages/hud_grillSausages.dds"/>
+			<pallet filename="map/placeables/MeatProcessingFacility/pallets/grillSausages/grillSausages.xml"/>
+		</fillType>
+		<fillType name="TAIGA_SALTED_FAT" title="$l10n_fillType_taigaSaltedFat" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+			<physics massPerLiter="0.78" maxPhysicalSurfaceAngle="38"/>
+			<economy pricePerLiter="0.65">
+				<factors>
+					<factor period="1" value="1.20"/>
+					<factor period="2" value="1.17"/>
+					<factor period="3" value="1.05"/>
+					<factor period="4" value="0.87"/>
+					<factor period="5" value="0.94"/>
+					<factor period="6" value="0.99"/>
+					<factor period="7" value="1.10"/>
+					<factor period="8" value="1.11"/>
+					<factor period="9" value="1.06"/>
+					<factor period="10" value="0.65"/>
+					<factor period="11" value="0.74"/>
+					<factor period="12" value="1.12"/>
+				</factors>
+			</economy>
+			<image hud="map/placeables/MeatProcessingFacility/pallets/saltedFat/hud_saltedFat.dds"/>
+			<pallet filename="map/placeables/MeatProcessingFacility/pallets/saltedFat/saltedFat.xml"/>
+		</fillType>
 	</fillTypes>
 	<fillTypeCategories>
-		<fillTypeCategory name="SELLINGSTATION_PRODUCTS">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO</fillTypeCategory>
-		<fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR</fillTypeCategory>
-		<fillTypeCategory name="PRODUCT">BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR</fillTypeCategory>
+		<fillTypeCategory name="SELLINGSTATION_PRODUCTS">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO TAIGA_HOME_MINCE TAIGA_CHICKEN_MINCE TAIGA_GRILL_SAUSAGES TAIGA_SALTED_FAT</fillTypeCategory>
+		<fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">BEEF CHICKENMEAT PORK MUTTON MEATOBR KOSTI KROW SALO BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR TAIGA_HOME_MINCE TAIGA_CHICKEN_MINCE TAIGA_GRILL_SAUSAGES TAIGA_SALTED_FAT</fillTypeCategory>
+		<fillTypeCategory name="PRODUCT">BUTTER GOATBUTTER BUFFALOBUTTER SKIMMED_MILK SKIMMED_MILK_POWDER CONDENSED_MILK TAIGA_WHOLE_MILK TAIGA_BAKED_MILK TAIGA_RYAZHENKA TAIGA_KEFIR TAIGA_HOME_MINCE TAIGA_CHICKEN_MINCE TAIGA_GRILL_SAUSAGES TAIGA_SALTED_FAT</fillTypeCategory>
 		<fillTypeCategory name="LIQUID">SKIMMED_MILK</fillTypeCategory>
 	</fillTypeCategories>
 </map>

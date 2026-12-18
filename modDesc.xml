@@ -96,6 +96,11 @@
 		<storeItem xmlFilename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/osbResinPallet.xml"/>
 		<storeItem xmlFilename="map/placeables/PulpPaperProduction/pallets/osbResinPallet/multiPurchaseOsbResin.xml"/>
 		<storeItem xmlFilename="map/placeables/MilkProcessingPlant/pallets/dairyStarterPallet/multiPurchaseDairyStarter.xml"/>
+		<storeItem xmlFilename="map/placeables/MeatProcessingFacility/MeatProcessingFacility.xml"/>
+		<storeItem xmlFilename="map/placeables/MeatProcessingFacility/pallets/homeMince/homeMince.xml"/>
+		<storeItem xmlFilename="map/placeables/MeatProcessingFacility/pallets/chickenMince/chickenMince.xml"/>
+		<storeItem xmlFilename="map/placeables/MeatProcessingFacility/pallets/grillSausages/grillSausages.xml"/>
+		<storeItem xmlFilename="map/placeables/MeatProcessingFacility/pallets/saltedFat/saltedFat.xml"/>
 	</storeItems>
 
 	<placeableTypes>
@@ -149,6 +154,13 @@
 		<type name="constructibleSeedCleaningElevator" parent="constructible" filename="$dataS/scripts/placeables/Placeable.lua">
 			<specialization name="productionPoint"/>
 			<specialization name="seedBagDispenser"/>
+		</type>
+		<type name="constructibleMeatProcessing" parent="productionPoint" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua">
+			<specialization name="constructible"/>
+			<specialization name="objectStorage"/>
+			<!-- &#1057;&#1087;&#1077;&#1094;&#1080;&#1072;&#1083;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103; &#1079;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072; &#1086;&#1073;&#1103;&#1079;&#1072;&#1090;&#1077;&#1083;&#1100;&#1085;&#1086;&#1081; &#1079;&#1072;&#1074;&#1080;&#1089;&#1080;&#1084;&#1086;&#1089;&#1090;&#1100;&#1102; FS25_AbandonedTaiga_4x. -->
+			<specialization name="FS25_AbandonedTaiga_4x.productionWarehouseSupply"/>
+			<specialization name="FS25_AbandonedTaiga_4x.transferFromStorage"/>
 		</type>
 	</placeableTypes>
 	<placeableSpecializations>
@@ -534,6 +546,36 @@
 		<text name="function_osbResin"><ru>Связующая смола для производства OSB. 56 канистр по 5 л, всего 280 л на паллете.</ru><en>Binder resin for OSB production. 56 five-litre canisters, 280 L per pallet.</en><de>Bindeharz zur OSB-Herstellung. 56 Kanister zu je 5 l, insgesamt 280 l pro Palette.</de></text>
 		<text name="pulpPaperProduction_osb"><ru>Производство OSB-плит</ru><en>OSB board production</en><de>Herstellung von OSB-Platten</de></text>
 		<text name="function_pulpPaperOsb"><ru>Производство бумаги, картона и OSB-плит. Для плит необходимы щепа и связующая смола.</ru><en>Paper, cardboard and OSB production. Boards require wood chips and binder resin.</en><de>Herstellung von Papier, Karton und OSB-Platten. Für Platten werden Hackschnitzel und Bindeharz benötigt.</de></text>
+		<text name="storeItem_MeatProcessingFacility">
+			<ru>Цех переработки мяса</ru>
+			<en>Meat processing workshop</en>
+			<de>Fleischverarbeitungsbetrieb</de>
+		</text>
+		<text name="function_MeatProcessingFacility">
+			<ru>Производит домашний и куриный фарш, колбаски для жарки и солёное сало. Принимает мясо, сало, соль, смесь специй, воду, картон и пустые поддоны.</ru>
+			<en>Produces homestyle and chicken mince, fresh grilling sausages and salted pork fat. Accepts meat, pork fat, salt, spice blend, water, cardboard and empty pallets.</en>
+			<de>Produziert gemischtes Hackfleisch, Hähnchenhackfleisch, frische Bratwürste und gesalzenen Schweinespeck. Benötigt Fleisch, Speck, Salz, Gewürzmischung, Wasser, Karton und Leerpaletten.</de>
+		</text>
+		<text name="fillType_taigaHomeMince">
+			<ru>Фарш «Домашний»</ru>
+			<en>Homestyle minced meat</en>
+			<de>Gemischtes Hackfleisch</de>
+		</text>
+		<text name="fillType_taigaChickenMince">
+			<ru>Фарш куриный</ru>
+			<en>Chicken mince</en>
+			<de>Hähnchenhackfleisch</de>
+		</text>
+		<text name="fillType_taigaGrillSausages">
+			<ru>Колбаски для жарки</ru>
+			<en>Fresh grilling sausages</en>
+			<de>Frische Bratwürste</de>
+		</text>
+		<text name="fillType_taigaSaltedFat">
+			<ru>Сало солёное</ru>
+			<en>Salted pork fat</en>
+			<de>Gesalzener Schweinespeck</de>
+		</text>
 	</l10n>
 
 </modDesc>
