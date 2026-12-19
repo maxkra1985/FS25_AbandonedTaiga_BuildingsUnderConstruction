@@ -151,8 +151,8 @@
 			<animationNode node="rotor04" rotSpeed="500" rotAxis="3"/>
 		</animationNodes>
 		<sounds>
-			<idle file="$data/placeables/brandless/productionPointsGeneric/paperFactory/sounds/paperFactoryIdle.wav" linkNode="productionPoint" loops="0" innerRadius="7" outerRadius="40" supportsReverb="false"/>
-			<active file="$data/placeables/brandless/productionPointsGeneric/paperFactory/sounds/paperFactoryWork.wav" linkNode="productionPoint" loops="0" innerRadius="7" outerRadius="40" supportsReverb="false"/>
+			<idle file="map/placeables/MeatProcessingFacility/sounds/refrigeration.ogg" linkNode="coolerSound" linkNodeOffset="0 1 0" loops="0" innerRadius="2" outerRadius="12" fadeIn="0.5" fadeOut="0.4" supportsReverb="false"/>
+			<active file="map/placeables/MeatProcessingFacility/sounds/grinderVentilation.ogg" linkNode="grinderSound" linkNodeOffset="0 1 0" loops="0" innerRadius="3" outerRadius="25" fadeIn="0.5" fadeOut="0.4" supportsReverb="false"/>
 		</sounds>
 	</productionPoint>
 	<objectStorage isExtension="true" supportsExtension="false" supportsBales="false" supportsPallets="true" capacity="350" maxUnloadAmount="25" maxLength="8.5" maxWidth="6" maxHeight="4.0" fillTypes="BEEF PORK CHICKENMEAT SALO SALT SPICES EUROPALLET CARTONROLL TAIGA_HOME_MINCE TAIGA_CHICKEN_MINCE TAIGA_GRILL_SAUSAGES TAIGA_SALTED_FAT">
@@ -554,6 +554,8 @@
 		<i3dMapping id="constructiblePalletTrigger" node="0&gt;6|1"/>
 		<i3dMapping id="constructibleUnloadTriggerMarker" node="0&gt;6|2"/>
 		<i3dMapping id="constructibleUnloadTriggerAINode" node="0&gt;6|3"/>
+		<i3dMapping id="coolerSound" node="0&gt;1|21|38"/>
+		<i3dMapping id="grinderSound" node="0&gt;1|21|44"/>
 		<i3dMapping id="rotor01" node="0&gt;1|21|6|2"/>
 		<i3dMapping id="rotor02" node="0&gt;1|21|7|2"/>
 		<i3dMapping id="rotor03" node="0&gt;1|21|8|2"/>
